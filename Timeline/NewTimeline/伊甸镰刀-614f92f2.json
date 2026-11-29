@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "Meta": {"CustomOpener":null,"Format":"PTL","TimelineGuid":"614f92f2-8e9b-4a66-94f8-9f7bdf8111ca","Category":"normal","Roles":["D1","D2"],
     "Name": "\u4F0A\u7538\u9570\u5200",
     "TerritoryId": 1238,
@@ -5193,54 +5193,6 @@
             "Action": null,
             "Actions": [
               {
-                "Type": "TriggerQt",
-                "Qt": "\u6B7B\u4EA1\u4E4B\u5F71",
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u9690\u533F\u6325\u5272",
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u503E\u6CC4\u9690\u533F\u6325\u5272",
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u7075\u9B42\u5207\u5272",
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
-              {
                 "Type": "luli_reaper_trigger_qt2",
                 "Qt": null,
                 "Enabled": true,
@@ -5252,219 +5204,12 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u795E\\u79D8\\u73AF\u0022:false,\u0022\\u9644\\u4F53\u0022:false}"
+                  "qtValues": "{\u0022\\u795E\\u79D8\\u73AF\u0022:false,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u7075\\u9B42\\u5207\\u5272\u0022:true}"
                 }
               }
             ],
             "Children": null
           }]
-      }
-    },{
-      "Guid": "5022463c-bc62-4a0c-a7ed-741718213504",
-      "Name": "\u884C\u4E3A\u7EC4 13",
-      "StartAnchorGuid": "8271893a-1818-4be6-acfd-fc1cccf42711",
-      "Offset": 0,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [
-          {
-            "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "luli_reaper_shroud_gauge",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "operator": "3",
-                  "value": "50",
-                  "useRange": "False",
-                  "minValue": "0",
-                  "maxValue": "0"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 3,
-            "Name": "\u5173\u95ED\u503E\u6CFB\u6325\u5272",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u503E\u6CC4\u9690\u533F\u6325\u5272",
-                "Enabled": false,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              }
-            ],
-            "Children": null
-          },
-          {
-            "Id": 4,
-            "Name": "\u5EF6\u8FDF10s",
-            "Type": "delay",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": 10000,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 5,
-            "Name": "\u9501\u5B9A\u6325\u5272",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u9690\u533F\u6325\u5272",
-                "Enabled": false,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              }
-            ],
-            "Children": null
-          },
-          {
-            "Id": 6,
-            "Name": "\u5EF6\u8FDF5s",
-            "Type": "delay",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": 5000,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 7,
-            "Name": "\u5F3A\u5236\u70D9\u5370",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "ForceUseSkill",
-                "Qt": null,
-                "Enabled": false,
-                "Message": null,
-                "ActionId": 24378,
-                "SkillType": "Gcd",
-                "Target": "Target",
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u6B7B\u4EA1\u4E4B\u5F71",
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u9690\u533F\u6325\u5272",
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u9644\u4F53",
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              }
-            ],
-            "Children": null
-          }
-        ]
       }
     },{
       "Guid": "7ac800db-9076-4869-9c4b-a66bb13fa572",
@@ -5586,134 +5331,6 @@
             ],
             "Children": null
           }]
-      }
-    },{
-      "Guid": "4d3ff3c3-1331-4b18-a919-07bbe95579cf",
-      "Name": "\u5F00\u9644\u4F53",
-      "StartAnchorGuid": "f8bb3211-99d1-499d-8a8d-9c71ba364d8d",
-      "Offset": 2.5,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [
-          {
-            "Id": 2,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u9644\u4F53",
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              }
-            ],
-            "Children": null
-          },
-          {
-            "Id": 3,
-            "Name": "\u5EF6\u8FDF20s",
-            "Type": "delay",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": 20000,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 4,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "luli_reaper_shroud_gauge",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "operator": "0",
-                  "value": "50",
-                  "useRange": "False",
-                  "minValue": "0",
-                  "maxValue": "0"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 5,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "TriggerQt",
-                "Qt": "\u9644\u4F53",
-                "Enabled": false,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              }
-            ],
-            "Children": null
-          }
-        ]
       }
     },{
       "Guid": "67883606-32dd-4065-a93e-840d5924bd86",
@@ -7231,6 +6848,337 @@
                 "Params": {
                   "hotkey": "\u64AD\u9B42\u79CD"
                 }
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "3f39f35f-111f-404f-8eda-49001e345e31",
+      "Name": "\u884C\u4E3A\u7EC4 13",
+      "StartAnchorGuid": "66e0e730-196e-427d-8ce6-5bd82b40da63",
+      "Offset": 1,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [{
+            "Id": 2,
+            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Type": "condition",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": "wait",
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": [
+              {
+                "Type": "luli_reaper_shroud_gauge",
+                "ActionId": null,
+                "Immediate": true,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": null,
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "operator": "3",
+                  "value": "50",
+                  "useRange": "False",
+                  "minValue": "0",
+                  "maxValue": "0"
+                }
+              }
+            ],
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },{
+            "Id": 3,
+            "Name": "\u5173\u95ED\u503E\u6CFB\u6325\u5272",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "TriggerQt",
+                "Qt": "\u503E\u6CC4\u9690\u533F\u6325\u5272",
+                "Enabled": false,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
+              }
+            ],
+            "Children": null
+          },{
+            "Id": 4,
+            "Name": "\u5EF6\u8FDF10s",
+            "Type": "delay",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": 10000,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },{
+            "Id": 5,
+            "Name": "\u9501\u5B9A\u6325\u5272",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "TriggerQt",
+                "Qt": "\u9690\u533F\u6325\u5272",
+                "Enabled": false,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
+              }
+            ],
+            "Children": null
+          },{
+            "Id": 6,
+            "Name": "\u5EF6\u8FDF5s",
+            "Type": "delay",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": 5000,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },{
+            "Id": 7,
+            "Name": "\u5F3A\u5236\u70D9\u5370",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "ForceUseSkill",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": 24378,
+                "SkillType": "Gcd",
+                "Target": "Target",
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
+              },
+              {
+                "Type": "TriggerQt",
+                "Qt": "\u6B7B\u4EA1\u4E4B\u5F71",
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
+              },
+              {
+                "Type": "TriggerQt",
+                "Qt": "\u9690\u533F\u6325\u5272",
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
+              }
+            ],
+            "Children": null
+          }]
+      }
+    },{
+      "Guid": "86da2b92-44df-4631-aaf1-0360567a3d03",
+      "Name": "\u5F00\u9644\u4F53",
+      "StartAnchorGuid": "e678df60-bacd-4694-9729-453d47fddb4b",
+      "Offset": 11.5,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u5EF6\u8FDF2.5s",
+            "Type": "delay",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": 2500,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },
+          {
+            "Id": 3,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "TriggerQt",
+                "Qt": "\u9644\u4F53",
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
+              }
+            ],
+            "Children": null
+          },
+          {
+            "Id": 4,
+            "Name": "\u5EF6\u8FDF20s",
+            "Type": "delay",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": 20000,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },
+          {
+            "Id": 5,
+            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Type": "condition",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": "wait",
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": [
+              {
+                "Type": "luli_reaper_shroud_gauge",
+                "ActionId": null,
+                "Immediate": true,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": null,
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "operator": "0",
+                  "value": "50",
+                  "useRange": "False",
+                  "minValue": "0",
+                  "maxValue": "0"
+                }
+              }
+            ],
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },
+          {
+            "Id": 6,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "TriggerQt",
+                "Qt": "\u9644\u4F53",
+                "Enabled": false,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
               }
             ],
             "Children": null
