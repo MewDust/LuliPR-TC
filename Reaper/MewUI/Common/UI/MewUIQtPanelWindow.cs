@@ -91,7 +91,6 @@ public sealed class MewUIQtPanelWindow : Window
 
     public override void Draw()
     {
-        using var measurement = MewUIPerformance.Measure(MewUIRenderSection.Qt);
         try
         {
             更新定义快照();

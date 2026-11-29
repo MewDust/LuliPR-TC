@@ -70,7 +70,6 @@ internal sealed class MewUISplashWindow : Window
 
     public override void Draw()
     {
-        using var measurement = MewUIPerformance.Measure(MewUIRenderSection.Splash);
         if (startedAt < 0d)
         {
             var now = ImGui.GetTime();

@@ -92,7 +92,6 @@ public sealed class MewUIHotkeyPanelWindow : Window
 
     public override void Draw()
     {
-        using var measurement = MewUIPerformance.Measure(MewUIRenderSection.Hotkey);
         var pad = ImGui.GetStyle().WindowPadding;
         var cols = Math.Min(columns, entries.Count);
         var rows = (entries.Count + cols - 1) / cols;

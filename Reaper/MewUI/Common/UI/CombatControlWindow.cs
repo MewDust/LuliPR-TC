@@ -19,8 +19,6 @@ public sealed partial class CombatControlWindow : Window, IDisposable
         Cool,
     }
 
-    private readonly record struct TextureInspection(bool Ready, int Width, int Height, string Status);
-
     private static readonly Vector2 DefaultPosition = new(32f, 320f);
     private static readonly Vector2 PetSize = new(120f, 120f);
     private const string EmergencyPetFallbackFrame = "pet.nothing_nothing_01.png";
@@ -144,7 +142,6 @@ public sealed partial class CombatControlWindow : Window, IDisposable
 
     public override void Draw()
     {
-        using var measurement = MewUIPerformance.Measure(MewUIRenderSection.PixelPet);
         DrawPet();
         lastWindowPosition = ImGui.GetWindowPos();
         lastWindowSize = ImGui.GetWindowSize();
@@ -286,67 +283,34 @@ public sealed partial class CombatControlWindow : Window, IDisposable
         var acrOff = PromeSettings.Instance.EnableAcr == AcrState.Off;
         var frame = acrOff ? GetSealFrame(now) : GetPetFrame(now);
         var fallback = acrOff ? sealFallback : petFallback;
-        var diagnosticsEnabled = MewUIDebugPage.Enabled;
-        if (diagnosticsEnabled)
-        {
-            MewUIDebugPage.BeginDraw(ImGui.GetFrameCount(), now, !acrOff, positionLocked, hovered,
-                petState.ToString(), frame, ImGui.GetWindowPos(), ImGui.GetIO().MousePos);
-        }
 
         var texture = MewUILayer.GetResourceTextureWrap(frame);
-        var currentInspection = InspectTexture(texture);
-        var fallbackInspection = diagnosticsEnabled
-            ? InspectTexture(fallback.Texture)
-            : new TextureInspection(false, 0, 0, "未检查");
-        var isCurrentFrame = currentInspection.Ready;
+        var isCurrentFrame = IsTextureReady(texture);
         var renderTexture = texture;
-        var renderInspection = currentInspection;
-        var usedFallback = false;
-        if (!currentInspection.Ready)
+        var renderReady = isCurrentFrame;
+        if (!renderReady)
         {
             if (texture != null)
-            {
-                if (diagnosticsEnabled)
-                    MewUILayer.InvalidateResourceTexture(frame, $"当前贴图不可用：{currentInspection.Status}");
-                else
-                    MewUILayer.InvalidateResourceTexture(frame);
-            }
+                MewUILayer.InvalidateResourceTexture(frame);
             renderTexture = fallback.Texture;
-            if (!diagnosticsEnabled)
-                fallbackInspection = InspectTexture(renderTexture);
-            renderInspection = fallbackInspection;
-            usedFallback = renderInspection.Ready;
-            if (!renderInspection.Ready) fallback.Dispose();
+            renderReady = IsTextureReady(renderTexture);
+            if (!renderReady) fallback.Dispose();
         }
 
         var usedEmergencyFallback = false;
-        var emergencyFallbackStatus = string.Empty;
-        if (!renderInspection.Ready)
+        if (!renderReady)
         {
             var emergencyFrame = acrOff ? EmergencySealFallbackFrame : EmergencyPetFallbackFrame;
             var emergencyTexture = MewUILayer.GetResourceTextureWrap(emergencyFrame);
-            var emergencyInspection = InspectTexture(emergencyTexture);
-            if (emergencyInspection.Ready)
+            if (IsTextureReady(emergencyTexture))
             {
                 renderTexture = emergencyTexture;
-                renderInspection = emergencyInspection;
-                fallbackInspection = emergencyInspection;
-                usedFallback = true;
+                renderReady = true;
                 usedEmergencyFallback = true;
-            }
-            else if (diagnosticsEnabled)
-            {
-                emergencyFallbackStatus = $"{emergencyFrame}：{emergencyInspection.Status}；{MewUILayer.GetResourceDiagnostic(emergencyFrame)}";
             }
         }
 
-        var drawSubmitted = false;
-        var drawResult = diagnosticsEnabled
-            ? $"未提交绘制命令：当前贴图 {currentInspection.Status}；回退贴图 {renderInspection.Status}"
-            : string.Empty;
-        if (diagnosticsEnabled && emergencyFallbackStatus.Length > 0)
-            drawResult += $"；内置兜底贴图不可用：{emergencyFallbackStatus}";
-        if (renderInspection.Ready)
+        if (renderReady)
         {
             try
             {
@@ -363,7 +327,6 @@ public sealed partial class CombatControlWindow : Window, IDisposable
                 {
                     drawList.AddImage(renderTexture!.Handle, imagePos, imagePos + PetSize, uv0, uv1,
                         SimplePalette.ToU32(new Vector4(1f, 1f, 1f, hovered ? 1f : 0.96f)));
-                    drawSubmitted = true;
                     if (isCurrentFrame)
                         fallback.Remember(frame, renderTexture);
                     else if (usedEmergencyFallback)
@@ -373,32 +336,11 @@ public sealed partial class CombatControlWindow : Window, IDisposable
                 {
                     drawList.PopClipRect();
                 }
-                if (diagnosticsEnabled)
-                    drawResult = usedEmergencyFallback
-                        ? $"已提交绘制命令：使用内置兜底贴图 { (acrOff ? EmergencySealFallbackFrame : EmergencyPetFallbackFrame) }。"
-                        : usedFallback
-                            ? "已提交绘制命令：使用上一有效帧作为回退贴图。"
-                            : "已提交绘制命令：使用当前动画贴图。";
             }
-            catch (ObjectDisposedException ex)
+            catch (ObjectDisposedException)
             {
                 fallback.Dispose();
-                if (diagnosticsEnabled)
-                {
-                    MewUILayer.InvalidateResourceTexture(frame, $"提交绘制时贴图已释放：{ex.Message}");
-                    drawResult = $"贴图绘制失败：ObjectDisposedException: {ex.Message}";
-                }
-                else
-                {
-                    MewUILayer.InvalidateResourceTexture(frame);
-                }
-            }
-            catch (Exception ex) when (diagnosticsEnabled)
-            {
-                MewUILayer.InvalidateResourceTexture(frame, $"提交绘制时异常：{ex.GetType().Name}: {ex.Message}");
-                drawResult = drawSubmitted
-                    ? $"绘制命令已提交，但后续处理异常：{ex.GetType().Name}: {ex.Message}"
-                    : $"贴图绘制失败：{ex.GetType().Name}: {ex.Message}";
+                MewUILayer.InvalidateResourceTexture(frame);
             }
         }
 
@@ -406,16 +348,6 @@ public sealed partial class CombatControlWindow : Window, IDisposable
             DrawPetTooltip((PromeSettings.Instance.EnableAcr == AcrState.Off
                 ? OffTooltips
                 : ActiveTooltips)[positionLocked ? 1 : 0]);
-
-        if (diagnosticsEnabled)
-        {
-            MewUIDebugPage.CompleteDraw(
-                MewUILayer.GetResourceDiagnostic(frame),
-                currentInspection.Status, currentInspection.Width, currentInspection.Height,
-                fallbackInspection.Status, fallbackInspection.Width, fallbackInspection.Height,
-                usedFallback, drawSubmitted, drawResult);
-        }
-
     }
 
     private void PrepareWindowPosition()
@@ -454,26 +386,20 @@ public sealed partial class CombatControlWindow : Window, IDisposable
         petStateStartedAt = ImGui.GetTime();
     }
 
-    private static TextureInspection InspectTexture(IDalamudTextureWrap? texture)
+    private static bool IsTextureReady(IDalamudTextureWrap? texture)
     {
-        if (texture == null) return new TextureInspection(false, 0, 0, "未获取 TextureWrap");
+        if (texture == null) return false;
         try
         {
             // GetWrapOrEmpty returns a valid empty wrap while an embedded frame
             // is still loading. Do not replace a visible frame with that wrap.
             var width = texture.Width;
             var height = texture.Height;
-            return width > 1 && height > 1
-                ? new TextureInspection(true, width, height, "正常")
-                : new TextureInspection(false, width, height, "宽或高不大于 1 的空贴图");
+            return width > 1 && height > 1;
         }
-        catch (ObjectDisposedException ex)
+        catch (Exception)
         {
-            return new TextureInspection(false, 0, 0, $"贴图已释放：{ex.Message}");
-        }
-        catch (Exception ex)
-        {
-            return new TextureInspection(false, 0, 0, $"读取贴图尺寸异常：{ex.GetType().Name}: {ex.Message}");
+            return false;
         }
     }
 

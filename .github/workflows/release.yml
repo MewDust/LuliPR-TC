@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: Release version, for example 1.5.7
+        description: Release version, for example 1.6.0
         required: true
-        default: 1.5.7
+        default: 1.6.0
   push:
     tags:
       - v*

@@ -112,7 +112,6 @@ public abstract partial class SettingsWindowBase : Window
 
     public override void Draw()
     {
-        using var measurement = MewUIPerformance.Measure(MewUIRenderSection.Settings);
         try
         {
             DrawWindowDragHandle();
