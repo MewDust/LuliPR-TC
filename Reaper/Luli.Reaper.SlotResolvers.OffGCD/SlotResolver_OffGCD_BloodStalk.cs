@@ -36,6 +36,10 @@ public sealed class BloodStalkOgcd : Ogcd
         if (R.Has(2593u)) return No;
         if (JobGaugeHelper.RPR.魂衣值 == 100) return No;
         if (R.Cd(R.ArcaneCircle) is >= 99.5f and <= 115f) return No;
+        // 按当前 GCD 结束时的连击剩余时间判断保护窗口，单位为秒。
+        var comboTimeLeft = ActionHelper.GetComboLeftTime() - R.GetGcdRemainingMs() / 1000f;
+        if (comboTimeLeft is > 0 and < 2.5f && !R.Has(2972u) && !R.Has(49u)
+            && R.NearbyEnemies() < 2 && !R.HasSingleTargetFirewall) return No;
         if (R.Has(2972u) && R.Qt("只打大丰收附体"))
         {
             if (currentCharges >= 1f && JobGaugeHelper.RPR.魂衣值 < 100 && JobGaugeHelper.RPR.灵魂值 >= 50)

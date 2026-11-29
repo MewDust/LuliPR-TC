@@ -43,7 +43,9 @@ public sealed class GluttonyOgcd : Ogcd
         if (R.Cd(R.Enshroud) > 0 && R.Cd(R.Enshroud) <= 1 && R.Qt("双附体") && R.Qt("附体") && (JobGaugeHelper.RPR.魂衣值 >= 50 || R.Has(3905u))) return No;
         if (R.Qt("灵魂切割") && R.Charges(R.SoulSlice) >= 1.83f && JobGaugeHelper.RPR.灵魂值 == 50 && !R.Has(2599u) && !R.Has(49u)
             && R.NearbyEnemies() < 2 && !R.HasSingleTargetFirewall) return No;
-        if (ActionHelper.GetComboLeftTime() is > 0 and < 6 && !R.Has(2972u) && !R.Has(49u)
+        // 按当前 GCD 结束时的连击剩余时间判断保护窗口，单位为秒。
+        var comboTimeLeft = ActionHelper.GetComboLeftTime() - R.GetGcdRemainingMs() / 1000f;
+        if (comboTimeLeft is > 0 and < 5 && !R.Has(2972u) && !R.Has(49u)
             && R.NearbyEnemies() < 2 && !R.HasSingleTargetFirewall) return No;
         return Ok;
     }
