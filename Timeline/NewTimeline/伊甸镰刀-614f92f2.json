@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "Meta": {"CustomOpener":null,"Format":"PTL","TimelineGuid":"614f92f2-8e9b-4a66-94f8-9f7bdf8111ca","Category":"normal","Roles":["D1","D2"],
     "Name": "\u4F0A\u7538\u9570\u5200",
     "TerritoryId": 1238,
@@ -5306,7 +5306,7 @@
             "Actions": [
               {
                 "Type": "TriggerQt",
-                "Qt": "\u9644\u4F53",
+                "Qt": "\u795E\u79D8\u73AF",
                 "Enabled": false,
                 "Message": null,
                 "ActionId": null,
@@ -5318,7 +5318,7 @@
               },
               {
                 "Type": "TriggerQt",
-                "Qt": "\u795E\u79D8\u73AF",
+                "Qt": "\u9644\u4F53",
                 "Enabled": false,
                 "Message": null,
                 "ActionId": null,
@@ -6310,57 +6310,6 @@
         ]
       }
     },{
-      "Guid": "3cf9bb46-d123-490b-b62c-4b567f54212f",
-      "Name": "\u884C\u4E3A\u7EC4 26",
-      "StartAnchorGuid": "c34e79cf-faea-4bf6-af43-8fc3f815809a",
-      "Offset": 1,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [
-          {
-            "Id": 2,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "UsePotion",
-                "Qt": null,
-                "Enabled": false,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": "ForceUse"
-              }
-            ],
-            "Children": null
-          }
-        ]
-      }
-    },{
       "Guid": "9e8e5bb7-31fd-42ca-9319-9be7c8c4f9b7",
       "Name": "\u884C\u4E3A\u7EC4 27",
       "StartAnchorGuid": "58f01cd3-8ac3-45ae-92ee-d96f6cd707da",
@@ -7179,6 +7128,57 @@
                 "HighPriority": false,
                 "TargetMode": null,
                 "Mode": null
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "2b8189b6-ba09-4040-9a17-81a355614085",
+      "Name": "\u884C\u4E3A\u7EC4 26",
+      "StartAnchorGuid": "c34e79cf-faea-4bf6-af43-8fc3f815809a",
+      "Offset": 2,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "UsePotion",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": "ForceUse"
               }
             ],
             "Children": null
