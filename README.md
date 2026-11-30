@@ -1,6 +1,6 @@
 # LuliPR-TC ACR
 
-PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.0 release and built against the Taiwan-client SDK.
+PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.1 release and built against the Taiwan-client SDK.
 
 ## Build
 
@@ -14,6 +14,35 @@ UI images stay embedded in the DLL: transparent pet/loader frames use PNG, and o
 
 ```powershell
 ./tools/verify-ui-textures.ps1 -AssemblyPath bin/Release/LuliReaperPR.dll
+```
+
+## Reaper manual Harvest Moon
+
+The `播魂种` hotkey submits Harvest Moon and supports the timeline's
+`Reaper/HotKey` action. A request waits up to five seconds for the ready status
+and the nearest living, attackable enemy within range, even without a selected
+target. It retries every 100 ms and ends only when the forced queue accepts the
+action or the request expires. Repeated calls share one request and do not extend
+its deadline; successful submissions suppress duplicate calls for five seconds.
+Pending requests clear on death, combat end, territory change or leaving the ACR.
+
+```powershell
+./tools/verify-reaper-harvest-moon-hotkey.ps1
+```
+
+## Reaper Communio QT
+
+The `团契` QT gates automatic Communio (`24398`) in ordinary and special
+Enshroud. At level 90 or above, the last Lemure Shroud is reserved for Communio:
+automatic GCDs wait if the QT is off or Communio cannot currently be used. Below
+level 90, ordinary Enshroud may spend the last stack on reaping. The `强制团契`
+hotkey and its timeline trigger require level 90 and remain independent of this
+QT. Special Enshroud's automatic Communio lock stays active while the QT is off
+and resumes when it is enabled again. Existing status, target, movement and
+resource checks remain.
+
+```powershell
+./tools/verify-reaper-communio-qt.ps1
 ```
 
 ## Ninja manual Suiton
@@ -78,4 +107,4 @@ The build output is `bin/Release/LuliReaperPR.dll`. The release workflow package
 
 The [PromeRotation development reference manual](PromeRotation%20%E5%BC%80%E5%8F%91%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C.md) was written for the national client/API 15. TC builds use API 13; the SDK package and compile results are authoritative for TC compatibility.
 
-The current rotation version is `1.6.0`. Push a matching version tag or run the `Build and Release` workflow manually to publish.
+The current rotation version is `1.6.1`. Push a matching version tag or run the `Build and Release` workflow manually to publish.

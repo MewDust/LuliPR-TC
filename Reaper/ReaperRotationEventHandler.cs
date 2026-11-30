@@ -43,6 +43,7 @@ internal sealed class ReaperEventHandler : IRotationEventHandler, IDisposable
 
     public void Dispose()
     {
+        HarvestMoonHotkey.Reset();
         if (!actionFlowAttached) return;
         MewFeintPlanManager.Dispose();
         if (actionFlowManager != null)
@@ -61,6 +62,8 @@ internal sealed class ReaperEventHandler : IRotationEventHandler, IDisposable
 
     public void OnUpdate()
     {
+        // This event also runs with no selected/attackable target.
+        HarvestMoonHotkey.Update();
         SpecialEnshroudRuntime.Update();
         BundledTimelineSync.UpdateLoginSession();
         UsageStatistics.Update();
@@ -108,6 +111,7 @@ internal sealed class ReaperEventHandler : IRotationEventHandler, IDisposable
     }
     public void OnBattleEnded()
     {
+        HarvestMoonHotkey.Reset();
         SpecialEnshroudRuntime.Reset();
         MewFeintPlanManager.ResetRuntime();
         ShadowOfDeathBlocklist.Reset();
@@ -120,6 +124,7 @@ internal sealed class ReaperEventHandler : IRotationEventHandler, IDisposable
     }
     public void OnTerritoryChanged(ushort territoryId)
     {
+        HarvestMoonHotkey.Reset();
         SpecialEnshroudRuntime.Reset();
         MewFeintPlanManager.ResetRuntime();
         ShadowOfDeathBlocklist.Reset();

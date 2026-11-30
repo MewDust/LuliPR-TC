@@ -20,7 +20,7 @@ using PromeRotation.UI.HotKey;
 
 namespace Reaper.PR;
 
-[RotationMetadata(39u, "Luli Reaper PR", "Cino", "1.6.0", ContentScope = AcrContentScope.HighEnd)]
+[RotationMetadata(39u, "Luli Reaper PR", "Cino", "1.6.1", ContentScope = AcrContentScope.HighEnd)]
 public sealed partial class ReaperRotation : IRotation, IRotationLifecycle
 {
     public string AuthorName => "Cino";
@@ -233,8 +233,9 @@ public sealed partial class ReaperRotation : IRotation, IRotationLifecycle
     {
         EnforceHiddenPanels();
         SpecialEnshroudRuntime.Update();
-        // null 在这里表示等待团契，不再进入其他自动 GCD 解析器。
-        if (SpecialEnshroudRuntime.CommunioOnly) return SpecialEnshroudRuntime.GetCommunioAction();
+        // 90级后最后一层只留给团契；QT关闭或暂时不可施放时等待，
+        // 不回退到挥割或其他自动GCD。低于90级继续走原附体解析器。
+        if (SpecialEnshroudRuntime.ShouldWaitForCommunio) return SpecialEnshroudRuntime.GetCommunioAction();
         return Next(gcd);
     }
     public PAction? NextOffGcd() { EnforceHiddenPanels(); return Next(ogcd); }
@@ -282,6 +283,7 @@ public sealed partial class ReaperRotation : IRotation, IRotationLifecycle
     public IRotationEventHandler GetEventHandler() => events;
     public void OnEnterAcr()
     {
+        HarvestMoonHotkey.Reset();
         BundledTimelineSync.Enter();
         UsageStatistics.Start("Reaper");
         events.Attach();

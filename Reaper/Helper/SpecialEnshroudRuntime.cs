@@ -23,6 +23,8 @@ internal static class SpecialEnshroudRuntime
     internal static bool HasOverride => enabledOverride.HasValue || layerOverride.HasValue;
     internal static bool IsSpecial { get; private set; }
     internal static bool CommunioOnly { get; private set; }
+    internal static bool ShouldWaitForCommunio => CommunioOnly
+        || (Core.Me is { Level: >= 90 } && R.Has(2593u) && JobGaugeHelper.RPR.夜游魂 == 1);
 
     internal static void Update()
     {
@@ -76,6 +78,10 @@ internal static class SpecialEnshroudRuntime
     internal static bool CanUseCommunio(bool force = false)
     {
         Update();
+        if (Core.Me is not { Level: >= 90 }) return false;
+        // Only automatic rotation decisions obey the QT. Manual hotkeys and
+        // timeline hotkey calls retain their explicit forced-action behavior.
+        if (!force && !R.Qt("团契")) return false;
         if (!R.Has(2593u) || R.Has(2587u) || R.Has(3858u) || R.Has(3860u)) return false;
         var current = JobGaugeHelper.RPR.夜游魂;
         var selected = Enabled && IsSpecial ? CommunioOnly : current == 1;

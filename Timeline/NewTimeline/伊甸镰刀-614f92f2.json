@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "Meta": {"CustomOpener":null,"Format":"PTL","TimelineGuid":"614f92f2-8e9b-4a66-94f8-9f7bdf8111ca","Category":"normal","Roles":["D1","D2"],
     "Name": "\u4F0A\u7538\u9570\u5200",
     "TerritoryId": 1238,
@@ -5206,6 +5206,21 @@
                 "Params": {
                   "qtValues": "{\u0022\\u795E\\u79D8\\u73AF\u0022:false,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u7075\\u9B42\\u5207\\u5272\u0022:true}"
                 }
+              },
+              {
+                "Type": "SetTargetSelectorMode",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "mode": "None"
+                }
               }
             ],
             "Children": null
@@ -7181,6 +7196,80 @@
                 "Mode": "ForceUse"
               }
             ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "e2e0bb5b-a250-4a53-ad7f-d86932dee3d4",
+      "Name": "\u9009\u4E2D\u811A\u672C",
+      "StartAnchorGuid": "fb43366e-4aa0-4314-93a2-a8a1b48eaa23",
+      "Offset": 0,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "SetTargetSelectorMode",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "mode": "Closest"
+                }
+              }
+            ],
+            "Children": null
+          },
+          {
+            "Id": 3,
+            "Name": "水晶选目标（等待完成）",
+            "Type": "condition",
+            "Enabled": true,
+            "Remark": "有活水晶时持续选目标，清完后切换冰牢并完成",
+            "DelayMs": null,
+            "Mode": "wait",
+            "UseAndLogic": true,
+            "Condition": null,
+            "Conditions": [
+              {
+                "Type": "csharpcondition",
+                "Script": "using System.Linq;\nusing System.Numerics;\nusing Dalamud.Game.ClientState.Objects.Types;\nusing ECommons.DalamudServices;\nusing PromeRotation.Core;\nusing PromeRotation.Scripting;\n\nnamespace BoxingBunny.Triggers;\n\npublic sealed class TriggerScript_FRU_P2_2_AutoTarget : IConditionScript\n{\n    public bool Evaluate(IScriptContext ctx)\n    {\n        var me = ctx.GetMe();\n        if (me == null || me.IsCasting)\n            return false;\n\n        var objects = Svc.Objects.OfType<IBattleChara>().ToList();\n        var lightCrystals = objects\n            .Where(x => x.BaseId == 17827u && x.CurrentHp != 0)\n            .ToList();\n        var iceVeil = objects.FirstOrDefault(x => x.BaseId == 17829u);\n\n        if (lightCrystals.Count == 0 && iceVeil == null)\n            return false;\n\n        if (lightCrystals.Count > 0)\n        {\n            IBattleChara? target;\n\n            // Role 1：坦克；Role 2：近战。\n            if (me.ClassJob.Value.Role is 1 or 2)\n            {\n                target = lightCrystals.MinBy(\n                    x => Vector3.Distance(x.Position, me.Position));\n            }\n            else\n            {\n                target = lightCrystals\n                    .Where(x => Vector3.Distance(\n                        x.Position, me.Position) <= 25f)\n                    .OrderByDescending(x => x.CurrentHp)\n                    .FirstOrDefault();\n            }\n\n            if (target == null)\n                return false;\n\n            var currentTarget = ctx.GetTarget();\n            if (currentTarget != null &&\n                currentTarget.EntityId == target.EntityId)\n                return false;\n\n            Core.SetTarget(target);\n            return false;\n        }\n\n        ctx.Log(\"所有光水晶已打完\");\n\n        if (iceVeil != null)\n            Core.SetTarget(iceVeil);\n\n        return true;\n    }\n}"
+              }
+            ],
+            "Action": null,
+            "Actions": null,
             "Children": null
           }
         ]
