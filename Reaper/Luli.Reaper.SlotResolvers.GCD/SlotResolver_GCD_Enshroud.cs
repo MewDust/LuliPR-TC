@@ -30,7 +30,7 @@ public sealed class EnshroudGcd : Gcd
         if (SpecialEnshroudRuntime.CanUseCommunio())
         {
             if (MoveManager.IsLocalPlayerMoving) return No;
-            return Ok;
+            if (SpecialEnshroudRuntime.IsCommunioTargetInRange()) return Ok;
         }
         return R.Near() ? Ok : No;
     }
@@ -45,7 +45,8 @@ public sealed class EnshroudGcd : Gcd
                     ? R.A(R.VoidReaping)
                     : R.A(R.ShadowOfDeath);
             }
-            return R.A(R.Communio);
+            if (SpecialEnshroudRuntime.IsCommunioTargetInRange())
+                return R.A(R.Communio);
         }
         var shadowOfDeathBlocked = ShadowOfDeathBlocklist.IsBlocked(R.Target);
         if (!shadowOfDeathBlocked && !R.TargetHas(2586u, 1.5f)) return R.A(R.ShadowOfDeath);

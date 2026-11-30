@@ -80,11 +80,12 @@ namespace FFXIVClientStructs.FFXIV.Client.Game
     public enum ActionType { Action }
     public unsafe struct ActionManager
     {
+        public static bool InCommunioRange = true;
         private static readonly ActionManager* manager = (ActionManager*)System.Runtime.InteropServices.NativeMemory.AllocZeroed((nuint)sizeof(ActionManager));
         public static ActionManager* Instance() => manager;
         public static bool CanUseActionOnTarget(uint id, Object.GameObject* target) => true;
         public int GetActionStatus(ActionType type, uint id, uint target, bool checkRecastActive, bool checkCastingActive) => 0;
-        public static int GetActionInRangeOrLoS(uint id, Object.GameObject* source, Object.GameObject* target) => 0;
+        public static int GetActionInRangeOrLoS(uint id, Object.GameObject* source, Object.GameObject* target) => InCommunioRange ? 0 : 1;
     }
 }
 namespace Reaper.PR
@@ -149,6 +150,7 @@ namespace Reaper.PR
             MoveManager.IsLocalPlayerMoving = false;
             ActionHelper.Unlocked = true;
             ActionUpdaterRouter.Queued.Clear();
+            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = true;
             rotation.NextCalls = 0;
         }
         public static int Run()
@@ -180,6 +182,9 @@ namespace Reaper.PR
                 Reset(); Core.Me!.Level = level; ActionHelper.Unlocked = false;
                 Assert(rotation.NextGcd() == null && rotation.NextCalls == 0, "Unavailable Communio must never fall back to reaping at the last stack");
             }
+            Reset(); FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = false;
+            Assert(rotation.NextGcd() == null && rotation.NextCalls == 0,
+                "At level 90+, reserve the last stack and wait when the target is beyond Communio's 25 m range");
             foreach (var level in new byte[] { 80, 89 })
             {
                 foreach (var qt in new bool[] { false, true })
@@ -193,6 +198,17 @@ namespace Reaper.PR
                     Assert(ActionUpdaterRouter.Queued.Count == 0, "Below 90, hotkey and timeline hotkey calls must not queue Communio");
                 }
             }
+            Reset(); Core.Me!.Level = 89;
+            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = false;
+            Assert(rotation.NextGcd()?.ActionId == R.VoidReaping && rotation.NextCalls == 1,
+                "Below 90, an out-of-range Communio must fall back to ordinary reaping, not submit 24398");
+            Reset(); Core.Me!.Level = 89;
+            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = false;
+            Assert(SpecialEnshroudRuntime.GetCommunioAction(force: true) == null,
+                "Forced hotkey/trigger action must reject targets beyond 25 m");
+            new ForcedCommunioHotkey().OnClick();
+            Assert(ActionUpdaterRouter.Queued.Count == 0,
+                "Out-of-range forced requests must not enqueue Communio");
             Reset(); JobGaugeHelper.RPR.夜游魂 = 2; R.Qts.Remove("团契");
             Assert(rotation.NextGcd()?.ActionId == R.VoidReaping && rotation.NextCalls == 1,
                 "Automatic reaping must continue above the last stack even with Communio QT off");

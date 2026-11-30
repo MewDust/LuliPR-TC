@@ -30,6 +30,17 @@ Pending requests clear on death, combat end, territory change or leaving the ACR
 ./tools/verify-reaper-harvest-moon-hotkey.ps1
 ```
 
+## Reaper Communio range
+
+Automatic, hotkey and timeline-forced Communio (`24398`) submissions use the
+game's native cast-range check. The target must be within its 25 m range.
+At level 90 or above, the last Lemure Shroud remains reserved while Communio
+is out of range.
+
+```powershell
+./tools/verify-reaper-communio-qt.ps1
+```
+
 ## Reaper Communio QT
 
 The `团契` QT gates automatic Communio (`24398`) in ordinary and special
@@ -107,4 +118,4 @@ The build output is `bin/Release/LuliReaperPR.dll`. The release workflow package
 
 The [PromeRotation development reference manual](PromeRotation%20%E5%BC%80%E5%8F%91%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C.md) was written for the national client/API 15. TC builds use API 13; the SDK package and compile results are authoritative for TC compatibility.
 
-The current rotation version is `1.6.1`. Push a matching version tag or run the `Build and Release` workflow manually to publish.
+The current rotation version is `1.6.2`. Push a matching version tag or run the `Build and Release` workflow manually to publish.

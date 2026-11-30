@@ -88,21 +88,33 @@ internal static class SpecialEnshroudRuntime
         return current > 0 && (force || selected) && ActionHelper.IsUnlocked(R.Communio);
     }
 
+    internal static unsafe bool IsCommunioTargetInRange()
+    {
+        var me = Core.Me;
+        var target = R.Target;
+        if (me == null || ((IGameObject)me).IsDead || !R.Targetable
+            || target == null || !target.IsTargetable)
+            return false;
+
+        var manager = NativeActionManager.Instance();
+        var source = (NativeGameObject*)me.Address;
+        var destination = (NativeGameObject*)target.Address;
+        return manager != null && source != null && destination != null
+            && NativeActionManager.CanUseActionOnTarget(R.Communio, destination)
+            && NativeActionManager.GetActionInRangeOrLoS(R.Communio, source, destination) == 0;
+    }
+
     internal static unsafe PAction? GetCommunioAction(bool force = false)
     {
         var me = Core.Me;
         var target = R.Target;
         if (!CanUseCommunio(force) || me == null || ((IGameObject)me).IsDead
             || me.IsCasting || MoveManager.IsLocalPlayerMoving || !R.Targetable
-            || target == null || !target.IsTargetable || R.Recently(R.Communio, 1500)) return null;
+            || target == null || !target.IsTargetable || !IsCommunioTargetInRange()
+            || R.Recently(R.Communio, 1500)) return null;
         var manager = NativeActionManager.Instance();
-        var source = (NativeGameObject*)me.Address;
-        var destination = (NativeGameObject*)target.Address;
-        if (manager == null || source == null || destination == null
-            || !NativeActionManager.CanUseActionOnTarget(R.Communio, destination)
-            || manager->GetActionStatus(NativeActionType.Action, R.Communio, target.EntityId,
-                checkRecastActive: false, checkCastingActive: false) != 0
-            || NativeActionManager.GetActionInRangeOrLoS(R.Communio, source, destination) != 0) return null;
+        if (manager == null || manager->GetActionStatus(NativeActionType.Action, R.Communio,
+                target.EntityId, checkRecastActive: false, checkCastingActive: false) != 0) return null;
         return new PAction(R.Communio, ActionType.Gcd, ActionTargetType.Target)
         {
             NetworkTid = target.EntityId,
