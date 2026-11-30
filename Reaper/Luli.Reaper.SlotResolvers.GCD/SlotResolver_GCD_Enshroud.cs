@@ -51,7 +51,7 @@ public sealed class EnshroudGcd : Gcd
         var shadowOfDeathBlocked = ShadowOfDeathBlocklist.IsBlocked(R.Target);
         if (!shadowOfDeathBlocked && !R.TargetHas(2586u, 1.5f)) return R.A(R.ShadowOfDeath);
         // Refresh Death's Design before spending a reaping proc in the Arcane Circle window.
-        if (!shadowOfDeathBlocked && R.Cd(R.ArcaneCircle) <= 4f && R.Qt("双附体") && !R.TargetHas(2586u, 22))
+        if (!shadowOfDeathBlocked && R.Cd(R.ArcaneCircle) <= 4f && R.Qt("双附体") && !R.TargetHas(2586u, 21))
             return R.A(R.ShadowOfDeath);
         if (R.Has(2590u)) return R.A(R.VoidReaping);
         if (R.Has(2591u)) return R.A(R.CrossReaping);

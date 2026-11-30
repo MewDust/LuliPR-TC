@@ -5,6 +5,7 @@ using PromeRotation.Core;
 using PromeRotation.Data;
 using PromeRotation.Helpers;
 using PromeRotation.Managers;
+using PromeRotation.TargetSelector;
 using PromeRotation.UI.HotKey;
 using PromeRotation.Updaters;
 using NativeActionManager = FFXIVClientStructs.FFXIV.Client.Game.ActionManager;
@@ -102,7 +103,8 @@ internal static class SpecialEnshroudRuntime
         var destination = (NativeGameObject*)target.Address;
         return manager != null && source != null && destination != null
             && NativeActionManager.CanUseActionOnTarget(R.Communio, destination)
-            && NativeActionManager.GetActionInRangeOrLoS(R.Communio, source, destination) == 0;
+            && ActionHelper.TryGetActionRange(R.Communio, out var actionRange)
+            && TargetSelectorHelper.GetTargetDistance(me, target) <= actionRange;
     }
 
     internal static unsafe PAction? GetCommunioAction(bool force = false)

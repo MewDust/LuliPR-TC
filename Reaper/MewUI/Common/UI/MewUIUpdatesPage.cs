@@ -10,6 +10,10 @@ internal static class MewUIUpdatesPage
     private static readonly Notice[] Notices =
     [
         new(
+            "1.6.4", "2026-12-01", "调整附体死亡烙印刷新与团契距离判定",
+            "双附体规划中，神秘环即将转好时的死亡烙印刷新门槛由 22 秒调整为 21 秒。团契保留 25 米技能范围检查，视线由游戏处理。",
+            "#RPR #COMMUNIO #DEATHSDESIGN"),
+        new(
             "1.6.3", "2026-12-01", "修正团契超距目标判断",
             "团契不再被普通攻击距离检查拦截。普通附体、90级末层保留、强制团契 Hotkey 和时间轴触发现在统一按 24398 的原生目标有效性、25米距离与视线判定。",
             "#RPR #COMMUNIO #RANGE"),

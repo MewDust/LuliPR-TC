@@ -57,11 +57,21 @@ namespace PromeRotation.Helpers
     {
         public static bool Unlocked = true;
         public static bool IsUnlocked(uint id) => Unlocked;
+        public static bool TryGetActionRange(uint id, out float range) { range = 25f; return true; }
     }
     public static class JobGaugeHelper
     {
         public sealed class Gauge { public int 夜游魂 = 1; }
         public static Gauge RPR = new();
+    }
+}
+namespace PromeRotation.TargetSelector
+{
+    public static class TargetSelectorHelper
+    {
+        public static float TargetDistance = 24f;
+        public static float GetTargetDistance(Dalamud.Game.ClientState.Objects.Types.IGameObject source,
+            Dalamud.Game.ClientState.Objects.Types.IGameObject target) => TargetDistance;
     }
 }
 namespace PromeRotation.Managers { public static class MoveManager { public static bool IsLocalPlayerMoving; } }
@@ -80,12 +90,12 @@ namespace FFXIVClientStructs.FFXIV.Client.Game
     public enum ActionType { Action }
     public unsafe struct ActionManager
     {
-        public static bool InCommunioRange = true;
+        public static bool LineOfSightBlocked;
         private static readonly ActionManager* manager = (ActionManager*)System.Runtime.InteropServices.NativeMemory.AllocZeroed((nuint)sizeof(ActionManager));
         public static ActionManager* Instance() => manager;
         public static bool CanUseActionOnTarget(uint id, Object.GameObject* target) => true;
         public int GetActionStatus(ActionType type, uint id, uint target, bool checkRecastActive, bool checkCastingActive) => 0;
-        public static int GetActionInRangeOrLoS(uint id, Object.GameObject* source, Object.GameObject* target) => InCommunioRange ? 0 : 1;
+        public static int GetActionInRangeOrLoS(uint id, Object.GameObject* source, Object.GameObject* target) => LineOfSightBlocked ? 566 : 0;
     }
 }
 namespace Reaper.PR
@@ -104,6 +114,8 @@ namespace Reaper.PR
         public static readonly System.Collections.Generic.HashSet<uint> Statuses = new();
         public static readonly System.Collections.Generic.HashSet<string> Qts = new();
         public static Dalamud.Game.ClientState.Objects.Types.IBattleChara? Target = new();
+        public static float DeathsDesignRemaining = 30f;
+        public static float ArcaneCircleCooldown = 60f;
         public static bool InEnshroud => JobGaugeHelper.RPR.夜游魂 > 0;
         public static bool AttackRangeTargetable = true;
         public static bool Targetable => AttackRangeTargetable && Target?.IsTargetable == true;
@@ -111,8 +123,8 @@ namespace Reaper.PR
         public static bool Has(uint id) => Statuses.Contains(id);
         public static bool Recently(uint id, int ms) => false;
         public static bool Near() => true;
-        public static bool TargetHas(uint id, float duration) => true;
-        public static float Cd(uint id) => 60;
+        public static bool TargetHas(uint id, float duration) => id != 2586 || DeathsDesignRemaining >= duration;
+        public static float Cd(uint id) => id == ArcaneCircle ? ArcaneCircleCooldown : 60;
         public static int GetGcdRemainingMs() => 0;
         public static PAction A(uint id) => new(id, ActionType.Gcd, ActionTargetType.Target);
     }
@@ -148,11 +160,14 @@ namespace Reaper.PR
             R.Statuses.Clear(); R.Statuses.Add(2593);
             R.Qts.Clear(); R.Qts.Add("团契");
             JobGaugeHelper.RPR.夜游魂 = 1;
+            R.DeathsDesignRemaining = 30f;
+            R.ArcaneCircleCooldown = 60f;
             MoveManager.IsLocalPlayerMoving = false;
             ActionHelper.Unlocked = true;
             R.AttackRangeTargetable = true;
             ActionUpdaterRouter.Queued.Clear();
-            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = true;
+            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.LineOfSightBlocked = false;
+            PromeRotation.TargetSelector.TargetSelectorHelper.TargetDistance = 24f;
             rotation.NextCalls = 0;
         }
         public static int Run()
@@ -166,6 +181,10 @@ namespace Reaper.PR
                 "QT off must hold the last stack instead of falling through to reaping or other GCDs");
             Assert(SpecialEnshroudRuntime.GetCommunioAction() == null, "QT off must block direct automatic action creation");
             R.Qts.Add("团契");
+            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.LineOfSightBlocked = true;
+            Assert(rotation.NextGcd()?.ActionId == R.Communio,
+                "Communio must not be blocked by a line-of-sight check");
+            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.LineOfSightBlocked = false;
             Assert(rotation.NextGcd()?.ActionId == R.Communio, "Re-enabling QT must restore ordinary selection");
 
             Reset();
@@ -193,7 +212,7 @@ namespace Reaper.PR
                 Reset(); Core.Me!.Level = level; ActionHelper.Unlocked = false;
                 Assert(rotation.NextGcd() == null && rotation.NextCalls == 0, "Unavailable Communio must never fall back to reaping at the last stack");
             }
-            Reset(); FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = false;
+            Reset(); PromeRotation.TargetSelector.TargetSelectorHelper.TargetDistance = 26f;
             R.AttackRangeTargetable = false;
             Assert(rotation.NextGcd() == null && rotation.NextCalls == 0,
                 "At level 90+, reserve the last stack and wait when the target is beyond Communio's 25 m range");
@@ -211,11 +230,11 @@ namespace Reaper.PR
                 }
             }
             Reset(); Core.Me!.Level = 89;
-            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = false;
+            PromeRotation.TargetSelector.TargetSelectorHelper.TargetDistance = 26f;
             Assert(rotation.NextGcd()?.ActionId == R.VoidReaping && rotation.NextCalls == 1,
                 "Below 90, an out-of-range Communio must fall back to ordinary reaping, not submit 24398");
             Reset(); Core.Me!.Level = 89;
-            FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = false;
+            PromeRotation.TargetSelector.TargetSelectorHelper.TargetDistance = 26f;
             Assert(SpecialEnshroudRuntime.GetCommunioAction(force: true) == null,
                 "Forced hotkey/trigger action must reject targets beyond 25 m");
             new ForcedCommunioHotkey().OnClick();
@@ -227,6 +246,14 @@ namespace Reaper.PR
             Reset(); JobGaugeHelper.RPR.夜游魂 = 2; R.Qts.Remove("团契");
             Assert(rotation.NextGcd()?.ActionId == R.VoidReaping && rotation.NextCalls == 1,
                 "Automatic reaping must continue above the last stack even with Communio QT off");
+
+            Reset(); JobGaugeHelper.RPR.夜游魂 = 2; R.Qts.Add("双附体");
+            R.ArcaneCircleCooldown = 4f; R.DeathsDesignRemaining = 21.5f;
+            Assert(rotation.NextGcd()?.ActionId == R.VoidReaping,
+                "At 21.5s of Death's Design, Enshroud must not refresh at the 21s threshold");
+            R.DeathsDesignRemaining = 20.5f;
+            Assert(rotation.NextGcd()?.ActionId == R.ShadowOfDeath,
+                "Below 21s of Death's Design, Enshroud must refresh before spending a reaping proc");
 
             Reset(); JobGaugeHelper.RPR.夜游魂 = 3; R.Statuses.Add(3859);
             SpecialEnshroudRuntime.SetTimelineSettings(true, 3);
