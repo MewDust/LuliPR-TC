@@ -26,7 +26,7 @@ internal static class BundledTimelineSync
     // Only identities are compiled into the ACR. Timeline contents always come from GitHub.
     private static readonly TimelineDefinition[] Definitions =
     [
-        new("伊甸镰刀-614f92f2.json", "614f92f2-8e9b-4a66-94f8-9f7bdf8111ca", "伊甸镰刀", TimelineAvailability.Available),
+        new("伊甸镰刀-dc622ca2.json", "dc622ca2-4c4c-43a2-a1e9-3e14b399ed65", "伊甸镰刀", TimelineAvailability.Available),
         new("M12S镰刀-bc0a5751.json", "bc0a5751-8c84-469a-88bd-98c2289dd601", "M12S镰刀", TimelineAvailability.Untested),
         new("妖星镰刀.json", "396a5f80-f1c4-4e75-90ad-7d60e611bf3a", "妖星镰刀", TimelineAvailability.Unavailable),
         new("绝欧镰刀.json", "2011beac-efee-44a1-8243-eae2f08ed351", "绝欧镰刀", TimelineAvailability.Untested)
