@@ -92,8 +92,9 @@ internal static class SpecialEnshroudRuntime
     {
         var me = Core.Me;
         var target = R.Target;
-        if (me == null || ((IGameObject)me).IsDead || !R.Targetable
-            || target == null || !target.IsTargetable)
+        if (me == null || ((IGameObject)me).IsDead
+            || target == null || target.EntityId == me.EntityId
+            || target.CurrentHp <= 0 || !target.IsTargetable)
             return false;
 
         var manager = NativeActionManager.Instance();
@@ -109,7 +110,7 @@ internal static class SpecialEnshroudRuntime
         var me = Core.Me;
         var target = R.Target;
         if (!CanUseCommunio(force) || me == null || ((IGameObject)me).IsDead
-            || me.IsCasting || MoveManager.IsLocalPlayerMoving || !R.Targetable
+            || me.IsCasting || MoveManager.IsLocalPlayerMoving
             || target == null || !target.IsTargetable || !IsCommunioTargetInRange()
             || R.Recently(R.Communio, 1500)) return null;
         var manager = NativeActionManager.Instance();

@@ -15,7 +15,7 @@ namespace Dalamud.Game.ClientState.Objects.Types
     {
         public bool IsDead { get; set; }
         public bool IsCasting, IsTargetable = true;
-        public uint EntityId = 1;
+        public uint EntityId = 1, CurrentHp = 100;
         public byte Level = 100;
         public nint Address = 1;
     }
@@ -36,7 +36,7 @@ namespace LuliPR.Common
 }
 namespace PromeRotation.Core
 {
-    public static class Core { public static Dalamud.Game.ClientState.Objects.Types.IBattleChara? Me = new(); }
+    public static class Core { public static Dalamud.Game.ClientState.Objects.Types.IBattleChara? Me = new() { EntityId = 100 }; }
 }
 namespace PromeRotation.Data
 {
@@ -105,7 +105,8 @@ namespace Reaper.PR
         public static readonly System.Collections.Generic.HashSet<string> Qts = new();
         public static Dalamud.Game.ClientState.Objects.Types.IBattleChara? Target = new();
         public static bool InEnshroud => JobGaugeHelper.RPR.夜游魂 > 0;
-        public static bool Targetable => Target?.IsTargetable == true;
+        public static bool AttackRangeTargetable = true;
+        public static bool Targetable => AttackRangeTargetable && Target?.IsTargetable == true;
         public static bool Qt(string key) => Qts.Contains(key);
         public static bool Has(uint id) => Statuses.Contains(id);
         public static bool Recently(uint id, int ms) => false;
@@ -143,12 +144,13 @@ namespace Reaper.PR
         {
             SpecialEnshroudRuntime.Reset();
             AcrSettingsStore.Current = new();
-            Core.Me = new(); R.Target = new();
+            Core.Me = new() { EntityId = 100 }; R.Target = new();
             R.Statuses.Clear(); R.Statuses.Add(2593);
             R.Qts.Clear(); R.Qts.Add("团契");
             JobGaugeHelper.RPR.夜游魂 = 1;
             MoveManager.IsLocalPlayerMoving = false;
             ActionHelper.Unlocked = true;
+            R.AttackRangeTargetable = true;
             ActionUpdaterRouter.Queued.Clear();
             FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = true;
             rotation.NextCalls = 0;
@@ -165,6 +167,15 @@ namespace Reaper.PR
             Assert(SpecialEnshroudRuntime.GetCommunioAction() == null, "QT off must block direct automatic action creation");
             R.Qts.Add("团契");
             Assert(rotation.NextGcd()?.ActionId == R.Communio, "Re-enabling QT must restore ordinary selection");
+
+            Reset();
+            R.AttackRangeTargetable = false;
+            Assert(!R.Targetable && SpecialEnshroudRuntime.IsCommunioTargetInRange(),
+                "Communio range validation must not use the shorter auto-attack range");
+            Assert(rotation.NextGcd()?.ActionId == R.Communio,
+                "At 90+, submit Communio when the target is outside auto-attack range but inside its own range");
+            Assert(SpecialEnshroudRuntime.GetCommunioAction(force: true)?.ActionId == R.Communio,
+                "Forced hotkey/trigger action must work outside auto-attack range when Communio can hit");
 
             foreach (var level in new byte[] { 90, 100 })
             {
@@ -183,6 +194,7 @@ namespace Reaper.PR
                 Assert(rotation.NextGcd() == null && rotation.NextCalls == 0, "Unavailable Communio must never fall back to reaping at the last stack");
             }
             Reset(); FFXIVClientStructs.FFXIV.Client.Game.ActionManager.InCommunioRange = false;
+            R.AttackRangeTargetable = false;
             Assert(rotation.NextGcd() == null && rotation.NextCalls == 0,
                 "At level 90+, reserve the last stack and wait when the target is beyond Communio's 25 m range");
             foreach (var level in new byte[] { 80, 89 })
@@ -209,6 +221,9 @@ namespace Reaper.PR
             new ForcedCommunioHotkey().OnClick();
             Assert(ActionUpdaterRouter.Queued.Count == 0,
                 "Out-of-range forced requests must not enqueue Communio");
+            Reset(); Core.Me!.Level = 90; R.AttackRangeTargetable = false;
+            Assert(SpecialEnshroudRuntime.GetCommunioAction(force: true)?.ActionId == R.Communio,
+                "Forced Communio should depend on its 25 m range, not auto-attack range");
             Reset(); JobGaugeHelper.RPR.夜游魂 = 2; R.Qts.Remove("团契");
             Assert(rotation.NextGcd()?.ActionId == R.VoidReaping && rotation.NextCalls == 1,
                 "Automatic reaping must continue above the last stack even with Communio QT off");
