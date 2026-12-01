@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.1",
-  "Meta": {"Format":"PTL","TimelineGuid":"396a5f80-f1c4-4e75-90ad-7d60e611bf3a","Category":"normal","Roles":["D1","D2"],
+  "Version": "1.0.3",
+  "Meta": {"Format":"PTL","TimelineGuid":"dadb1b04-ef4c-4719-a9d9-319c7c649712","Category":"normal","Roles":[],
     "Name": "\u5996\u661F\u9570\u5200",
     "TerritoryId": 1363,
     "JobId": 39,
@@ -9,23 +9,9 @@
     "CreatedAt": "2026-08-19T06:07:30.1819482+08:00",
     "Opener": "\u7EDD\u4E1D\u74DC\u8D77\u624B0g\u8D77\u624B",
     "CustomOpener": null,
-    "Remark": "\u4E0D\u652F\u6301\u4E09\u661F\u5EF6\u540E\u7206\u53D1\uFF0C\u6211\u61D2\u5F97\u5199\u53D8\u91CF\np2p3\u90FD\u662F\u7559\u8D44\u6E90\u8FDB\u4E0B\u4E00p\u7684\u6253\u6CD5\uFF0Cp4\u60F3\u7092\u53EF\u4EE5\u591A\u6253\u4E00\u4E2A\u9644\u4F53\np5\u6728\u6869\u5954\u653E\u5199\u6CD5\uFF0C\u51CF\u4F24\u52A0\u8F7D\u526F\u8F74\n"
+    "Remark": "p2\u5C3E\u4E24\u4E2A\u9644\u4F53 p4\u5C3E1\u4E2A\u9644\u4F53"
   },
-  "Variables": [{
-      "Name": "P4\u7ED3\u5C3E\u6253\u51E0\u4E2A\u9644\u4F53",
-      "DefaultValue": 0,
-      "Remark": null,
-      "Options": [
-        {
-          "Label": "\u4E00\u4E2A\u9644\u4F53",
-          "Value": 0
-        },
-        {
-          "Label": "\u4E24\u4E2A\u9644\u4F53",
-          "Value": 1
-        }
-      ]
-    }],
+  "Variables": [],
   "Anchors": [
     {
       "Guid": "459d499d-e2cd-3a62-1dde-91bc420ac028",
@@ -7667,8 +7653,8 @@
     }
   ],
   "Entries": [{
-      "Guid": "d419b764-68e7-41b5-b5f6-45676ce828a6",
-      "Name": "\u884C\u4E3A\u7EC4 1",
+      "Guid": "1b20fd60-9ffd-4b56-8c14-ac54dc1e7c81",
+      "Name": "\u91CD\u7F6Eq\u5E01/\u7206\u53D1\u836F\u8BBE\u7F6E",
       "StartAnchorGuid": "459d499d-e2cd-3a62-1dde-91bc420ac028",
       "Offset": 0,
       "Enabled": true,
@@ -7711,7 +7697,7 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u57FA\\u7840\\u8FDE\u0022:true,\u0022\\u7075\\u9B42\\u5207\\u5272\u0022:true,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u6536\\u83B7\\u6708\u0022:false,\u0022\\u52FE\\u5203\u0022:false,\u0022\\u5927\\u4E30\\u6536\u0022:true,\u0022\\u4E09\\u9644\\u4F53\u0022:false,\u0022\\u5B8C\\u4EBA\u0022:true,\u0022\\u9644\\u4F53\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u53CC\\u9644\\u4F53\u0022:true,\u0022\\u7272\\u796D\u0022:true,\u0022\\u66B4\\u98DF\u0022:true,\u0022\\u66B4\\u98DF\\u524D\\u7F6E\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u81EA\\u52A8\\u771F\\u5317\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true,\u0022\\u7206\\u53D1\\u836F\u0022:true,\u0022\\u56E2\\u5951\u0022:true,\u0022\\u957F\\u81C2\\u733F\u0022:true,\u0022\\u8131\\u6218\\u64AD\\u9B42\\u79CD\u0022:true,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u63D0\\u9AD8\\u5B8C\\u4EBA\\u4F18\\u5148\\u7EA7\u0022:false}"
+                  "qtValues": "{\u0022\\u57FA\\u7840\\u8FDE\u0022:true,\u0022\\u7075\\u9B42\\u5207\\u5272\u0022:true,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u5927\\u4E30\\u6536\u0022:true,\u0022\\u5B8C\\u4EBA\u0022:true,\u0022\\u9644\\u4F53\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u53CC\\u9644\\u4F53\u0022:true,\u0022\\u4E09\\u9644\\u4F53\u0022:false,\u0022\\u7272\\u796D\u0022:true,\u0022\\u66B4\\u98DF\u0022:true,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u81EA\\u52A8\\u771F\\u5317\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true,\u0022\\u7206\\u53D1\\u836F\u0022:true,\u0022\\u63D0\\u9AD8\\u5B8C\\u4EBA\\u4F18\\u5148\\u7EA7\u0022:true,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u8131\\u6218\\u64AD\\u9B42\\u79CD\u0022:true,\u0022\\u957F\\u81C2\\u733F\u0022:true,\u0022\\u56E2\\u5951\u0022:true}"
                 }
               },
               {
@@ -7734,8 +7720,8 @@
           }]
       }
     },{
-      "Guid": "2912dd33-7d84-43ae-bbca-f1b0a42dd93f",
-      "Name": "\u884C\u4E3A\u7EC4 2",
+      "Guid": "e9630165-b58f-4ad8-9652-3af929957cb9",
+      "Name": "\u5173\u9644\u4F53",
       "StartAnchorGuid": "b108deea-4900-463e-b694-6d96bbafd73f",
       "Offset": 0,
       "Enabled": true,
@@ -7788,8 +7774,8 @@
         ]
       }
     },{
-      "Guid": "a8d695a2-73ff-4163-91ff-58cd02a9adbe",
-      "Name": "\u884C\u4E3A\u7EC4 3",
+      "Guid": "2e473b27-0a5f-4b97-89d9-f08091a20e4d",
+      "Name": "\u5F00\u9644\u4F53qt",
       "StartAnchorGuid": "fa3d75d5-73d7-4863-ae6a-69cb5da693c4",
       "Offset": 0,
       "Enabled": true,
@@ -7838,24 +7824,32 @@
               }
             ],
             "Children": null
-          },
+          }
+        ]
+      }
+    },{
+      "Guid": "3fc56ff5-52f0-4da2-a412-48206acccf33",
+      "Name": "\u5173\u95ED\u6325\u5272",
+      "StartAnchorGuid": "fa3d75d5-73d7-4863-ae6a-69cb5da693c4",
+      "Offset": 2.5,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
           {
-            "Id": 3,
-            "Name": "\u5EF6\u8FDF",
-            "Type": "delay",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": 2500,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 4,
+            "Id": 2,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
             "Enabled": true,
@@ -7866,42 +7860,34 @@
             "Condition": null,
             "Conditions": null,
             "Action": null,
-            "Actions": [
-              {
-                "Type": "luli_reaper_trigger_qt2",
-                "Qt": null,
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null,
-                "Params": {
-                  "qtValues": "{\u0022\\u9690\\u533F\\u6325\\u5272\u0022:false}"
-                }
-              }
-            ],
-            "Children": null
-          },
-          {
-            "Id": 5,
-            "Name": "\u5EF6\u8FDF",
-            "Type": "delay",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": 2550,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
             "Actions": null,
             "Children": null
-          },
+          }
+        ]
+      }
+    },{
+      "Guid": "7074317f-3ae4-4f7a-b79d-514155a03d83",
+      "Name": "\u5F3A\u5236\u9644\u4F53/\u5F00\u6325\u5272",
+      "StartAnchorGuid": "fa3d75d5-73d7-4863-ae6a-69cb5da693c4",
+      "Offset": 5,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
           {
-            "Id": 6,
+            "Id": 2,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
             "Enabled": true,
@@ -7946,8 +7932,8 @@
         ]
       }
     },{
-      "Guid": "3c5ba463-7b8d-458e-b2c5-cb279c36b0ad",
-      "Name": "\u884C\u4E3A\u7EC4 4",
+      "Guid": "f120582b-4882-4fc8-b815-59f5b95d12df",
+      "Name": "\u5F00\u6536\u83B7\u6708/\u5173\u9644\u4F53\u548C\u7206\u53D1\u836Fqt",
       "StartAnchorGuid": "2474986e-a7ad-4c95-b6b9-58db4bd4dae3",
       "Offset": 0,
       "Enabled": true,
@@ -7990,7 +7976,7 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u6536\\u83B7\\u6708\u0022:true,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u7206\\u53D1\\u836F\u0022:false}"
+                  "qtValues": "{\u0022\\u9644\\u4F53\u0022:false,\u0022\\u6536\\u83B7\\u6708\u0022:true,\u0022\\u7206\\u53D1\\u836F\u0022:false}"
                 }
               }
             ],
@@ -7998,10 +7984,10 @@
           }]
       }
     },{
-      "Guid": "c756f52c-ea9c-44ac-b316-d11e8e6e9e8f",
-      "Name": "\u884C\u4E3A\u7EC4 5",
-      "StartAnchorGuid": "7775f523-141f-4769-9d96-007c8fea958c",
-      "Offset": 0,
+      "Guid": "5122c723-8b92-4d72-accf-5dc84db8f1a7",
+      "Name": "\u5173\u6325\u5272",
+      "StartAnchorGuid": "26b85f1d-0746-4b02-b9b3-f559dc1aa11e",
+      "Offset": 0.5,
       "Enabled": true,
       "Remark": null,
       "EntryGroup": {
@@ -8020,21 +8006,6 @@
         "Children": [
           {
             "Id": 2,
-            "Name": "\u5EF6\u8FDF",
-            "Type": "delay",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": 13000,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 3,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
             "Enabled": true,
@@ -8067,9 +8038,9 @@
         ]
       }
     },{
-      "Guid": "9e5416ec-ebef-4c41-a09b-01833ea99433",
-      "Name": "\u884C\u4E3A\u7EC4 6",
-      "StartAnchorGuid": "b7c96e54-f1c4-4483-8e1d-3b0278c690a8",
+      "Guid": "fcefdc22-1706-4fdd-96aa-c1ed7a552b60",
+      "Name": "\u63D2\u79E7/\u91CD\u7F6Eqt",
+      "StartAnchorGuid": "c36f6f3b-b757-4ab9-8729-4a6e33230ebc",
       "Offset": 0,
       "Enabled": true,
       "Remark": null,
@@ -8086,53 +8057,8 @@
         "Conditions": null,
         "Action": null,
         "Actions": null,
-        "Children": [
-          {
+        "Children": [{
             "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "InstanceContentText",
-                "ActionId": null,
-                "Immediate": false,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "textId": "45505"
-                }
-              },
-              {
-                "Type": "InstanceContentText",
-                "ActionId": null,
-                "Immediate": false,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "textId": "45513"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 3,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
             "Enabled": true,
@@ -8155,46 +8081,7 @@
                 "HighPriority": false,
                 "TargetMode": null,
                 "Mode": null
-              }
-            ],
-            "Children": null
-          }
-        ]
-      }
-    },{
-      "Guid": "bf3c9d66-ddd8-4be7-abd9-187926a41478",
-      "Name": "\u884C\u4E3A\u7EC4 7",
-      "StartAnchorGuid": "c36f6f3b-b757-4ab9-8729-4a6e33230ebc",
-      "Offset": 0,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [
-          {
-            "Id": 2,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
+              },
               {
                 "Type": "luli_reaper_trigger_qt2",
                 "Qt": null,
@@ -8207,17 +8094,16 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u9644\\u4F53\u0022:true}"
+                  "qtValues": "{\u0022\\u9644\\u4F53\u0022:true,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true}"
                 }
               }
             ],
             "Children": null
-          }
-        ]
+          }]
       }
     },{
-      "Guid": "c0576ecf-99a6-4b39-aaae-883e3ace0329",
-      "Name": "\u884C\u4E3A\u7EC4 8",
+      "Guid": "cf26edcb-6ab8-4757-9152-d03147773889",
+      "Name": "\u9009\u4E2D\u5361\u592B\u5361",
       "StartAnchorGuid": "f782f007-3212-4344-80dd-deffec9e225a",
       "Offset": 0,
       "Enabled": true,
@@ -8268,8 +8154,8 @@
         ]
       }
     },{
-      "Guid": "6f5a36a8-d259-4d58-aa06-3c8a489b6722",
-      "Name": "\u884C\u4E3A\u7EC4 9",
+      "Guid": "264abe0d-4cf5-4d85-b91b-fe69680722bb",
+      "Name": "\u5F3A\u5236\u6536\u83B7\u6708",
       "StartAnchorGuid": "14233d90-8b1e-45ec-b989-2edf89ca34e8",
       "Offset": 0,
       "Enabled": true,
@@ -8319,10 +8205,10 @@
         ]
       }
     },{
-      "Guid": "3957b825-a466-4189-a506-87c06750913d",
-      "Name": "\u884C\u4E3A\u7EC4 10",
-      "StartAnchorGuid": "1f37d8b5-6ca0-438d-a182-f1b24e7147d3",
-      "Offset": 1,
+      "Guid": "2db290c3-7a40-4314-b020-dcb22391e671",
+      "Name": "\u5F00\u503E\u659C\u6325\u5272qt",
+      "StartAnchorGuid": "cb18a5c5-1727-4dc1-b01c-c8ca7beb1786",
+      "Offset": 0,
       "Enabled": true,
       "Remark": null,
       "EntryGroup": {
@@ -8364,7 +8250,7 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:true}"
+                  "qtValues": "{\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:true}"
                 }
               }
             ],
@@ -8373,9 +8259,9 @@
         ]
       }
     },{
-      "Guid": "9870457a-8419-4398-bd70-ee02df65cff4",
-      "Name": "\u884C\u4E3A\u7EC4 11",
-      "StartAnchorGuid": "2f4fa288-bfd8-47b2-ab87-f3bf6796889f",
+      "Guid": "e9f71393-a4d5-4ff8-8072-ac1107c347c0",
+      "Name": "\u795E\u79D8\u73AF\u9644\u4F53\u76F8\u5173",
+      "StartAnchorGuid": "cb18a5c5-1727-4dc1-b01c-c8ca7beb1786",
       "Offset": 0,
       "Enabled": true,
       "Remark": null,
@@ -8405,38 +8291,15 @@
             "Condition": null,
             "Conditions": [
               {
-                "Type": "luli_general_target_condition",
-                "ActionId": null,
-                "Immediate": true,
+                "Type": "SkillCooldown",
+                "ActionId": 24405,
+                "Immediate": false,
                 "Target": null,
                 "BuffId": null,
-                "Mode": null,
+                "Mode": "\u003C=",
                 "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "target": "1",
-                  "enabled": "True",
-                  "changeSelectorMode": "False",
-                  "selectorMode": "0",
-                  "needTargetable": "False",
-                  "secondary": "0",
-                  "filters": "[{\u0022Filter\u0022:3,\u0022Remark\u0022:\u0022\u0022,\u0022StrParam1\u0022:\u0022\u0022,\u0022UintParam1\u0022:0,\u0022FloatParam1\u0022:6,\u0022LeftTime\u0022:0,\u0022CompareType\u0022:5,\u0022BuffCompareType\u0022:3,\u0022Nearest\u0022:false}]"
-                }
-              },
-              {
-                "Type": "luli_reaper_trigger_lemure_shroud",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "threshold": "4"
-                }
+                "Value": 5,
+                "Negate": false
               }
             ],
             "Action": null,
@@ -8445,21 +8308,6 @@
           },
           {
             "Id": 3,
-            "Name": "\u5EF6\u8FDF",
-            "Type": "delay",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": 500,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 4,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
             "Enabled": true,
@@ -8476,12 +8324,27 @@
                 "Qt": null,
                 "Enabled": false,
                 "Message": null,
-                "ActionId": 24398,
-                "SkillType": "Gcd",
-                "Target": "Target",
+                "ActionId": 24394,
+                "SkillType": "OffGcd",
+                "Target": "Self",
                 "HighPriority": false,
                 "TargetMode": null,
                 "Mode": null
+              },
+              {
+                "Type": "luli_reaper_trigger_qt2",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "qtValues": "{\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:true}"
+                }
               }
             ],
             "Children": null
@@ -8489,8 +8352,63 @@
         ]
       }
     },{
-      "Guid": "a7c6ef06-e8bb-479a-a88e-3008002a0000",
-      "Name": "\u884C\u4E3A\u7EC4 12",
+      "Guid": "722444f4-c126-441a-800a-e566801e3bfa",
+      "Name": "\u5F3A\u5236\u56E2\u5951",
+      "StartAnchorGuid": "2f4fa288-bfd8-47b2-ab87-f3bf6796889f",
+      "Offset": 0,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "luli_reaper_special_enshroud_communio",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "enabled": "True",
+                  "lemureShrouds": "5"
+                }
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "54ed8fb6-8340-4e30-8b16-e64c840f5f9f",
+      "Name": "\u884C\u4E3A\u7EC4 14",
       "StartAnchorGuid": "2f4fa288-bfd8-47b2-ab87-f3bf6796889f",
       "Offset": 0.5,
       "Enabled": true,
@@ -8511,74 +8429,7 @@
         "Children": [
           {
             "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "luli_general_target_condition",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "target": "1",
-                  "enabled": "True",
-                  "changeSelectorMode": "False",
-                  "selectorMode": "0",
-                  "needTargetable": "False",
-                  "secondary": "0",
-                  "filters": "[{\u0022Filter\u0022:3,\u0022Remark\u0022:\u0022\u0022,\u0022StrParam1\u0022:\u0022\u0022,\u0022UintParam1\u0022:0,\u0022FloatParam1\u0022:2,\u0022LeftTime\u0022:0,\u0022CompareType\u0022:5,\u0022BuffCompareType\u0022:3,\u0022Nearest\u0022:false}]"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 3,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "luli_reaper_trigger_qt2",
-                "Qt": null,
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null,
-                "Params": {
-                  "qtValues": "{\u0022\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u9644\\u4F53\u0022:false}"
-                }
-              }
-            ],
-            "Children": null
-          },
-          {
-            "Id": 4,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Name": "kfk\u8840\u91CF\uFF1C1",
             "Type": "condition",
             "Enabled": true,
             "Remark": null,
@@ -8606,42 +8457,6 @@
                   "secondary": "0",
                   "filters": "[{\u0022Filter\u0022:3,\u0022Remark\u0022:\u0022\u0022,\u0022StrParam1\u0022:\u0022\u0022,\u0022UintParam1\u0022:0,\u0022FloatParam1\u0022:1,\u0022LeftTime\u0022:0,\u0022CompareType\u0022:5,\u0022BuffCompareType\u0022:3,\u0022Nearest\u0022:false}]"
                 }
-              },
-              {
-                "Type": "luli_reaper_shroud_gauge",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "operator": "0",
-                  "value": "100",
-                  "useRange": "False",
-                  "minValue": "0",
-                  "maxValue": "0"
-                }
-              },
-              {
-                "Type": "luli_reaper_soul_gauge",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "operator": "0",
-                  "value": "50",
-                  "useRange": "False",
-                  "minValue": "0",
-                  "maxValue": "0"
-                }
               }
             ],
             "Action": null,
@@ -8649,8 +8464,8 @@
             "Children": null
           },
           {
-            "Id": 5,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Id": 3,
+            "Name": "\u5173\u9644\u4F53",
             "Type": "action",
             "Enabled": true,
             "Remark": null,
@@ -8673,7 +8488,7 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u57FA\\u7840\\u8FDE\u0022:false}"
+                  "qtValues": "{\u0022\\u9644\\u4F53\u0022:false}"
                 }
               }
             ],
@@ -8682,10 +8497,10 @@
         ]
       }
     },{
-      "Guid": "7fd113ca-91ad-4128-94c6-869f57d941b9",
-      "Name": "\u884C\u4E3A\u7EC4 13",
-      "StartAnchorGuid": "1e2767d5-538c-4f2f-8411-31e214842159",
-      "Offset": 0,
+      "Guid": "39680a4b-07ae-4e79-9e70-ce9e7493770b",
+      "Name": "\u5173\u95ED\u6325\u5272",
+      "StartAnchorGuid": "d5823b61-08a2-49bd-9285-69c477c6ae76",
+      "Offset": 5.5,
       "Enabled": true,
       "Remark": null,
       "EntryGroup": {
@@ -8727,7 +8542,7 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false}"
+                  "qtValues": "{\u0022\\u9690\\u533F\\u6325\\u5272\u0022:false}"
                 }
               }
             ],
@@ -8736,8 +8551,8 @@
         ]
       }
     },{
-      "Guid": "136de828-ea8b-4846-b242-d79c22460c28",
-      "Name": "\u884C\u4E3A\u7EC4 14",
+      "Guid": "a75837fa-3ee7-4642-8b39-74de48f589a8",
+      "Name": "\u91CD\u7F6Eqt/\u5173\u95ED\u7279\u6B8A\u56E2\u5951",
       "StartAnchorGuid": "702672a0-c1a0-424e-bf6f-877de67c9dac",
       "Offset": 0,
       "Enabled": true,
@@ -8770,16 +8585,20 @@
             "Action": null,
             "Actions": [
               {
-                "Type": "ForceUseSkill",
+                "Type": "luli_reaper_special_enshroud_communio",
                 "Qt": null,
-                "Enabled": false,
+                "Enabled": true,
                 "Message": null,
-                "ActionId": 24387,
-                "SkillType": "Gcd",
-                "Target": "Self",
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
                 "HighPriority": false,
                 "TargetMode": null,
-                "Mode": null
+                "Mode": null,
+                "Params": {
+                  "enabled": "False",
+                  "lemureShrouds": "1"
+                }
               },
               {
                 "Type": "luli_reaper_trigger_qt2",
@@ -8793,7 +8612,7 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u6536\\u83B7\\u6708\u0022:false}"
+                  "qtValues": "{\u0022\\u7206\\u53D1\\u836F\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u57FA\\u7840\\u8FDE\u0022:true}"
                 }
               }
             ],
@@ -8802,8 +8621,62 @@
         ]
       }
     },{
-      "Guid": "c40d71e3-4bc1-4634-b084-42e863920d9d",
-      "Name": "\u9009\u4E2D\u5361\u5965\u65AF",
+      "Guid": "ed01daad-617f-46dd-9a74-4574cb02eaa2",
+      "Name": "\u63D2\u79E7",
+      "StartAnchorGuid": "702672a0-c1a0-424e-bf6f-877de67c9dac",
+      "Offset": 0,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "ForceUseLocation",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": 24387,
+                "SkillType": "Gcd",
+                "Target": "Self",
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "PositionX": 0,
+                "PositionY": 0,
+                "PositionZ": 0
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "dd7c09ae-0e0d-4514-a4fd-30d7e2ab25e1",
+      "Name": "\u9009\u4E2D\u5361\u5965\u65AF/\u68C0\u6D4B\u84DD\u91CF\u51B3\u5B9A\u9644\u4F53\u8F74",
       "StartAnchorGuid": "c518bf2f-b9bb-4404-ad72-ce7ded969223",
       "Offset": 0,
       "Enabled": true,
@@ -8845,7 +8718,7 @@
                 "Target": null,
                 "HighPriority": false,
                 "TargetMode": "DataId",
-                "TargetDataId": 19580,
+                "TargetDataId": 19508,
                 "Mode": null
               }
             ],
@@ -8854,8 +8727,8 @@
         ]
       }
     },{
-      "Guid": "5794fd15-aa9c-4e2b-a6ba-0279faa33a83",
-      "Name": "\u884C\u4E3A\u7EC4 16",
+      "Guid": "09a45d60-57f3-42bf-9f18-d908663f8bbb",
+      "Name": "\u9644\u4F53\u8F74",
       "StartAnchorGuid": "c518bf2f-b9bb-4404-ad72-ce7ded969223",
       "Offset": 0,
       "Enabled": true,
@@ -8875,8 +8748,56 @@
         "Actions": null,
         "Children": [{
             "Id": 2,
-            "Name": "\u65B0\u5E76\u884C\u8282\u70B9",
-            "Type": "parallel",
+            "Name": "\u84DD\u91CF60-80/\u66B4\u98DF\u547D\u4E2D",
+            "Type": "condition",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": "immediate",
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": [
+              {
+                "Type": "luli_reaper_shroud_gauge",
+                "ActionId": null,
+                "Immediate": true,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": null,
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "operator": "0",
+                  "value": "0",
+                  "useRange": "True",
+                  "minValue": "60",
+                  "maxValue": "80"
+                }
+              },
+              {
+                "Type": "ActionEffect",
+                "ActionId": null,
+                "Immediate": false,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": "24393",
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "sourceMode": "Player",
+                  "targetMode": "Any"
+                }
+              }
+            ],
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },{
+            "Id": 3,
+            "Name": "\u5F00\u9644\u4F53/\u5355\u9644\u4F53qt",
+            "Type": "action",
             "Enabled": true,
             "Remark": null,
             "DelayMs": null,
@@ -8885,541 +8806,89 @@
             "Condition": null,
             "Conditions": null,
             "Action": null,
-            "Actions": null,
-            "Children": [
+            "Actions": [
               {
-                "Id": 3,
-                "Name": "\u65B0\u4E32\u884C\u8282\u70B9",
-                "Type": "serial",
+                "Type": "luli_reaper_trigger_qt2",
+                "Qt": null,
                 "Enabled": true,
-                "Remark": null,
-                "DelayMs": null,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
                 "Mode": null,
-                "UseAndLogic": null,
-                "Condition": null,
-                "Conditions": null,
-                "Action": null,
-                "Actions": null,
-                "Children": [
-                  {
-                    "Id": 4,
-                    "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-                    "Type": "condition",
-                    "Enabled": true,
-                    "Remark": null,
-                    "DelayMs": null,
-                    "Mode": "wait",
-                    "UseAndLogic": null,
-                    "Condition": null,
-                    "Conditions": [
-                      {
-                        "Type": "luli_reaper_shroud_gauge",
-                        "ActionId": null,
-                        "Immediate": true,
-                        "Target": null,
-                        "BuffId": null,
-                        "Mode": null,
-                        "Regex": null,
-                        "Value": null,
-                        "Negate": false,
-                        "Params": {
-                          "operator": "0",
-                          "value": "0",
-                          "useRange": "True",
-                          "minValue": "60",
-                          "maxValue": "80"
-                        }
-                      }
-                    ],
-                    "Action": null,
-                    "Actions": null,
-                    "Children": null
-                  },
-                  {
-                    "Id": 5,
-                    "Name": "\u65B0\u4E32\u884C\u8282\u70B9",
-                    "Type": "serial",
-                    "Enabled": true,
-                    "Remark": null,
-                    "DelayMs": null,
-                    "Mode": null,
-                    "UseAndLogic": null,
-                    "Condition": null,
-                    "Conditions": null,
-                    "Action": null,
-                    "Actions": null,
-                    "Children": [
-                      {
-                        "Id": 6,
-                        "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-                        "Type": "condition",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": "wait",
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": [
-                          {
-                            "Type": "ActionEffect",
-                            "ActionId": null,
-                            "Immediate": false,
-                            "Target": null,
-                            "BuffId": null,
-                            "Mode": null,
-                            "Regex": "24393",
-                            "Value": null,
-                            "Negate": false,
-                            "Params": {
-                              "sourceMode": "Any",
-                              "targetMode": "Any"
-                            }
-                          }
-                        ],
-                        "Action": null,
-                        "Actions": null,
-                        "Children": null
-                      },
-                      {
-                        "Id": 7,
-                        "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-                        "Type": "action",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": null,
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": null,
-                        "Action": null,
-                        "Actions": [
-                          {
-                            "Type": "luli_reaper_trigger_qt2",
-                            "Qt": null,
-                            "Enabled": true,
-                            "Message": null,
-                            "ActionId": null,
-                            "SkillType": null,
-                            "Target": null,
-                            "HighPriority": false,
-                            "TargetMode": null,
-                            "Mode": null,
-                            "Params": {
-                              "qtValues": "{\u0022\\u9644\\u4F53\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:true}"
-                            }
-                          }
-                        ],
-                        "Children": null
-                      },
-                      {
-                        "Id": 8,
-                        "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-                        "Type": "condition",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": "wait",
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": [
-                          {
-                            "Type": "ActionEffect",
-                            "ActionId": null,
-                            "Immediate": false,
-                            "Target": null,
-                            "BuffId": null,
-                            "Mode": null,
-                            "Regex": "24394",
-                            "Value": null,
-                            "Negate": false,
-                            "Params": {
-                              "sourceMode": "Any",
-                              "targetMode": "Any"
-                            }
-                          }
-                        ],
-                        "Action": null,
-                        "Actions": null,
-                        "Children": null
-                      },
-                      {
-                        "Id": 9,
-                        "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-                        "Type": "action",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": null,
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": null,
-                        "Action": null,
-                        "Actions": [
-                          {
-                            "Type": "luli_reaper_trigger_qt2",
-                            "Qt": null,
-                            "Enabled": true,
-                            "Message": null,
-                            "ActionId": null,
-                            "SkillType": null,
-                            "Target": null,
-                            "HighPriority": false,
-                            "TargetMode": null,
-                            "Mode": null,
-                            "Params": {
-                              "qtValues": "{\u0022\\u9644\\u4F53\u0022:false,\u0022\\u5355\\u9644\\u4F53\u0022:false}"
-                            }
-                          }
-                        ],
-                        "Children": null
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "Id": 10,
-                "Name": "\u65B0\u4E32\u884C\u8282\u70B9",
-                "Type": "serial",
-                "Enabled": true,
-                "Remark": null,
-                "DelayMs": null,
-                "Mode": null,
-                "UseAndLogic": null,
-                "Condition": null,
-                "Conditions": null,
-                "Action": null,
-                "Actions": null,
-                "Children": [
-                  {
-                    "Id": 11,
-                    "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-                    "Type": "condition",
-                    "Enabled": true,
-                    "Remark": null,
-                    "DelayMs": null,
-                    "Mode": "wait",
-                    "UseAndLogic": null,
-                    "Condition": null,
-                    "Conditions": [
-                      {
-                        "Type": "luli_reaper_shroud_gauge",
-                        "ActionId": null,
-                        "Immediate": true,
-                        "Target": null,
-                        "BuffId": null,
-                        "Mode": null,
-                        "Regex": null,
-                        "Value": null,
-                        "Negate": false,
-                        "Params": {
-                          "operator": "3",
-                          "value": "90",
-                          "useRange": "False",
-                          "minValue": "0",
-                          "maxValue": "0"
-                        }
-                      },
-                      {
-                        "Type": "luli_reaper_soul_gauge",
-                        "ActionId": null,
-                        "Immediate": true,
-                        "Target": null,
-                        "BuffId": null,
-                        "Mode": null,
-                        "Regex": null,
-                        "Value": null,
-                        "Negate": false,
-                        "Params": {
-                          "operator": "2",
-                          "value": "50",
-                          "useRange": "False",
-                          "minValue": "0",
-                          "maxValue": "0"
-                        }
-                      }
-                    ],
-                    "Action": null,
-                    "Actions": null,
-                    "Children": null
-                  },
-                  {
-                    "Id": 12,
-                    "Name": "\u65B0\u4E32\u884C\u8282\u70B9",
-                    "Type": "serial",
-                    "Enabled": true,
-                    "Remark": null,
-                    "DelayMs": null,
-                    "Mode": null,
-                    "UseAndLogic": null,
-                    "Condition": null,
-                    "Conditions": null,
-                    "Action": null,
-                    "Actions": null,
-                    "Children": [
-                      {
-                        "Id": 13,
-                        "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-                        "Type": "condition",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": "wait",
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": [
-                          {
-                            "Type": "TargetSelectable",
-                            "ActionId": 19508,
-                            "Immediate": false,
-                            "Target": null,
-                            "BuffId": null,
-                            "Mode": null,
-                            "Regex": null,
-                            "Value": 1,
-                            "Negate": false
-                          }
-                        ],
-                        "Action": null,
-                        "Actions": null,
-                        "Children": null
-                      },
-                      {
-                        "Id": 14,
-                        "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-                        "Type": "action",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": null,
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": null,
-                        "Action": null,
-                        "Actions": [
-                          {
-                            "Type": "ForceUseSkill",
-                            "Qt": null,
-                            "Enabled": false,
-                            "Message": null,
-                            "ActionId": 24394,
-                            "SkillType": "OffGcd",
-                            "Target": "Self",
-                            "HighPriority": false,
-                            "TargetMode": null,
-                            "Mode": null
-                          }
-                        ],
-                        "Children": null
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "Id": 15,
-                "Name": "\u65B0\u4E32\u884C\u8282\u70B9",
-                "Type": "serial",
-                "Enabled": true,
-                "Remark": null,
-                "DelayMs": null,
-                "Mode": null,
-                "UseAndLogic": null,
-                "Condition": null,
-                "Conditions": null,
-                "Action": null,
-                "Actions": null,
-                "Children": [
-                  {
-                    "Id": 16,
-                    "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-                    "Type": "condition",
-                    "Enabled": true,
-                    "Remark": null,
-                    "DelayMs": null,
-                    "Mode": "wait",
-                    "UseAndLogic": null,
-                    "Condition": null,
-                    "Conditions": [
-                      {
-                        "Type": "luli_reaper_shroud_gauge",
-                        "ActionId": null,
-                        "Immediate": true,
-                        "Target": null,
-                        "BuffId": null,
-                        "Mode": null,
-                        "Regex": null,
-                        "Value": null,
-                        "Negate": false,
-                        "Params": {
-                          "operator": "3",
-                          "value": "90",
-                          "useRange": "False",
-                          "minValue": "0",
-                          "maxValue": "0"
-                        }
-                      },
-                      {
-                        "Type": "luli_reaper_soul_gauge",
-                        "ActionId": null,
-                        "Immediate": true,
-                        "Target": null,
-                        "BuffId": null,
-                        "Mode": null,
-                        "Regex": null,
-                        "Value": null,
-                        "Negate": false,
-                        "Params": {
-                          "operator": "4",
-                          "value": "50",
-                          "useRange": "False",
-                          "minValue": "0",
-                          "maxValue": "0"
-                        }
-                      }
-                    ],
-                    "Action": null,
-                    "Actions": null,
-                    "Children": null
-                  },
-                  {
-                    "Id": 17,
-                    "Name": "\u65B0\u4E32\u884C\u8282\u70B9",
-                    "Type": "serial",
-                    "Enabled": true,
-                    "Remark": null,
-                    "DelayMs": null,
-                    "Mode": null,
-                    "UseAndLogic": null,
-                    "Condition": null,
-                    "Conditions": null,
-                    "Action": null,
-                    "Actions": null,
-                    "Children": [
-                      {
-                        "Id": 18,
-                        "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-                        "Type": "condition",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": "wait",
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": [
-                          {
-                            "Type": "TargetSelectable",
-                            "ActionId": 19508,
-                            "Immediate": false,
-                            "Target": null,
-                            "BuffId": null,
-                            "Mode": null,
-                            "Regex": null,
-                            "Value": 1,
-                            "Negate": false
-                          }
-                        ],
-                        "Action": null,
-                        "Actions": null,
-                        "Children": null
-                      },
-                      {
-                        "Id": 19,
-                        "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-                        "Type": "action",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": null,
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": null,
-                        "Action": null,
-                        "Actions": [
-                          {
-                            "Type": "ForceUseSkill",
-                            "Qt": null,
-                            "Enabled": false,
-                            "Message": null,
-                            "ActionId": 24380,
-                            "SkillType": "Gcd",
-                            "Target": "Target",
-                            "HighPriority": false,
-                            "TargetMode": null,
-                            "Mode": null
-                          }
-                        ],
-                        "Children": null
-                      },
-                      {
-                        "Id": 20,
-                        "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-                        "Type": "condition",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": "wait",
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": [
-                          {
-                            "Type": "ActionEffect",
-                            "ActionId": null,
-                            "Immediate": false,
-                            "Target": null,
-                            "BuffId": null,
-                            "Mode": null,
-                            "Regex": "24380",
-                            "Value": null,
-                            "Negate": false,
-                            "Params": {
-                              "sourceMode": "Any",
-                              "targetMode": "Any"
-                            }
-                          }
-                        ],
-                        "Action": null,
-                        "Actions": null,
-                        "Children": null
-                      },
-                      {
-                        "Id": 21,
-                        "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-                        "Type": "action",
-                        "Enabled": true,
-                        "Remark": null,
-                        "DelayMs": null,
-                        "Mode": null,
-                        "UseAndLogic": null,
-                        "Condition": null,
-                        "Conditions": null,
-                        "Action": null,
-                        "Actions": [
-                          {
-                            "Type": "ForceUseSkill",
-                            "Qt": null,
-                            "Enabled": false,
-                            "Message": null,
-                            "ActionId": 24394,
-                            "SkillType": "OffGcd",
-                            "Target": "Self",
-                            "HighPriority": false,
-                            "TargetMode": null,
-                            "Mode": null
-                          }
-                        ],
-                        "Children": null
-                      }
-                    ]
-                  }
-                ]
+                "Params": {
+                  "qtValues": "{\u0022\\u9644\\u4F53\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:true}"
+                }
               }
-            ]
+            ],
+            "Children": null
+          },{
+            "Id": 4,
+            "Name": "\u7B49\u5F85\u9644\u4F53\u91CA\u653E",
+            "Type": "condition",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": "wait",
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": [
+              {
+                "Type": "ActionEffect",
+                "ActionId": null,
+                "Immediate": false,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": "24394",
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "sourceMode": "Any",
+                  "targetMode": "Any"
+                }
+              }
+            ],
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },{
+            "Id": 5,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "luli_reaper_trigger_qt2",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "qtValues": "{\u0022\\u9644\\u4F53\u0022:false,\u0022\\u5355\\u9644\\u4F53\u0022:false}"
+                }
+              }
+            ],
+            "Children": null
           }]
       }
     },{
-      "Guid": "7a39ee23-66cc-4035-9aa1-bd27778cffee",
-      "Name": "\u884C\u4E3A\u7EC4 17",
+      "Guid": "d81655e6-6738-4a97-982d-1d25e7928963",
+      "Name": "\u5F00\u9644\u4F53 \u5173\u95ED\u7272\u796D",
       "StartAnchorGuid": "02a08808-47f7-467a-84eb-e1d4768fea09",
       "Offset": 0,
       "Enabled": true,
@@ -9472,8 +8941,8 @@
         ]
       }
     },{
-      "Guid": "93c13403-c277-47ce-98f2-7e6e5a91b7f9",
-      "Name": "\u884C\u4E3A\u7EC4 18",
+      "Guid": "5181a25a-58cd-4e79-ac6f-822649e2deaa",
+      "Name": "\u53CC\u76EE\u6807\u5904\u7406",
       "StartAnchorGuid": "8c3b2d3e-dde2-4586-a4d7-d39868d81099",
       "Offset": 0,
       "Enabled": true,
@@ -9491,10 +8960,9 @@
         "Conditions": null,
         "Action": null,
         "Actions": null,
-        "Children": [
-          {
+        "Children": [{
             "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Name": "\u68C0\u6D4B\u53CC\u76EE\u6807/\u81EA\u8EAB\u65E0\u51B3\u6218buff",
             "Type": "condition",
             "Enabled": true,
             "Remark": null,
@@ -9516,15 +8984,34 @@
                 "Params": {
                   "threshold": "2"
                 }
+              },
+              {
+                "Type": "luli_general_target_condition",
+                "ActionId": null,
+                "Immediate": true,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": null,
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "target": "0",
+                  "enabled": "True",
+                  "changeSelectorMode": "False",
+                  "selectorMode": "0",
+                  "needTargetable": "False",
+                  "secondary": "0",
+                  "filters": "[{\u0022Filter\u0022:8,\u0022Remark\u0022:\u0022\u0022,\u0022StrParam1\u0022:\u0022\u0022,\u0022UintParam1\u0022:4192,\u0022FloatParam1\u0022:0,\u0022LeftTime\u0022:0,\u0022CompareType\u0022:5,\u0022BuffCompareType\u0022:3,\u0022Nearest\u0022:false}]"
+                }
               }
             ],
             "Action": null,
             "Actions": null,
             "Children": null
-          },
-          {
+          },{
             "Id": 3,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Name": "\u7FA4\u70D9\u5370/\u5F00\u7272\u796D",
             "Type": "action",
             "Enabled": true,
             "Remark": null,
@@ -9577,10 +9064,9 @@
               }
             ],
             "Children": null
-          },
-          {
+          },{
             "Id": 4,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Name": "\u68C0\u6D4B\u7FA4\u70D9\u5370\u547D\u4E2D",
             "Type": "condition",
             "Enabled": true,
             "Remark": null,
@@ -9608,10 +9094,9 @@
             "Action": null,
             "Actions": null,
             "Children": null
-          },
-          {
+          },{
             "Id": 5,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Name": "\u9009\u4E2D\u5361\u5965\u65AF",
             "Type": "action",
             "Enabled": true,
             "Remark": null,
@@ -9637,12 +9122,11 @@
               }
             ],
             "Children": null
-          }
-        ]
+          }]
       }
     },{
-      "Guid": "d39eb353-39e6-40d8-abbc-7d72939d7d49",
-      "Name": "\u884C\u4E3A\u7EC4 19",
+      "Guid": "fd74499a-4a3e-40c1-94a4-6a2d819710db",
+      "Name": "\u5F00\u542F\u6536\u83B7\u6708",
       "StartAnchorGuid": "ca3e9a36-c71b-4bdc-bd2e-c6f18d4bb4fe",
       "Offset": 0,
       "Enabled": true,
@@ -9695,9 +9179,9 @@
         ]
       }
     },{
-      "Guid": "9415bb88-462c-4575-922d-90460b2ba327",
-      "Name": "\u884C\u4E3A\u7EC4 20",
-      "StartAnchorGuid": "3c8f130c-e24c-432f-9481-36d5e443a38e",
+      "Guid": "7f116afc-a1fe-45e7-af63-70a248903c33",
+      "Name": "\u4E3A\u8FDB\u5165p4\u505A\u8D44\u6E90\u89C4\u5212",
+      "StartAnchorGuid": "37a2ce1f-3353-44fb-b230-e110a98682ee",
       "Offset": 0,
       "Enabled": true,
       "Remark": null,
@@ -9740,7 +9224,7 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u5927\\u4E30\\u6536\u0022:false,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:false,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:true}"
+                  "qtValues": "{\u0022\\u9644\\u4F53\u0022:false,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:false,\u0022\\u5927\\u4E30\\u6536\u0022:false,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:true}"
                 }
               }
             ],
@@ -9749,8 +9233,8 @@
         ]
       }
     },{
-      "Guid": "7d4f8ffb-0c12-49b1-ac09-d2fbf5a4840e",
-      "Name": "\u884C\u4E3A\u7EC4 21",
+      "Guid": "0638818c-71d8-4f4a-8f0b-0e0c9ba40f1f",
+      "Name": "\u884C\u4E3A\u7EC4 24",
       "StartAnchorGuid": "c555a44a-6fde-4c5a-869f-4730463536ac",
       "Offset": 0,
       "Enabled": true,
@@ -9768,10 +9252,9 @@
         "Conditions": null,
         "Action": null,
         "Actions": null,
-        "Children": [
-          {
+        "Children": [{
             "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Name": "\u68C0\u6D4B\u795E\u79D8\u73AF\u8F6C\u597D",
             "Type": "condition",
             "Enabled": true,
             "Remark": null,
@@ -9795,10 +9278,9 @@
             "Action": null,
             "Actions": null,
             "Children": null
-          },
-          {
+          },{
             "Id": 3,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Name": "\u5F3A\u5236\u795E\u79D8\u73AF",
             "Type": "action",
             "Enabled": true,
             "Remark": null,
@@ -9823,12 +9305,11 @@
               }
             ],
             "Children": null
-          }
-        ]
+          }]
       }
     },{
-      "Guid": "e516592d-bf04-4a24-981a-7658b85df539",
-      "Name": "\u884C\u4E3A\u7EC4 22",
+      "Guid": "49125837-8b1b-4d7b-9a35-6c9694c128bb",
+      "Name": "\u5173\u95ED\u6325\u5272",
       "StartAnchorGuid": "c143c1f4-d570-4b46-bb68-028eed28bc82",
       "Offset": 0,
       "Enabled": true,
@@ -9881,10 +9362,10 @@
         ]
       }
     },{
-      "Guid": "8ebe2ccd-350e-4e33-85db-ac00104edb06",
-      "Name": "\u884C\u4E3A\u7EC4 23",
+      "Guid": "076f27e2-751c-4794-9d54-d09ec9af68f0",
+      "Name": "\u9009\u4E2Dp4\u5361\u592B\u5361",
       "StartAnchorGuid": "662e9ba9-ca4c-474d-837a-763222c09a28",
-      "Offset": 0,
+      "Offset": 2,
       "Enabled": true,
       "Remark": null,
       "EntryGroup": {
@@ -9903,61 +9384,7 @@
         "Children": [
           {
             "Id": 2,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "luli_reaper_trigger_qt2",
-                "Qt": null,
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null,
-                "Params": {
-                  "qtValues": "{\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u9644\\u4F53\u0022:true,\u0022\\u5927\\u4E30\\u6536\u0022:true,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true}"
-                }
-              }
-            ],
-            "Children": null
-          }
-        ]
-      }
-    },{
-      "Guid": "f4ddd74c-f5a9-48ed-b674-2c212ff3ca01",
-      "Name": "\u884C\u4E3A\u7EC4 24",
-      "StartAnchorGuid": "662e9ba9-ca4c-474d-837a-763222c09a28",
-      "Offset": 0.5,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [
-          {
-            "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Name": "\u7B49\u5F85\u5361\u592B\u5361\u53EF\u9009\u4E2D",
             "Type": "condition",
             "Enabled": true,
             "Remark": null,
@@ -9984,7 +9411,7 @@
           },
           {
             "Id": 3,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Name": "\u9009\u4E2D\u5361\u592B\u5361",
             "Type": "action",
             "Enabled": true,
             "Remark": null,
@@ -10007,18 +9434,6 @@
                 "TargetMode": "DataId",
                 "TargetDataId": 18475,
                 "Mode": null
-              },
-              {
-                "Type": "ForceUseSkill",
-                "Qt": null,
-                "Enabled": false,
-                "Message": null,
-                "ActionId": 24385,
-                "SkillType": "Gcd",
-                "Target": "Target",
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
               }
             ],
             "Children": null
@@ -10026,8 +9441,8 @@
         ]
       }
     },{
-      "Guid": "6165c09c-2584-48f5-9be1-fd8614c84a05",
-      "Name": "\u884C\u4E3A\u7EC4 25",
+      "Guid": "102e6a0f-4916-45fe-9705-474b11bfd4ac",
+      "Name": "\u884C\u4E3A\u7EC4 27",
       "StartAnchorGuid": "ed10cfbf-9015-43e3-b0fd-a800f37b9068",
       "Offset": 0,
       "Enabled": true,
@@ -10045,39 +9460,9 @@
         "Conditions": null,
         "Action": null,
         "Actions": null,
-        "Children": [{
+        "Children": [
+          {
             "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "TimelineVariable",
-                "ActionId": null,
-                "Immediate": false,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "name": "P4\u7ED3\u5C3E\u6253\u51E0\u4E2A\u9644\u4F53",
-                  "compare": "==",
-                  "value": "0"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },{
-            "Id": 3,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
             "Enabled": true,
@@ -10106,97 +9491,12 @@
               }
             ],
             "Children": null
-          }]
-      }
-    },{
-      "Guid": "c5d7598c-a04c-4c26-b345-cffcb062cf5b",
-      "Name": "\u884C\u4E3A\u7EC4 26",
-      "StartAnchorGuid": "abc5ea1d-3acf-4c67-beb8-70d032719d6e",
-      "Offset": 0,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [
-          {
-            "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "TimelineVariable",
-                "ActionId": null,
-                "Immediate": false,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "name": "P4\u7ED3\u5C3E\u6253\u51E0\u4E2A\u9644\u4F53",
-                  "compare": "==",
-                  "value": "1"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 3,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "luli_reaper_trigger_qt2",
-                "Qt": null,
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null,
-                "Params": {
-                  "qtValues": "{\u0022\\u5355\\u9644\\u4F53\u0022:true}"
-                }
-              }
-            ],
-            "Children": null
           }
         ]
       }
     },{
-      "Guid": "fabd0dde-d058-4b01-bb11-1e5212df1633",
-      "Name": "\u884C\u4E3A\u7EC4 27",
+      "Guid": "cab5cd29-32c7-469a-85e4-725a3d668f55",
+      "Name": "qt\u4FEE\u6539\u548C\u5F3A\u5236\u56E2\u5951",
       "StartAnchorGuid": "bee05cf9-5fcf-4cb4-a608-1ebb99b7af32",
       "Offset": 0,
       "Enabled": true,
@@ -10214,8 +9514,7 @@
         "Conditions": null,
         "Action": null,
         "Actions": null,
-        "Children": [
-          {
+        "Children": [{
             "Id": 2,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
@@ -10240,42 +9539,11 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:false}"
+                  "qtValues": "{\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u9644\\u4F53\u0022:false}"
                 }
-              }
-            ],
-            "Children": null
-          },
-          {
-            "Id": 3,
-            "Name": "\u5EF6\u8FDF",
-            "Type": "delay",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": 2200,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 4,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
+              },
               {
-                "Type": "luli_reaper_trigger_qt2",
+                "Type": "luli_reaper_special_enshroud_communio",
                 "Qt": null,
                 "Enabled": true,
                 "Message": null,
@@ -10286,18 +9554,18 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u9690\\u533F\\u6325\\u5272\u0022:false}"
+                  "enabled": "True",
+                  "lemureShrouds": "5"
                 }
               }
             ],
             "Children": null
-          }
-        ]
+          }]
       }
     },{
-      "Guid": "96ba2b3c-72be-4dc1-acb0-ac27c0e0bddc",
-      "Name": "\u884C\u4E3A\u7EC4 28",
-      "StartAnchorGuid": "9eda976a-0839-473e-b928-b1b373af1de0",
+      "Guid": "ef560f11-72c0-4c27-96a9-65654bec3e20",
+      "Name": "\u9009\u4E2D\u5361\u592B\u5361",
+      "StartAnchorGuid": "fc6f96cf-2dc0-47c6-ae8a-b7888e646729",
       "Offset": 0,
       "Enabled": true,
       "Remark": null,
@@ -10317,50 +9585,126 @@
         "Children": [
           {
             "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-            "Type": "condition",
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
             "Enabled": true,
             "Remark": null,
             "DelayMs": null,
-            "Mode": "wait",
+            "Mode": null,
             "UseAndLogic": null,
             "Condition": null,
-            "Conditions": [
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
               {
-                "Type": "InstanceContentText",
+                "Type": "SetTarget",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
                 "ActionId": null,
-                "Immediate": false,
+                "SkillType": null,
                 "Target": null,
-                "BuffId": null,
+                "HighPriority": false,
+                "TargetMode": "DataId",
+                "TargetDataId": 19511,
+                "Mode": null
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "c9a64b7c-db42-4e00-ac12-0e31a5117d8c",
+      "Name": "\u91CD\u7F6Eqt/\u63D2\u79E7",
+      "StartAnchorGuid": "9eda976a-0839-473e-b928-b1b373af1de0",
+      "Offset": 0,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [{
+            "Id": 2,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "luli_reaper_trigger_qt2",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
                 "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
                 "Params": {
-                  "textId": "45534"
+                  "qtValues": "{\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u9644\\u4F53\u0022:true,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u7206\\u53D1\\u836F\u0022:true}"
                 }
               },
               {
-                "Type": "InstanceContentText",
+                "Type": "luli_reaper_special_enshroud_communio",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
                 "ActionId": null,
-                "Immediate": false,
+                "SkillType": null,
                 "Target": null,
-                "BuffId": null,
+                "HighPriority": false,
+                "TargetMode": null,
                 "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
                 "Params": {
-                  "textId": "45535"
+                  "enabled": "False",
+                  "lemureShrouds": "1"
                 }
               }
             ],
-            "Action": null,
-            "Actions": null,
             "Children": null
-          },
+          }]
+      }
+    },{
+      "Guid": "a86cd35e-8a15-46ce-b3b9-4dafcd2586a4",
+      "Name": "\u63D2\u79E7",
+      "StartAnchorGuid": "9eda976a-0839-473e-b928-b1b373af1de0",
+      "Offset": 0.5,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
           {
-            "Id": 3,
+            "Id": 2,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
             "Enabled": true,
@@ -10390,10 +9734,10 @@
         ]
       }
     },{
-      "Guid": "cdaa42c9-0b4f-4efa-bf24-e94ddb08b545",
-      "Name": "\u884C\u4E3A\u7EC4 29",
-      "StartAnchorGuid": "9eda976a-0839-473e-b928-b1b373af1de0",
-      "Offset": 1,
+      "Guid": "9629f142-2629-4794-870e-364d852b0ab5",
+      "Name": "\u5173\u95ED\u9644\u4F53\u795E\u79D8\u73AF",
+      "StartAnchorGuid": "cb1dddfa-2c17-486c-adbb-9f0a40eb197d",
+      "Offset": 0,
       "Enabled": true,
       "Remark": null,
       "EntryGroup": {
@@ -10409,7 +9753,8 @@
         "Conditions": null,
         "Action": null,
         "Actions": null,
-        "Children": [{
+        "Children": [
+          {
             "Id": 2,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
@@ -10434,17 +9779,72 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u9644\\u4F53\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u7206\\u53D1\\u836F\u0022:true}"
+                  "qtValues": "{\u0022\\u9644\\u4F53\u0022:false,\u0022\\u795E\\u79D8\\u73AF\u0022:false}"
                 }
               }
             ],
             "Children": null
-          }]
+          }
+        ]
       }
     },{
-      "Guid": "14bcd96a-7354-41a8-bb6b-e6abb48d9584",
-      "Name": "\u884C\u4E3A\u7EC4 30",
-      "StartAnchorGuid": "fc6f96cf-2dc0-47c6-ae8a-b7888e646729",
+      "Guid": "82827502-7c74-4745-81df-d2bd4fd3efc6",
+      "Name": "\u884C\u4E3A\u7EC4 33",
+      "StartAnchorGuid": "f1090da2-4d40-4d56-ab9c-b186dc21cdc4",
+      "Offset": 3,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "luli_reaper_trigger_qt2",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "qtValues": "{\u0022\\u9644\\u4F53\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true}"
+                }
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "8aa3e7d3-7e70-4df8-bd71-0866f365c4a6",
+      "Name": "\u5173\u7206\u53D1\u836F",
+      "StartAnchorGuid": "4d380229-c45a-48ae-846e-48b9abc869a6",
       "Offset": 0,
       "Enabled": true,
       "Remark": null,
@@ -10464,58 +9864,6 @@
         "Children": [
           {
             "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "luli_reaper_shroud_gauge",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "operator": "0",
-                  "value": "100",
-                  "useRange": "False",
-                  "minValue": "0",
-                  "maxValue": "0"
-                }
-              },
-              {
-                "Type": "luli_reaper_soul_gauge",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "operator": "2",
-                  "value": "50",
-                  "useRange": "False",
-                  "minValue": "0",
-                  "maxValue": "0"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },
-          {
-            "Id": 3,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
             "Enabled": true,
@@ -10528,67 +9876,19 @@
             "Action": null,
             "Actions": [
               {
-                "Type": "ForceUseSkill",
+                "Type": "luli_reaper_trigger_qt2",
                 "Qt": null,
-                "Enabled": false,
-                "Message": null,
-                "ActionId": 24394,
-                "SkillType": "OffGcd",
-                "Target": "Self",
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              }
-            ],
-            "Children": null
-          }
-        ]
-      }
-    },{
-      "Guid": "61f7fe90-c915-4f45-ab7e-eb3f24aed20d",
-      "Name": "\u884C\u4E3A\u7EC4 31",
-      "StartAnchorGuid": "02a08808-47f7-467a-84eb-e1d4768fea09",
-      "Offset": 5,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [
-          {
-            "Id": 2,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "UsePotion",
-                "Qt": null,
-                "Enabled": false,
+                "Enabled": true,
                 "Message": null,
                 "ActionId": null,
                 "SkillType": null,
                 "Target": null,
                 "HighPriority": false,
                 "TargetMode": null,
-                "Mode": "HighPriority"
+                "Mode": null,
+                "Params": {
+                  "qtValues": "{\u0022\\u7206\\u53D1\\u836F\u0022:false}"
+                }
               }
             ],
             "Children": null
@@ -10596,10 +9896,10 @@
         ]
       }
     },{
-      "Guid": "b7477033-0109-4c3d-b4e0-9a31040dcddc",
-      "Name": "\u884C\u4E3A\u7EC4 32",
-      "StartAnchorGuid": "662e9ba9-ca4c-474d-837a-763222c09a28",
-      "Offset": 2,
+      "Guid": "d20d08a2-f8a8-4f0b-9d53-7c1cd8513494",
+      "Name": "\u4F7F\u7528\u7206\u53D1\u836F",
+      "StartAnchorGuid": "08d7a276-74df-43cd-882e-8c3dbea78fa8",
+      "Offset": 0,
       "Enabled": true,
       "Remark": null,
       "EntryGroup": {
@@ -10618,7 +9918,7 @@
         "Children": [
           {
             "Id": 2,
-            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Name": "\u68C0\u6D4B\u7206\u53D1\u836Fcd",
             "Type": "condition",
             "Enabled": true,
             "Remark": null,
@@ -10627,26 +9927,6 @@
             "UseAndLogic": null,
             "Condition": null,
             "Conditions": [
-              {
-                "Type": "luli_general_target_condition",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "target": "4",
-                  "enabled": "True",
-                  "changeSelectorMode": "False",
-                  "selectorMode": "0",
-                  "needTargetable": "False",
-                  "secondary": "0",
-                  "filters": "[{\u0022Filter\u0022:1,\u0022Remark\u0022:\u0022\u0022,\u0022StrParam1\u0022:\u0022\u0022,\u0022UintParam1\u0022:19510,\u0022FloatParam1\u0022:0,\u0022LeftTime\u0022:0,\u0022CompareType\u0022:5,\u0022BuffCompareType\u0022:3,\u0022Nearest\u0022:false}]"
-                }
-              },
               {
                 "Type": "luli_reaper_potion_check",
                 "ActionId": null,
@@ -10686,7 +9966,7 @@
                 "Target": null,
                 "HighPriority": false,
                 "TargetMode": null,
-                "Mode": "Enqueue"
+                "Mode": "HighPriority"
               }
             ],
             "Children": null

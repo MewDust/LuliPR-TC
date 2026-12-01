@@ -10,6 +10,10 @@ internal static class MewUIUpdatesPage
     private static readonly Notice[] Notices =
     [
         new(
+            "1.6.6", "2026-12-01", "重置妖星镰刀时间轴",
+            "妖星镰刀时间轴已替换为重置版本 1.0.3，并生成新 GUID。时间轴管理页状态调整为“未测试”。",
+            "#RPR #TIMELINE #STAR"),
+        new(
             "1.6.5", "2026-12-01", "更新伊甸镰刀时间轴",
             "伊甸镰刀时间轴更新至 1.1.0，调整多阶段 QT 与技能触发行为，并新增部分机制处理组。",
             "#RPR #TIMELINE #EDEN"),
