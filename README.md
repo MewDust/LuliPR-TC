@@ -1,6 +1,6 @@
 # LuliPR-TC ACR
 
-PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.6 release and built against the Taiwan-client SDK.
+PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.7 release, including the softened pixel-pet animation edges, and built against the Taiwan-client SDK.
 
 ## Build
 

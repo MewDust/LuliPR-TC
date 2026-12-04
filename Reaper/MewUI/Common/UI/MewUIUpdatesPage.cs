@@ -10,6 +10,10 @@ internal static class MewUIUpdatesPage
     private static readonly Notice[] Notices =
     [
         new(
+            "1.6.7", "2026-12-04", "优化像素小人动画边缘",
+            "柔化像素小人动画帧的深色外轮廓，保留原有姿势、透明背景与 DLL 内嵌资源。",
+            "#UI #PET"),
+        new(
             "1.6.6", "2026-12-01", "重置妖星镰刀时间轴",
             "妖星镰刀时间轴已替换为重置版本 1.0.3，并生成新 GUID。时间轴管理页状态调整为“未测试”。",
             "#RPR #TIMELINE #STAR"),
