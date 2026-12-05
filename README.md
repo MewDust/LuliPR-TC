@@ -1,6 +1,6 @@
 # LuliPR-TC ACR
 
-PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.8 release, including timeline auto-loading and AE-compatible Reaper 2814 potion conditions, and built against the Taiwan-client SDK.
+PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.9 release, including timeline auto-loading and AE-compatible Reaper 2814 potion conditions, and built against the Taiwan-client SDK.
 
 ## Build
 
@@ -142,4 +142,4 @@ The build output is `bin/Release/LuliReaperPR.dll`. The release workflow package
 
 The [PromeRotation development reference manual](PromeRotation%20%E5%BC%80%E5%8F%91%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C.md) was written for the national client/API 15. TC builds use API 13; the SDK package and compile results are authoritative for TC compatibility.
 
-The current rotation version is `1.6.8`. The Eden Reaper timeline is `1.1.0`; the Starbird Reaper timeline is `1.0.3` and marked untested. Push a matching version tag or run the `Build and Release` workflow manually to publish.
+The current rotation version is `1.6.9`. The Eden Reaper timeline is `1.1.0`; the Starbird Reaper timeline is `1.0.4` and marked available. Push a matching version tag or run the `Build and Release` workflow manually to publish.

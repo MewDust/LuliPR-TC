@@ -1,5 +1,5 @@
 {
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Meta": {"Format":"PTL","TimelineGuid":"dadb1b04-ef4c-4719-a9d9-319c7c649712","Category":"normal","Roles":[],
     "Name": "\u5996\u661F\u9570\u5200",
     "TerritoryId": 1363,
@@ -12,8 +12,7 @@
     "Remark": "p2\u5C3E\u4E24\u4E2A\u9644\u4F53 p4\u5C3E1\u4E2A\u9644\u4F53"
   },
   "Variables": [],
-  "Anchors": [
-    {
+  "Anchors": [{
       "Guid": "459d499d-e2cd-3a62-1dde-91bc420ac028",
       "Name": "\u5F00\u59CB",
       "Time": 0,
@@ -32,8 +31,7 @@
         "WindowBefore": 0,
         "WindowAfter": 0
       }
-    },
-    {
+    },{
       "Guid": "07ff8e3e-47f4-4a7b-b06d-622e8c3ac3da",
       "Name": "\u6076\u72E0\u72E0\u6BC1\u8361 \u8BFB\u6761",
       "Time": 10.2,
@@ -54,8 +52,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "85270618-8834-4d07-8611-8c750c944083",
       "Name": "\u6076\u72E0\u72E0\u6BC1\u8361 \u5224\u5B9A",
       "Time": 15.3,
@@ -76,8 +73,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1a076077-9039-42ff-989a-7730a10ef2e1",
       "Name": "\u6076\u72E0\u72E0\u6BC1\u8361 \u5224\u5B9A",
       "Time": 18.4,
@@ -98,8 +94,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d8972380-527c-4488-af79-70a381d0ac3a",
       "Name": "\u56DE\u4E2D \u5224\u5B9A",
       "Time": 24.6,
@@ -120,8 +115,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2c6745ec-7b8b-401a-a19f-ac32cb23756e",
       "Name": "\u4F17\u795E\u4E4B\u50CF \u8BFB\u6761",
       "Time": 26.1,
@@ -142,8 +136,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3b68d979-7d72-4f36-96bd-c82ede58ff5d",
       "Name": "\u4F17\u795E\u4E4B\u50CF \u5224\u5B9A",
       "Time": 29.1,
@@ -164,8 +157,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "ebe74053-cb9d-4d66-a722-b2896de1296f",
       "Name": "\u7384\u4E4E\u4E4E\u9B54\u6CD5 \u6269\u5927\u5927\u51B0\u5C01 \u8BFB\u6761",
       "Time": 32.2,
@@ -186,8 +178,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "90c04305-8d26-4658-82da-91492a78bab6",
       "Name": "\u6CE2\u52A8\u5F39 \u5224\u5B9A",
       "Time": 34.9,
@@ -208,8 +199,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0e28682d-7940-4412-974c-d45c76aefd5b",
       "Name": "\u7384\u4E4E\u4E4E\u9B54\u6CD5 \u6269\u5927\u5927\u51B0\u5C01 \u5224\u5B9A",
       "Time": 37.2,
@@ -230,8 +220,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2afdfb3d-35da-47e1-9698-4dac2b7dd89c",
       "Name": "\u547C\u5566\u5566\u7206\u708E \u5224\u5B9A",
       "Time": 38,
@@ -252,8 +241,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5d901397-29c9-4915-80bf-b5bd1b1be8a0",
       "Name": "\u8FDE\u73AF\u73AF\u9677\u9631 \u8BFB\u6761",
       "Time": 41.4,
@@ -274,8 +262,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "80a37c68-9cd4-4c87-8c40-81170e5dbd85",
       "Name": "\u6CE2\u52A8\u70AE \u5224\u5B9A",
       "Time": 42.3,
@@ -296,8 +283,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a5308cc3-4a83-4e74-a283-ccb54610180a",
       "Name": "\u7206\u70B8 \u8BFB\u6761",
       "Time": 42.9,
@@ -318,8 +304,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1583badd-187f-45ad-be79-3fa60b1e19c2",
       "Name": "\u8FDE\u73AF\u73AF\u9677\u9631 \u5224\u5B9A",
       "Time": 44.4,
@@ -340,8 +325,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "adc44fdc-cc65-4374-97cd-869e0cc445b0",
       "Name": "\u7206\u70B8 \u5224\u5B9A",
       "Time": 45.9,
@@ -362,8 +346,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0cf54cf0-3cc4-4c5f-8f28-fae1f0a042e3",
       "Name": "\u7384\u4E4E\u4E4E\u9B54\u6CD5 \u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u8BFB\u6761",
       "Time": 48.5,
@@ -384,8 +367,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f929fe80-122b-4476-82c7-a8e32eaf42c9",
       "Name": "\u8FDE\u73AF\u73AF\u9677\u9631 \u5224\u5B9A",
       "Time": 49.5,
@@ -406,8 +388,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1e686b6d-f3ac-4715-a278-426222880791",
       "Name": "\u7384\u4E4E\u4E4E\u9B54\u6CD5 \u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u5224\u5B9A",
       "Time": 53.5,
@@ -428,8 +409,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "b108deea-4900-463e-b694-6d96bbafd73f",
       "Name": "\u5236\u88C1\u4E4B\u5149 \u8BFB\u6761",
       "Time": 57.6,
@@ -450,8 +430,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3abec799-eaa0-4b7f-8e17-e1347d3d3714",
       "Name": "\u5236\u88C1\u4E4B\u5149 \u5224\u5B9A",
       "Time": 62.6,
@@ -472,8 +451,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "eb64ddfd-571b-4fd2-9b3d-375c61dcb06d",
       "Name": "\u8D85\u9A71\u52A8 \u5224\u5B9A",
       "Time": 65.8,
@@ -494,8 +472,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2e462148-a840-47e3-adae-6de395210641",
       "Name": "\u8D85\u9A71\u52A8 \u5224\u5B9A",
       "Time": 67.8,
@@ -506,8 +483,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "cb9956ec-79f8-4d8d-89bd-d063ba22cc80",
       "Name": "\u8D85\u9A71\u52A8 \u5224\u5B9A",
       "Time": 70,
@@ -518,8 +494,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "cb01553f-c488-4b34-aeae-b69c8a9730f4",
       "Name": "\u56DE\u4E2D \u5224\u5B9A",
       "Time": 75.8,
@@ -540,8 +515,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5fba1509-0bc0-43a9-88e8-1802eed2bf49",
       "Name": "\u4F17\u795E\u4E4B\u50CF \u8BFB\u6761",
       "Time": 77.1,
@@ -562,8 +536,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5739442a-6bf4-4ed8-9737-5f45eb7c0548",
       "Name": "\u4F17\u795E\u4E4B\u50CF \u5224\u5B9A",
       "Time": 80.1,
@@ -584,8 +557,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "008e3b7b-117a-4707-add8-a6701566993c",
       "Name": "\u6269\u5927\u5927\u51B0\u5C01 \u8BFB\u6761",
       "Time": 82.3,
@@ -606,8 +578,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6fcc7f30-7061-48a3-98e2-90c6f2573e32",
       "Name": "\u6269\u5927\u5927\u51B0\u5C01 \u5224\u5B9A",
       "Time": 87.2,
@@ -628,8 +599,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bf237b16-c44d-4a87-813e-bbbacd250571",
       "Name": "\u91CD\u529B\u5F39 \u5224\u5B9A",
       "Time": 87.4,
@@ -650,8 +620,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "76be1631-71eb-4093-8e4f-96fc4cc697a4",
       "Name": "\u5CA9\u77F3\u5F39 \u5224\u5B9A",
       "Time": 91.4,
@@ -672,8 +641,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "fa3d75d5-73d7-4863-ae6a-69cb5da693c4",
       "Name": "\u6076\u72E0\u72E0\u6BC1\u8361 \u8BFB\u6761",
       "Time": 92.2,
@@ -694,8 +662,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "035eb806-3418-45ae-9458-2c658f5cb0b9",
       "Name": "\u6076\u72E0\u72E0\u6BC1\u8361 \u5224\u5B9A",
       "Time": 97.3,
@@ -716,8 +683,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f71d0e41-6f98-473a-8476-f9aeff8872c4",
       "Name": "\u6076\u72E0\u72E0\u6BC1\u8361 \u5224\u5B9A",
       "Time": 100.4,
@@ -738,8 +704,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5d3ad4e3-dbd7-4021-95e2-38d0e5fa1e11",
       "Name": "\u6251\u6740\u7684\u795E\u6C14 \u5224\u5B9A",
       "Time": 101.2,
@@ -760,8 +725,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6641f0d0-74cc-4898-acb4-c9b65b0fd804",
       "Name": "\u91CD\u529B\u5F39 \u5224\u5B9A",
       "Time": 105.9,
@@ -782,8 +746,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8030b40c-e446-4743-b8f0-616978285a11",
       "Name": "\u5CA9\u77F3\u5F39 \u5224\u5B9A",
       "Time": 109.8,
@@ -804,8 +767,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "cc617cbb-b2b3-457c-b2b1-a31a1e278bc2",
       "Name": "\u6251\u6740\u7684\u795E\u6C14 \u5224\u5B9A",
       "Time": 114.4,
@@ -826,8 +788,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e15949f4-2763-4ee9-9d54-caed85f05757",
       "Name": "\u8FDE\u73AF\u73AF\u9677\u9631 \u5224\u5B9A",
       "Time": 118.3,
@@ -848,8 +809,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2f646f72-204f-48ed-a419-1e6aea4f9205",
       "Name": "\u5236\u88C1\u4E4B\u5149 \u8BFB\u6761",
       "Time": 127.4,
@@ -870,8 +830,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "258d83cd-c48b-49dd-8f40-81eca9b6ef75",
       "Name": "\u5236\u88C1\u4E4B\u5149 \u5224\u5B9A",
       "Time": 132.4,
@@ -892,8 +851,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "16dcf08e-12a2-4ae1-9110-0f5d8a120bc4",
       "Name": "\u8D85\u9A71\u52A8 \u5224\u5B9A",
       "Time": 135.5,
@@ -914,8 +872,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "90657941-ce28-41fd-827e-358f660d7380",
       "Name": "\u8D85\u9A71\u52A8 \u5224\u5B9A",
       "Time": 137.6,
@@ -926,8 +883,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "a7849a6e-9b0e-47b8-a9b8-e646528de5ce",
       "Name": "\u8D85\u9A71\u52A8 \u5224\u5B9A",
       "Time": 139.7,
@@ -938,8 +894,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "2474986e-a7ad-4c95-b6b9-58db4bd4dae3",
       "Name": "\u5530\u5566\u5566\u4F20\u9001 \u8BFB\u6761",
       "Time": 146.6,
@@ -960,8 +915,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d444eee9-eb2e-4bc5-a5f8-59f3fe55a98d",
       "Name": "\u5530\u5566\u5566\u4F20\u9001 \u5224\u5B9A",
       "Time": 151.7,
@@ -982,8 +936,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "18ebe2fb-8c58-431c-bc34-b83e53fe59f2",
       "Name": "\u5530\u5566\u5566\u4F20\u9001 \u5224\u5B9A",
       "Time": 159.5,
@@ -994,8 +947,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "f1e6f758-a425-488a-b6a4-58540ad28647",
       "Name": "\u4F17\u795E\u4E4B\u50CF \u8BFB\u6761",
       "Time": 160.7,
@@ -1016,8 +968,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8a4c6ca6-5667-42b1-9ec1-058940ba8c9b",
       "Name": "\u5530\u5566\u5566\u4F20\u9001 \u5224\u5B9A",
       "Time": 162.5,
@@ -1038,8 +989,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a99e41c3-3df1-417e-b239-1f8a47ac69be",
       "Name": "\u4F17\u795E\u4E4B\u50CF \u5224\u5B9A",
       "Time": 163.7,
@@ -1060,8 +1010,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0c2a1ba2-f6ae-4e41-b6e6-b697bb40432e",
       "Name": "\u8FDE\u73AF\u73AF\u9677\u9631 \u5224\u5B9A",
       "Time": 167.8,
@@ -1082,8 +1031,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bea16536-ae4a-431a-85a4-0db0e6adc7a6",
       "Name": "\u5723\u6BCD\u7684\u795E\u6C14 \u7761\u9B54\u7684\u795E\u6C14 \u5224\u5B9A",
       "Time": 173.5,
@@ -1104,8 +1052,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "39206381-9f50-48f9-b9e0-b0374028022e",
       "Name": "\u56DE\u4E2D \u5224\u5B9A",
       "Time": 179.9,
@@ -1126,8 +1073,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7775f523-141f-4769-9d96-007c8fea958c",
       "Name": "\u7384\u4E4E\u4E4E\u9B54\u6CD5 \u5288\u556A\u556A\u66B4\u96F7 \u8BFB\u6761",
       "Time": 181.5,
@@ -1148,8 +1094,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "b22c9602-2e42-4b55-8870-a71977e66027",
       "Name": "\u7384\u4E4E\u4E4E\u9B54\u6CD5 \u5288\u556A\u556A\u66B4\u96F7 \u5723\u6BCD\u9882 \u5224\u5B9A",
       "Time": 186.5,
@@ -1170,8 +1115,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f3182acd-30ff-497c-997a-936d5c427fa0",
       "Name": "\u547C\u5566\u5566\u7206\u708E \u5224\u5B9A",
       "Time": 187.3,
@@ -1192,8 +1136,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "384ad284-9190-4c1d-8522-35176d4e2df9",
       "Name": "\u5E73A \u5224\u5B9A",
       "Time": 189.5,
@@ -1214,8 +1157,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "26b85f1d-0746-4b02-b9b3-f559dc1aa11e",
       "Name": "\u5E73A \u5224\u5B9A",
       "Time": 193.7,
@@ -1226,8 +1168,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "2db14cae-40bf-4849-ba5b-4eb674fc8ec5",
       "Name": "\u5E73A \u5224\u5B9A",
       "Time": 196.8,
@@ -1238,8 +1179,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "b7c96e54-f1c4-4483-8e1d-3b0278c690a8",
       "Name": "\u4E0D\u53EF\u9009\u4E2D\u72C2\u66B4",
       "Time": 197.3,
@@ -1260,8 +1200,28 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
+      "Guid": "fdbe0200-7b6b-435d-be2c-6fcb3c0925be",
+      "Name": "\u53F0\u8BCD",
+      "Time": 202.3,
+      "IsPhaseAnchor": false,
+      "IsEndAnchor": false,
+      "IsCommentAnchor": false,
+      "IsTechnicalAnchor": false,
+      "Enabled": true,
+      "Remark": null,
+      "Sync": {
+        "Type": "InstanceContentText",
+        "Params": {
+          "TextId": "45513"
+        },
+        "MatchTime": null,
+        "JumpTargetTime": null,
+        "IsForceJump": false,
+        "WindowBefore": 2.5,
+        "WindowAfter": 2.5
+      }
+    },{
       "Guid": "c36f6f3b-b757-4ab9-8729-4a6e33230ebc",
       "Name": "-P2- \u6B21\u5143 \u5929\u6C14",
       "Time": 250,
@@ -1282,8 +1242,7 @@
         "WindowBefore": 250,
         "WindowAfter": 0
       }
-    },
-    {
+    },{
       "Guid": "f782f007-3212-4344-80dd-deffec9e225a",
       "Name": "\u51EF\u592B\u5361\u53EF\u9009\u4E2D",
       "Time": 256,
@@ -1294,8 +1253,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "4c16b6c3-3c41-4c00-88c3-250d63cde549",
       "Name": "\u7EC8\u672B\u53CC\u8155 \u8BFB\u6761",
       "Time": 263.2,
@@ -1316,8 +1274,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "57ddc7fc-039f-49f4-b51e-a2761b81cfef",
       "Name": "\u7EC8\u672B\u53CC\u8155 \u5224\u5B9A",
       "Time": 268.3,
@@ -1338,8 +1295,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3b9ce0eb-5621-4314-a36e-8db1ae189c02",
       "Name": "\u9057\u5F03\u672B\u4E16 \u8BFB\u6761",
       "Time": 276.5,
@@ -1360,8 +1316,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "34c4b5fb-3b6c-457e-8705-f4b678f97dfa",
       "Name": "\u9057\u5F03\u672B\u4E16 \u5224\u5B9A",
       "Time": 283.5,
@@ -1382,8 +1337,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a4d397ce-ac45-4aa0-9ac6-837281766d04",
       "Name": "\u5149\u4E4B\u6CE2\u52A81 \u5224\u5B9A",
       "Time": 296.8,
@@ -1404,8 +1358,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "aeb819a6-531f-478a-9ef3-1e77929381b9",
       "Name": "\u548F\u5531\u5371\u673A\u00B7\u9A71\u52A8 \u548F\u5531\u5371\u673A\u00B7\u6CE2\u52A8 \u548F\u5531\u5371\u673A\u00B7\u6563\u788E \u5224\u5B9A",
       "Time": 297.4,
@@ -1426,8 +1379,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e0a9ae8b-ae7c-4f17-917c-9664614b494b",
       "Name": "\u672A\u6765\u7EC8\u7ED3/\u8FC7\u53BB\u7EC8\u7ED31 \u8BFB\u6761",
       "Time": 299.6,
@@ -1448,8 +1400,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6728b895-7426-48f2-ba7a-ac25f0056a61",
       "Name": "\u672A\u6765\u7EC8\u7ED3/\u8FC7\u53BB\u7EC8\u7ED31 \u5224\u5B9A",
       "Time": 306.3,
@@ -1470,8 +1421,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7a570b5b-ee91-4a5d-a420-d08b077b814d",
       "Name": "\u5149\u4E4B\u6CE2\u52A82 \u5224\u5B9A",
       "Time": 306.7,
@@ -1492,8 +1442,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "b8f5fdb3-76fc-4a93-89c2-6af6770d94f7",
       "Name": "\u548F\u5531\u5371\u673A\u00B7\u6563\u788E \u548F\u5531\u5371\u673A\u00B7\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 307.4,
@@ -1514,8 +1463,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c6c932db-2f9c-450b-b752-a12af6f52631",
       "Name": "\u6D88\u706D\u4E4B\u811A1 \u8BFB\u6761",
       "Time": 312.4,
@@ -1536,8 +1484,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "dbeaabca-5a83-4acc-b6c1-f16fd73159a0",
       "Name": "\u6D88\u706D\u4E4B\u811A1 \u5224\u5B9A",
       "Time": 317.4,
@@ -1558,8 +1505,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3c5e8e2e-d034-4e6f-8421-08e22d92a60f",
       "Name": "\u5149\u4E4B\u6CE2\u52A83 \u5224\u5B9A",
       "Time": 317.7,
@@ -1580,8 +1526,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bfc1040d-43aa-464d-bd71-bf288e0a35a0",
       "Name": "\u548F\u5531\u5371\u673A\u00B7\u9A71\u52A8 \u548F\u5531\u5371\u673A\u00B7\u6563\u788E \u548F\u5531\u5371\u673A\u00B7\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 318.4,
@@ -1602,8 +1547,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d6ca834f-beba-47be-b6c6-3a1dfab95fec",
       "Name": "\u672A\u6765\u7EC8\u7ED3/\u8FC7\u53BB\u7EC8\u7ED32 \u8BFB\u6761",
       "Time": 320.9,
@@ -1624,8 +1568,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "ddc85613-e444-4ba6-93ce-fb4f6e70ec67",
       "Name": "\u672A\u6765\u7EC8\u7ED3/\u8FC7\u53BB\u7EC8\u7ED32 \u5224\u5B9A",
       "Time": 327.6,
@@ -1646,8 +1589,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6e4f20ae-5cc5-4a3e-beed-3f9e4fa2cae7",
       "Name": "\u5149\u4E4B\u6CE2\u52A84 \u5224\u5B9A",
       "Time": 327.7,
@@ -1668,8 +1610,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "31442b59-583e-4ef8-ae24-3d41eb102208",
       "Name": "\u548F\u5531\u5371\u673A\u00B7\u6563\u788E \u548F\u5531\u5371\u673A\u00B7\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 328.4,
@@ -1690,8 +1631,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e284d293-50d5-42f8-a060-7065b22f694a",
       "Name": "\u6D88\u706D\u4E4B\u811A \u8BFB\u6761",
       "Time": 333.8,
@@ -1712,8 +1652,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e5d97eba-02ef-4446-b1cf-dfaed3b8b25c",
       "Name": "\u6D88\u706D\u4E4B\u811A \u5224\u5B9A",
       "Time": 338.7,
@@ -1734,8 +1673,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "ee991f28-3b67-48b6-8f3f-1a29660a6472",
       "Name": "\u5149\u4E4B\u6CE2\u52A85 \u5224\u5B9A",
       "Time": 338.8,
@@ -1756,8 +1694,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "617158a5-e067-4e7f-bdeb-59328e24d487",
       "Name": "\u548F\u5531\u5371\u673A\u00B7\u6563\u788E \u548F\u5531\u5371\u673A\u00B7\u9A71\u52A8 \u548F\u5531\u5371\u673A\u00B7\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 339.4,
@@ -1778,8 +1715,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e7826160-8004-4bd8-a667-d88e55473925",
       "Name": "\u672A\u6765\u7EC8\u7ED3/\u8FC7\u53BB\u7EC8\u7ED33 \u8BFB\u6761",
       "Time": 342.1,
@@ -1800,8 +1736,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5688cec8-795e-4f86-a663-b64dc2b2a6ba",
       "Name": "\u672A\u6765\u7EC8\u7ED3/\u8FC7\u53BB\u7EC8\u7ED33 \u5224\u5B9A",
       "Time": 348.6,
@@ -1822,8 +1757,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "ba284382-ee84-4438-8a62-bf1fa201d3c3",
       "Name": "\u5149\u4E4B\u6CE2\u52A86 \u5224\u5B9A",
       "Time": 348.8,
@@ -1844,8 +1778,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6904a644-41e5-467a-89d7-1247c97a5510",
       "Name": "\u548F\u5531\u5371\u673A\u00B7\u6563\u788E \u548F\u5531\u5371\u673A\u00B7\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 349.4,
@@ -1866,8 +1799,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "9853a3ac-fb95-406b-a731-8c7a4ab92d03",
       "Name": "\u6D88\u706D\u4E4B\u811A \u8BFB\u6761",
       "Time": 354.9,
@@ -1888,8 +1820,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6689aa47-0a6b-4618-9e12-0173e0896026",
       "Name": "\u5149\u4E4B\u6CE2\u52A87 \u6D88\u706D\u4E4B\u811A \u5224\u5B9A",
       "Time": 359.8,
@@ -1910,8 +1841,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "243a8887-0f04-40a9-b51b-5014594158df",
       "Name": "\u548F\u5531\u5371\u673A\u00B7\u9A71\u52A8 \u548F\u5531\u5371\u673A\u00B7\u6563\u788E \u548F\u5531\u5371\u673A\u00B7\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 360.4,
@@ -1932,8 +1862,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0ab60ca2-c1d7-42a6-bac3-f6c0cc4cfdea",
       "Name": "\u672A\u6765\u7EC8\u7ED3/\u8FC7\u53BB\u7EC8\u7ED34 \u8BFB\u6761",
       "Time": 363.3,
@@ -1954,8 +1883,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6d6eefd0-b7d6-44ab-aebf-8ffa78652941",
       "Name": "\u672A\u6765\u7EC8\u7ED3/\u8FC7\u53BB\u7EC8\u7ED34 \u5149\u4E4B\u6CE2\u52A88 \u5224\u5B9A",
       "Time": 369.8,
@@ -1976,8 +1904,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "710adb45-72fe-4cf8-8b73-4b9e48a50bcf",
       "Name": "\u548F\u5531\u5371\u673A\u00B7\u6563\u788E \u548F\u5531\u5371\u673A\u00B7\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 370.5,
@@ -1998,8 +1925,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "14233d90-8b1e-45ec-b989-2edf89ca34e8",
       "Name": "\u6D88\u706D\u4E4B\u811A \u8BFB\u6761",
       "Time": 376.1,
@@ -2020,8 +1946,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2d19534d-c5e3-4ba2-86d1-19251d64495d",
       "Name": "\u6D88\u706D\u4E4B\u811A \u5224\u5B9A",
       "Time": 381.1,
@@ -2042,8 +1967,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1f37d8b5-6ca0-438d-a182-f1b24e7147d3",
       "Name": "\u5236\u88C1\u4E4B\u5149 \u8BFB\u6761",
       "Time": 385.5,
@@ -2064,8 +1988,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d0725b30-b42e-4469-b664-6bdb4bc22602",
       "Name": "\u5236\u88C1\u4E4B\u5149 \u5224\u5B9A",
       "Time": 390.4,
@@ -2086,8 +2009,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "cb18a5c5-1727-4dc1-b01c-c8ca7beb1786",
       "Name": "\u5F02\u4E09\u89D2 \u8BFB\u6761",
       "Time": 398.7,
@@ -2108,8 +2030,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c1fe1ec7-5284-4165-a405-cc3cdc6bce14",
       "Name": "\u5F02\u4E09\u89D2 \u5224\u5B9A",
       "Time": 401.7,
@@ -2130,8 +2051,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5ead61e1-b9bd-405a-bba3-8021752349c5",
       "Name": "\u7834\u574F\u4E4B\u7FFC \u8BFB\u6761",
       "Time": 404.8,
@@ -2152,8 +2072,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c37496c3-bbe9-4c43-9b67-8e99d6a6887f",
       "Name": "\u7834\u574F\u4E4B\u7FFC \u5224\u5B9A",
       "Time": 408.8,
@@ -2174,8 +2093,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8b88418d-e32a-4d66-9aae-dcc171e6436e",
       "Name": "\u5F02\u4E09\u89D21 \u5224\u5B9A",
       "Time": 414.6,
@@ -2196,8 +2114,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "63b361a6-8ee2-43d3-8bd4-fec2322bebdf",
       "Name": "\u7834\u574F\u4E4B\u7FFC \u8BFB\u6761",
       "Time": 415,
@@ -2218,8 +2135,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "60015b2c-5191-4b4e-aeb5-c05314e9ebd6",
       "Name": "\u5F02\u4E09\u89D22 \u5224\u5B9A",
       "Time": 416.6,
@@ -2230,8 +2146,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "94bdf429-cd43-44b7-97aa-d4802a42357e",
       "Name": "\u5F02\u4E09\u89D23 \u5224\u5B9A",
       "Time": 418.5,
@@ -2242,8 +2157,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "d2958c48-ad72-4610-8cd4-c2efe5ef4241",
       "Name": "\u7834\u574F\u4E4B\u7FFC \u5224\u5B9A",
       "Time": 419,
@@ -2264,8 +2178,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2f4fa288-bfd8-47b2-ab87-f3bf6796889f",
       "Name": "\u7EC8\u672B\u53CC\u8155 \u8BFB\u6761",
       "Time": 421.1,
@@ -2286,8 +2199,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d5823b61-08a2-49bd-9285-69c477c6ae76",
       "Name": "\u7EC8\u672B\u53CC\u8155 \u5224\u5B9A",
       "Time": 426.1,
@@ -2308,8 +2220,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "848ccd38-aaec-400e-9e17-06b4bcfe2281",
       "Name": "\u4E0D\u53EF\u9009\u4E2D\u002B\u72C2\u66B4\u8BFB\u6761",
       "Time": 434.4,
@@ -2330,8 +2241,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1e2767d5-538c-4f2f-8411-31e214842159",
       "Name": "\u72C2\u66B4\u5224\u5B9A",
       "Time": 439.3,
@@ -2342,8 +2252,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "3f7dd82a-c673-4e21-a70d-f3fe5ffec574",
       "Name": "-P3- \u75BC\u98D5\u98D5\u66B4\u98CE \u8BFB\u6761",
       "Time": 439.4,
@@ -2364,8 +2273,7 @@
         "WindowBefore": 439.4,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f048af1c-377a-481f-8894-13d76ab3041d",
       "Name": "\u75BC\u98D5\u98D5\u66B4\u98CE \u51FB\u5012 \u5224\u5B9A",
       "Time": 442.4,
@@ -2386,8 +2294,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "702672a0-c1a0-424e-bf6f-877de67c9dac",
       "Name": "\u91CD\u6784 \u8BFB\u6761",
       "Time": 476,
@@ -2408,8 +2315,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "080e0028-e36f-4850-ada5-6f64d2029441",
       "Name": "\u91CD\u6784 \u5224\u5B9A",
       "Time": 479.9,
@@ -2430,8 +2336,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c518bf2f-b9bb-4404-ad72-ce7ded969223",
       "Name": "\u5361\u5965\u65AF/\u827E\u514B\u65AF\u8FEA\u53F8 \u53EF\u9009\u4E2D",
       "Time": 483,
@@ -2442,8 +2347,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "d7d39690-1ff1-4547-ad22-45411178573d",
       "Name": "\u51B3\u6218 \u8BFB\u6761",
       "Time": 483.2,
@@ -2464,8 +2368,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e718488a-783e-40c4-8724-0f54ecb38345",
       "Name": "\u51B3\u6218 \u5224\u5B9A",
       "Time": 486.2,
@@ -2486,8 +2389,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "02a50877-e4e2-4230-8a52-366f216baf34",
       "Name": "-\u540C\u6B65- \u8BFB\u6761",
       "Time": 487.4,
@@ -2508,8 +2410,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a258a7cd-5879-474b-acda-0e6e639c2855",
       "Name": "-\u540C\u6B65- \u5224\u5B9A",
       "Time": 490.4,
@@ -2530,8 +2431,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "ff040cbe-e8ca-41f0-beb7-47431d7b7963",
       "Name": "\u6DF1\u5C42\u75DB\u695A \u8BFB\u6761",
       "Time": 500.6,
@@ -2552,8 +2452,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3497cbc9-02fb-44d0-9967-e7d5ab2a4258",
       "Name": "\u6DF1\u5C42\u75DB\u695A \u5224\u5B9A",
       "Time": 505.6,
@@ -2574,8 +2473,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "02a08808-47f7-467a-84eb-e1d4768fea09",
       "Name": "\u66B4\u96F7 \u8BFB\u6761",
       "Time": 517.8,
@@ -2596,8 +2494,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "346c9a23-ee97-4e5d-b38b-abad7662c3f5",
       "Name": "\u6DF7\u6C8C\u4E4B\u708E \u66B4\u96F71 \u5224\u5B9A",
       "Time": 524.7,
@@ -2618,8 +2515,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "58565e38-a089-4655-8f3e-15eb38f723a5",
       "Name": "\u70C8\u7130 \u5224\u5B9A",
       "Time": 525.7,
@@ -2640,8 +2536,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8b6a293b-9313-45fc-b322-cdfe75c12be2",
       "Name": "\u66B4\u96F7 \u8BFB\u6761",
       "Time": 528.9,
@@ -2662,8 +2557,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "da590f31-e65a-4394-9a32-d7dcf1bbd678",
       "Name": "\u66B4\u96F72 \u5224\u5B9A",
       "Time": 533.9,
@@ -2674,8 +2568,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "a61bbe23-0f70-4f30-a7ea-3b65d07bcfe7",
       "Name": "\u66B4\u96F73 \u5224\u5B9A",
       "Time": 537,
@@ -2686,8 +2579,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "54b55446-5a08-44da-9db0-58b3c162ae1e",
       "Name": "-\u540C\u6B65- \u5224\u5B9A",
       "Time": 539.6,
@@ -2708,8 +2600,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8c3b2d3e-dde2-4586-a4d7-d39868d81099",
       "Name": "\u7ECF\u5EA6\u805A\u7206/\u7EAC\u5EA6\u805A\u7206 \u5E7B\u5316 \u8BFB\u6761",
       "Time": 541.8,
@@ -2730,8 +2621,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6c8439c8-ff52-477a-9047-1e7ea1cae8a2",
       "Name": "\u5E7B\u5316 \u5224\u5B9A",
       "Time": 545.6,
@@ -2752,8 +2642,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4f12f309-40ba-4030-9628-20fc16a9750f",
       "Name": "\u7ECF\u5EA6\u805A\u7206(\u548F\u5531\u680F) \u5224\u5B9A",
       "Time": 546.9,
@@ -2774,8 +2663,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8123806f-c873-4d7d-9752-247c7fe6bc16",
       "Name": "\u51B2\u51FB\u6CE21 \u5224\u5B9A",
       "Time": 547.6,
@@ -2796,8 +2684,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "caee771b-5b00-46e0-ae4d-8c83514c9acc",
       "Name": "\u51B2\u51FB\u6CE22 \u5224\u5B9A",
       "Time": 549.6,
@@ -2808,8 +2695,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "38de704d-c17a-4c90-9f8c-784913bf8366",
       "Name": "\u6DF7\u6C8C\u4E4B\u6C34/\u6DF7\u6C8C\u4E4B\u708E \u5224\u5B9A",
       "Time": 551.7,
@@ -2830,8 +2716,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d58a638b-073a-4c25-9034-a67105a2e7d6",
       "Name": "\u6D77\u5578/\u70C8\u7130 \u5224\u5B9A",
       "Time": 552.7,
@@ -2852,8 +2737,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e8e77f2d-8675-4e5b-b243-e242e93c150d",
       "Name": "\u672C\u5F71\u7206\u788E \u771F\u7A7A\u6CE2 \u8BFB\u6761",
       "Time": 562,
@@ -2874,8 +2758,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8313b7db-a5e0-4705-bf35-eb289646d8df",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE21 \u5224\u5B9A",
       "Time": 562.8,
@@ -2896,8 +2779,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e9d88683-3c75-4b4d-9cc9-b955971b0142",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE22 \u5224\u5B9A",
       "Time": 564.8,
@@ -2908,8 +2790,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "8ba7cda7-8bba-4ea7-a5eb-1da996dc8565",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE23 \u5224\u5B9A",
       "Time": 566.8,
@@ -2920,8 +2801,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "4b860a47-7f27-466c-8252-344008df8dbd",
       "Name": "\u672C\u5F71\u7206\u788E \u5224\u5B9A",
       "Time": 567,
@@ -2942,8 +2822,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "32951035-991c-4858-a62b-71ca10df3058",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE24 \u5224\u5B9A",
       "Time": 568.9,
@@ -2954,8 +2833,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "2790ed09-490d-4d08-bf4d-78c89f348ea5",
       "Name": "\u771F\u7A7A\u6CE2 \u5224\u5B9A",
       "Time": 570,
@@ -2976,8 +2854,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "324b963d-5718-4376-8a8d-007a60a16b4c",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE25 \u5224\u5B9A",
       "Time": 570.9,
@@ -2988,8 +2865,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "f3d8bac3-f73a-4d5b-9980-f02f6ff5acb4",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE26 \u5224\u5B9A",
       "Time": 572.9,
@@ -3000,8 +2876,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "ca3e9a36-c71b-4bdc-bd2e-c6f18d4bb4fe",
       "Name": "\u9F99\u5377\u98CE \u5224\u5B9A",
       "Time": 573.9,
@@ -3022,8 +2897,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "cf22ca8b-53b1-4f16-8f92-d454e2fa02db",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE27 \u5224\u5B9A",
       "Time": 574.9,
@@ -3034,8 +2908,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "eafe48d5-ae5b-4f7f-896a-69c19876898f",
       "Name": "\u4EE5\u592A\u8FDE\u63A5 \u5224\u5B9A",
       "Time": 575.2,
@@ -3056,8 +2929,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "dd38de37-d230-4bb7-957d-94391a3d617e",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE28 \u5224\u5B9A",
       "Time": 576.9,
@@ -3068,8 +2940,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "49dc62f5-837d-417d-8980-6b481180e2e9",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE21 \u5224\u5B9A",
       "Time": 585.1,
@@ -3090,8 +2961,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bb6a9d83-ff66-44d6-8435-86f95f1d3920",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE22 \u5224\u5B9A",
       "Time": 585.3,
@@ -3102,8 +2972,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "c252b800-a9a1-4bb5-818b-3a19e794e6b1",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE23 \u5224\u5B9A",
       "Time": 585.5,
@@ -3114,8 +2983,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "22b1a911-a47a-489a-a8c3-1b0d540da0af",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE24 \u5224\u5B9A",
       "Time": 585.7,
@@ -3126,8 +2994,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "5c17917f-7443-409a-b599-d87f0cf81d12",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE25 \u5224\u5B9A",
       "Time": 585.9,
@@ -3138,8 +3005,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "95752ee2-20b7-4acb-9f98-04de08669a4b",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE26 \u5224\u5B9A",
       "Time": 586.1,
@@ -3150,8 +3016,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "3dace741-1384-4a3b-8222-589ecd7b1e1d",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE27 \u5224\u5B9A",
       "Time": 586.3,
@@ -3162,8 +3027,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "b3805e27-5681-42f3-a865-d422be0d2cb3",
       "Name": "\u7A76\u6781\u51B2\u51FB\u6CE27 \u5224\u5B9A",
       "Time": 586.5,
@@ -3174,8 +3038,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "13063aad-a65c-4085-b587-6324e556193e",
       "Name": "\u66B4\u96F7 \u8BFB\u6761",
       "Time": 587.4,
@@ -3196,8 +3059,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "63f1c242-aba1-425f-bdb1-6e133ef6d3fc",
       "Name": "\u66B4\u96F7 \u5224\u5B9A",
       "Time": 592.5,
@@ -3218,8 +3080,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0af29609-2cd2-49ce-936e-792315da3b7f",
       "Name": "\u66B4\u96F7 \u5224\u5B9A",
       "Time": 595.5,
@@ -3230,8 +3091,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "a747beef-5fbe-4c6e-a891-e0dcf7f9b930",
       "Name": "\u51B3\u6218 \u8BFB\u6761",
       "Time": 597.4,
@@ -3252,8 +3112,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3f029524-1b3b-4d00-bb42-93d391bf95c1",
       "Name": "\u51B3\u6218 \u5224\u5B9A",
       "Time": 600.4,
@@ -3274,8 +3133,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1438ff32-ee5b-485a-91b7-7400eb80c9d8",
       "Name": "\u66B4\u96F7 \u8BFB\u6761",
       "Time": 604.6,
@@ -3296,8 +3154,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "57e8938d-45a7-4361-8eac-b8fb7ac8ae6c",
       "Name": "\u653E\u5927 \u8BFB\u6761",
       "Time": 606.6,
@@ -3318,8 +3175,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a2f8e899-7aa6-41a4-a1a1-bf0a23f2eaeb",
       "Name": "\u5730\u9707 \u8BFB\u6761",
       "Time": 609.7,
@@ -3340,8 +3196,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d89e9b8c-fc0b-4321-8ff4-21f1325bc6ee",
       "Name": "\u66B4\u96F7 \u5224\u5B9A",
       "Time": 609.8,
@@ -3362,8 +3217,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "46fe5bf0-aa7a-4f00-b68a-e575e3cc4c02",
       "Name": "\u653E\u5927 \u5224\u5B9A",
       "Time": 611.6,
@@ -3384,8 +3238,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "b0c720f0-c6db-4b63-b6be-3262fabf8ade",
       "Name": "\u66B4\u96F7 \u5224\u5B9A",
       "Time": 612.8,
@@ -3396,8 +3249,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "83a6a47c-038a-432d-8c34-02feb43cb857",
       "Name": "\u5730\u97071 \u5224\u5B9A",
       "Time": 614.7,
@@ -3418,8 +3270,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1ec6b05f-dcaa-40fe-a948-73c51f86a5e7",
       "Name": "\u5730\u97072 \u5224\u5B9A",
       "Time": 620.6,
@@ -3440,8 +3291,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "43624f67-fb50-4a5b-8b13-76799c6fd3b9",
       "Name": "\u5730\u97073 \u5224\u5B9A",
       "Time": 624.6,
@@ -3452,8 +3302,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "c3f377b8-0f4d-4813-882d-ebf42ba11bb9",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u8BFB\u6761",
       "Time": 625.2,
@@ -3474,8 +3323,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "b24ac6c1-f38e-4e7a-9b94-897d5412401a",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149(\u548F\u5531\u680F) \u5224\u5B9A",
       "Time": 630.2,
@@ -3496,8 +3344,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8117f616-3237-4741-a5c0-c9bbe0d16a44",
       "Name": "\u9ED1\u6D1E \u8BFB\u6761",
       "Time": 630.9,
@@ -3518,8 +3365,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "98d57f19-fc3d-4931-88a2-3628f5641d46",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 631,
@@ -3540,8 +3386,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d7c41b26-246a-41b2-bc90-52e33dd4902e",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 631.6,
@@ -3552,8 +3397,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "40dabe9b-8411-40d2-a2e8-f3a81b219ed4",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u8BFB\u6761",
       "Time": 632,
@@ -3574,8 +3418,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2ee9c992-5389-4728-bd91-ee0854751ecf",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 632.3,
@@ -3586,8 +3429,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "a1d8cd5e-d1aa-4a35-9551-53fc38a8fc5e",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u51B2\u51FB\u6CE2 \u5224\u5B9A",
       "Time": 633.6,
@@ -3608,8 +3450,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "83cc9c9c-a7d1-49a9-b8bf-2b0c6c3a50fa",
       "Name": "\u9ED1\u6D1E \u5224\u5B9A",
       "Time": 633.8,
@@ -3630,8 +3471,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0de2e49e-1739-4051-93a1-8ecd1defc3b3",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u4EE5\u592A\u8FDE\u63A5 \u5224\u5B9A",
       "Time": 641.1,
@@ -3652,8 +3492,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "558606cc-2969-4428-a4be-1be08eab92c2",
       "Name": "\u66B4\u96F7 \u8BFB\u6761",
       "Time": 646.2,
@@ -3674,8 +3513,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "274169ec-6bcc-4f8a-a853-b80f688a5a55",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 648,
@@ -3696,8 +3534,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5c4230c6-6358-410c-918b-aeefb29f0068",
       "Name": "\u66B4\u96F7 \u5224\u5B9A",
       "Time": 651.3,
@@ -3718,8 +3555,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "71d40036-763d-45fc-ad45-047670d92978",
       "Name": "\u8BC5\u5492\u6555\u4EE4 \u8BFB\u6761",
       "Time": 654.3,
@@ -3740,8 +3576,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0bd17463-f3aa-4eeb-87ff-0e26bea705e8",
       "Name": "\u66B4\u96F7 \u5224\u5B9A",
       "Time": 654.4,
@@ -3752,8 +3587,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "88fc8d9e-0064-424a-b9bb-b4194990bddb",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u8BFB\u6761",
       "Time": 655.6,
@@ -3774,8 +3608,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1e16ea12-fb3a-41ac-b797-0cd772b80e97",
       "Name": "\u8BC5\u5492\u6555\u4EE4 \u5224\u5B9A",
       "Time": 659.3,
@@ -3796,8 +3629,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "33d2386a-cab0-40d8-a847-8e6c9e1a5b3c",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 660.6,
@@ -3818,8 +3650,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "778221e4-05c1-41e0-b462-59b6c0b7b967",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 661.3,
@@ -3840,8 +3671,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "69aaf735-12bb-4b2b-8284-9172c541a8dd",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 662,
@@ -3852,8 +3682,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "3aa45892-bc30-414e-891d-62786f53db63",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u8BFB\u6761",
       "Time": 662.4,
@@ -3874,8 +3703,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "645431a0-232e-4760-8076-775087397340",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 662.7,
@@ -3886,8 +3714,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "d363850b-ef6b-48b5-9d09-ea75141a7869",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u91CD\u51B2\u51FB \u5224\u5B9A",
       "Time": 664,
@@ -3908,8 +3735,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8de1f5bb-2c72-490f-b442-e574bb6b3432",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 671.5,
@@ -3930,8 +3756,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7a5ced70-500b-4e3e-a0ec-023d0b295692",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 673.1,
@@ -3952,8 +3777,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "ca8778e9-15d3-4c03-9b35-3c154680fa0b",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 676.6,
@@ -3974,8 +3798,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4f026533-e737-4729-b9bb-13ad7a7aa690",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 678.1,
@@ -3996,8 +3819,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "da40c77b-39c2-4ffc-a80e-fb7753fc22db",
       "Name": "\u8BC5\u5492\u6555\u4EE4 \u8BFB\u6761",
       "Time": 681.6,
@@ -4018,8 +3840,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3ecbfdbf-eb57-4715-a4f3-f2eff3a7fdf4",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 681.7,
@@ -4040,8 +3861,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7a50ce83-590d-480f-9cc1-3d6d312fc3d4",
       "Name": "\u672C\u8272\u51FA\u6F14\u7684\u6211 \u8BFB\u6761",
       "Time": 683.1,
@@ -4062,8 +3882,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "596743e4-b169-4525-8e31-580c845deac3",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 683.2,
@@ -4084,8 +3903,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3bfdaeb4-74d9-4ea1-ac0f-a6c7469af335",
       "Name": "\u8BC5\u5492\u6555\u4EE4 \u5224\u5B9A",
       "Time": 686.5,
@@ -4106,8 +3924,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4b7233ca-bf96-4335-8d57-a4a9f801908f",
       "Name": "\u672C\u8272\u51FA\u6F14\u7684\u6211 \u5224\u5B9A",
       "Time": 687,
@@ -4128,8 +3945,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "de43efc2-cd68-4309-abd7-57c8885d2971",
       "Name": "\u66B4\u96F7 \u8BFB\u6761",
       "Time": 687.5,
@@ -4150,8 +3966,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "894e1e8a-aac7-44ad-a77f-4b69c306f812",
       "Name": "\u672C\u8272\u51FA\u6F14\u7684\u6211 \u5224\u5B9A",
       "Time": 688,
@@ -4172,8 +3987,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "fccd55da-4dce-440f-8807-bd49ef05a283",
       "Name": "-\u540C\u6B65- \u5224\u5B9A",
       "Time": 690.2,
@@ -4194,8 +4008,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "b14976f2-5b9c-452e-9cd0-b6bafd71c591",
       "Name": "\u66B4\u96F7 \u5224\u5B9A",
       "Time": 692.5,
@@ -4216,8 +4029,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0dedc2d1-eab4-477d-8ff9-567dc00fd0ab",
       "Name": "\u66B4\u96F7 \u5224\u5B9A",
       "Time": 695.6,
@@ -4228,8 +4040,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "57bccb8a-6ff2-467b-844e-fba1e328088f",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 705.7,
@@ -4250,8 +4061,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4332ddf0-1eb3-4119-9f68-64c968e0c6eb",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 707.4,
@@ -4272,8 +4082,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4c64c571-df7a-4bcb-8825-337b25d348f0",
       "Name": "\u4EE5\u592A\u8FDE\u63A5 \u5224\u5B9A",
       "Time": 707.8,
@@ -4294,8 +4103,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "ae024297-54c7-40b8-bb73-51b5491a0093",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 710.8,
@@ -4316,8 +4124,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4da779fa-78f2-4b68-bbfe-e7bca97c23ba",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 712.4,
@@ -4338,8 +4145,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bff05363-0fc8-4828-9cd8-a0bab11e40a1",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 715.9,
@@ -4360,8 +4166,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6a837e77-f93b-4466-848d-dddd8263e042",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 717.4,
@@ -4382,8 +4187,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4d380229-c45a-48ae-846e-48b9abc869a6",
       "Name": "\u7ECF\u5EA6\u805A\u7206 \u767D\u6D1E \u8BFB\u6761",
       "Time": 722,
@@ -4404,8 +4208,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "436fd675-9419-4161-9e47-406eb76d15b0",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u8BFB\u6761",
       "Time": 723.6,
@@ -4426,8 +4229,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7f83917e-ac1b-4d26-9ab9-1df7d633517f",
       "Name": "\u7ECF\u5EA6\u805A\u7206 \u767D\u6D1E \u5224\u5B9A",
       "Time": 727,
@@ -4448,8 +4250,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e8f521f9-a374-416a-a0ce-4772b0d0c271",
       "Name": "\u51B2\u51FB\u6CE2 \u5224\u5B9A",
       "Time": 727.7,
@@ -4470,8 +4271,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f7d06b1e-4832-4e70-afed-da9ee95c853b",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 728.6,
@@ -4492,8 +4292,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a4a0e619-04b4-4d10-ad85-5724173883aa",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 729.3,
@@ -4514,8 +4313,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1301e0ba-c31e-46f1-9123-a3b1cf7e360a",
       "Name": "\u51B2\u51FB\u6CE2 \u5224\u5B9A",
       "Time": 729.7,
@@ -4526,8 +4324,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "de1c1992-cad0-499c-8f0f-c1746c200abb",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 729.9,
@@ -4538,8 +4335,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "742bfb62-cc47-49bb-ae93-7dd319b2172d",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u8BFB\u6761",
       "Time": 730.4,
@@ -4560,8 +4356,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "731bc1fa-56f4-4272-819a-7d63093572c1",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u5224\u5B9A",
       "Time": 730.6,
@@ -4572,8 +4367,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "e2121115-1335-437b-bfc0-269917c70b8e",
       "Name": "\u54CD\u4EAE\u4EAE\u8033\u5149 \u91CD\u51B2\u51FB \u5224\u5B9A",
       "Time": 731.9,
@@ -4594,8 +4388,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "dc156eb3-ff00-43b4-be0e-0aeccce8ee7e",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 739.3,
@@ -4616,8 +4409,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2abc20f9-d01d-48fb-bcf9-fc7da5896e75",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 740.8,
@@ -4638,8 +4430,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bfcbc558-dbdf-4e70-b804-10d3540acf6e",
       "Name": "\u672C\u8272\u51FA\u6F14\u7684\u6211 \u8BFB\u6761",
       "Time": 741,
@@ -4660,8 +4451,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "aacc6808-5646-45c0-9bd6-a9cd943c5722",
       "Name": "\u672C\u8272\u51FA\u6F14\u7684\u6211 \u5224\u5B9A",
       "Time": 744.9,
@@ -4682,8 +4472,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "69d1801d-efbe-4e01-a14b-00029b5676f7",
       "Name": "\u672C\u8272\u51FA\u6F14\u7684\u6211 \u5224\u5B9A",
       "Time": 746.1,
@@ -4704,8 +4493,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7f770c25-9917-4cf0-a4dd-e4b9bac4128c",
       "Name": "\u65E0\u4E4B\u6CE2\u52A8 \u5224\u5B9A",
       "Time": 746.3,
@@ -4726,8 +4514,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "fd21d298-2009-45f7-8d85-62289625d356",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 747.9,
@@ -4748,8 +4535,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5bbd814a-ffae-4d7e-b3c9-73596881c7ea",
       "Name": "-\u540C\u6B65- \u5224\u5B9A",
       "Time": 748.1,
@@ -4770,8 +4556,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f694a8ac-43dc-4e36-9fdc-c5535648b7d9",
       "Name": "\u51B0\u5C01 \u8BFB\u6761",
       "Time": 752.3,
@@ -4792,8 +4577,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5aab81b5-388d-4bf7-a826-7f979583f19a",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u8BFB\u6761",
       "Time": 754.2,
@@ -4814,8 +4598,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d963b417-848b-41dd-8065-c42a11457bc7",
       "Name": "\u51B0\u5C01 \u5224\u5B9A",
       "Time": 755.2,
@@ -4836,8 +4619,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5a54e463-8b31-46bf-a240-b0405300223d",
       "Name": "\u51B0\u5C01 \u8BFB\u6761",
       "Time": 755.3,
@@ -4858,8 +4640,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "37a2ce1f-3353-44fb-b230-e110a98682ee",
       "Name": "\u8F70\u51FB \u8BFB\u6761",
       "Time": 755.7,
@@ -4880,8 +4661,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "103cd06a-33c5-48ff-a557-909fbbdd26d4",
       "Name": "\u51B0\u5C01 \u5224\u5B9A",
       "Time": 758.3,
@@ -4902,8 +4682,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e4f6bd66-514d-441e-be15-87195021fd06",
       "Name": "\u51B0\u5C01 \u8BFB\u6761",
       "Time": 758.4,
@@ -4914,8 +4693,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "0c0f8ecf-6da5-4980-b792-6e9c73182ea5",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u5224\u5B9A",
       "Time": 759.2,
@@ -4936,8 +4714,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bb2ad1b5-3605-41cc-8add-42277ad865a1",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u8BFB\u6761",
       "Time": 759.4,
@@ -4958,8 +4735,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "57eb7a56-cdee-4f07-9de6-06bcec0e6d75",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u8BFB\u6761",
       "Time": 760.7,
@@ -4970,8 +4746,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "3c8f130c-e24c-432f-9481-36d5e443a38e",
       "Name": "\u8F70\u51FB \u5224\u5B9A",
       "Time": 760.8,
@@ -4992,8 +4767,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "614d70fc-3b2b-4772-9ad5-b1667db4b617",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u5224\u5B9A",
       "Time": 760.9,
@@ -5014,8 +4788,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a328f7bb-d139-41b9-bc22-c453a74e4bda",
       "Name": "\u51B0\u5C01 \u5224\u5B9A",
       "Time": 761.3,
@@ -5026,8 +4799,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "688c2108-507d-4819-8125-49392e83b9f8",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u8BFB\u6761",
       "Time": 762,
@@ -5038,8 +4810,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "7c820754-3d28-446a-8407-bfdc16f19eac",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u5224\u5B9A",
       "Time": 762.1,
@@ -5050,8 +4821,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "411af7f4-cb8b-4e4c-8147-80c5df30e692",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u8BFB\u6761",
       "Time": 763.4,
@@ -5062,8 +4832,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "35c516d9-148c-4ec6-ba43-e2ad54e3a18c",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u5224\u5B9A",
       "Time": 763.5,
@@ -5074,8 +4843,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "7dff169e-a1cc-49e1-a214-770655c748b7",
       "Name": "\u8F70\u9686\u9686\u8DFA\u811A \u5224\u5B9A",
       "Time": 764.8,
@@ -5086,8 +4854,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "f9e752e2-133b-4928-a4cc-545ace64cac1",
       "Name": "\u51B0\u5C01 \u8BFB\u6761",
       "Time": 765.7,
@@ -5108,8 +4875,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c555a44a-6fde-4c5a-869f-4730463536ac",
       "Name": "\u9876\u8D77 \u8BFB\u6761",
       "Time": 765.9,
@@ -5130,8 +4896,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1d37b6d4-2f43-4d87-b075-53aa2912a5ab",
       "Name": "\u8F70\u51FB \u5224\u5B9A",
       "Time": 766.3,
@@ -5152,8 +4917,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "57830220-4f18-43b0-954f-131ff2b400e0",
       "Name": "\u51B0\u5C01 \u5224\u5B9A",
       "Time": 769.6,
@@ -5174,8 +4938,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0b89437d-3dac-4d4f-8926-e087b26b73a5",
       "Name": "\u9876\u8D77 \u5224\u5B9A",
       "Time": 770.9,
@@ -5196,8 +4959,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c143c1f4-d570-4b46-bb68-028eed28bc82",
       "Name": "\u53CCBoss\u72C2\u66B4\u8BFB\u6761",
       "Time": 784.3,
@@ -5218,8 +4980,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "662e9ba9-ca4c-474d-837a-763222c09a28",
       "Name": "\u53CCBoss\u72C2\u66B4",
       "Time": 789.3,
@@ -5230,8 +4991,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "08d7a276-74df-43cd-882e-8c3dbea78fa8",
       "Name": "-P4- \u95F9\u54C4\u54C4\u9B42\u51FB \u8BFB\u6761",
       "Time": 800,
@@ -5252,8 +5012,7 @@
         "WindowBefore": 800,
         "WindowAfter": 0
       }
-    },
-    {
+    },{
       "Guid": "eb815c2b-7025-4157-bf33-96d1a039af78",
       "Name": "\u95F9\u54C4\u54C4\u9B42\u51FB \u5224\u5B9A",
       "Time": 805,
@@ -5274,8 +5033,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6f62e06d-c303-46c6-a581-6b916a3bf5a9",
       "Name": "-\u540C\u6B65- \u5224\u5B9A",
       "Time": 808.1,
@@ -5296,8 +5054,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f43a3c05-0990-417e-b426-3f9472630490",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u7384\u4E4E\u4E4E\u9B54\u6CD5 \u8BFB\u6761",
       "Time": 809.5,
@@ -5318,8 +5075,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "9db1e4f1-6c91-44b0-9157-8a4a15cdb69c",
       "Name": "\u5927\u5341\u5B57 \u8BFB\u6761",
       "Time": 809.9,
@@ -5340,8 +5096,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "9464c4dc-010d-4cf5-9fdf-f65f9bebf87c",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u7384\u4E4E\u4E4E\u9B54\u6CD5 \u5224\u5B9A",
       "Time": 814.6,
@@ -5362,8 +5117,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "fef3a17e-3e48-454a-b15b-9300220c1aa1",
       "Name": "\u70C8\u7130 \u8BFB\u6761",
       "Time": 815,
@@ -5384,8 +5138,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0579f1c3-b24b-4c80-b784-85b949627fda",
       "Name": "\u5927\u5341\u5B57 \u5224\u5B9A",
       "Time": 818.9,
@@ -5406,8 +5159,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bd0a67b4-e4dc-445f-b171-69ed8afc7d79",
       "Name": "\u70C8\u7130 \u5224\u5B9A",
       "Time": 824,
@@ -5428,8 +5180,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a8e4d4d3-c072-49cd-ba19-69843f2ac53f",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u7384\u4E4E\u4E4E\u9B54\u6CD5 \u8BFB\u6761",
       "Time": 824.6,
@@ -5450,8 +5201,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "fee09e7f-f848-4b9c-a6a6-8dc922d98c7f",
       "Name": "\u5927\u5341\u5B57 \u8BFB\u6761",
       "Time": 824.9,
@@ -5472,8 +5222,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "12e74d1f-8519-4d06-9a32-49771f7bf52d",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u7384\u4E4E\u4E4E\u9B54\u6CD5 \u5224\u5B9A",
       "Time": 829.6,
@@ -5494,8 +5243,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "eb4bb0d2-7b97-4f16-b0b5-2e34385b9c6b",
       "Name": "\u6D77\u5578 \u8BFB\u6761",
       "Time": 830.1,
@@ -5516,8 +5264,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0b923901-0200-4968-a2f2-ce2f76869c92",
       "Name": "\u5927\u5341\u5B57 \u5224\u5B9A",
       "Time": 833.9,
@@ -5538,8 +5285,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "025026d8-352c-42ba-8e99-b03217d4024c",
       "Name": "\u6D77\u5578 \u5224\u5B9A",
       "Time": 839,
@@ -5560,8 +5306,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2b21dcd2-2175-4197-a1b5-7ee3aad05471",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u7384\u4E4E\u4E4E\u9B54\u6CD5 \u8BFB\u6761",
       "Time": 839.7,
@@ -5582,8 +5327,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7968d0f1-e44c-493b-a424-1876a4f6e9e1",
       "Name": "\u5927\u5341\u5B57 \u8BFB\u6761",
       "Time": 839.9,
@@ -5604,8 +5348,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d01843fa-0a7b-4943-a75b-bdef42342378",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u7384\u4E4E\u4E4E\u9B54\u6CD5 \u5224\u5B9A",
       "Time": 844.7,
@@ -5626,8 +5369,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1ec460ba-ccad-44ef-af12-671f0ec24e16",
       "Name": "-\u540C\u6B65- \u8BFB\u6761",
       "Time": 847.8,
@@ -5648,8 +5390,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d320f0b9-018b-457f-a702-215f50cf694c",
       "Name": "\u5927\u5341\u5B57 \u5224\u5B9A",
       "Time": 848.9,
@@ -5670,8 +5411,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7b172354-c4e5-49d0-bd76-43f455872429",
       "Name": "-\u540C\u6B65- \u5224\u5B9A",
       "Time": 850.8,
@@ -5692,8 +5432,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "15d811b0-b569-4d31-9669-43763911715c",
       "Name": "\u751F\u6B7B\u4E4B\u5883 \u6B7B\u8005\u6697\u9ED1\u5149 \u751F\u8005\u6697\u9ED1\u5149 \u65E0\u4E4B\u6CDB\u6EE5 \u8BFB\u6761",
       "Time": 856.1,
@@ -5714,8 +5453,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bf8aeb03-bbfb-4072-bc31-817b828ef012",
       "Name": "\u65E0\u4E4B\u6CDB\u6EE5 \u5224\u5B9A",
       "Time": 861.1,
@@ -5736,8 +5474,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "adbcb470-b5ee-421c-98d0-39bbfd317544",
       "Name": "\u751F\u6B7B\u4E4B\u5883 \u6B7B\u8005\u6697\u9ED1\u5149 \u751F\u8005\u6697\u9ED1\u5149 \u5224\u5B9A",
       "Time": 861.5,
@@ -5758,8 +5495,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c229ae68-4ef2-4eca-b1b0-9fc336b3860d",
       "Name": "-\u540C\u6B65- \u5224\u5B9A",
       "Time": 864.7,
@@ -5780,8 +5516,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a649afdd-aed7-48fc-8bd2-ab786261a193",
       "Name": "\u6B7B\u4EA1\u6CE2\u6D9B \u5224\u5B9A",
       "Time": 865.3,
@@ -5802,8 +5537,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "ed10cfbf-9015-43e3-b0fd-a800f37b9068",
       "Name": "\u9B54\u6CD5\u50A8\u5B58 \u8BFB\u6761",
       "Time": 866.8,
@@ -5824,8 +5558,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a909da5c-a09a-4550-9aa3-9787a5e913d7",
       "Name": "\u9B54\u6CD5\u50A8\u5B58 \u5224\u5B9A",
       "Time": 869.8,
@@ -5846,8 +5579,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d906a673-bd3c-482f-8399-ac8a9cac4af6",
       "Name": "\u6B7B\u4EA1\u6CE2\u7EB9 \u6B7B\u4EA1\u843D\u96F7 \u5224\u5B9A",
       "Time": 870,
@@ -5868,8 +5600,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "17c041a3-c319-4a7a-867f-ee1200ecdb4c",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u8BFB\u6761",
       "Time": 873,
@@ -5890,8 +5621,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "45377770-34b5-438b-ac1f-65c3ab84d9ce",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u5224\u5B9A",
       "Time": 878,
@@ -5912,8 +5642,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a145e4c4-6c09-453a-84b4-edc29a46a5d4",
       "Name": "\u6B7B\u4EA1\u5C16\u53EB \u5224\u5B9A",
       "Time": 879,
@@ -5934,8 +5663,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "36ed00be-f102-47dd-ab16-9bbea086cc0e",
       "Name": "\u6251\u817E\u817E\u7A76\u6781 \u8BFB\u6761",
       "Time": 883.2,
@@ -5956,8 +5684,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "22232dac-f40d-4904-8575-46cb62259974",
       "Name": "\u6DF7\u6C8C\u4E4B\u708E \u8BFB\u6761",
       "Time": 885.8,
@@ -5978,8 +5705,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "25ef74f8-bd42-45b7-b61d-0190764f7189",
       "Name": "\u6251\u817E\u817E\u7A76\u6781 \u5224\u5B9A",
       "Time": 888.1,
@@ -6000,8 +5726,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "b4265870-3350-45e4-87e2-fde298f8115e",
       "Name": "\u6DF7\u6C8C\u4E4B\u708E \u5224\u5B9A",
       "Time": 890.8,
@@ -6022,8 +5747,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0838612d-5107-4680-af88-b15a7885ca41",
       "Name": "\u6269\u5927\u5927\u51B0\u5C01 \u8BFB\u6761",
       "Time": 891.1,
@@ -6044,8 +5768,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "48dd5be5-079b-4364-a449-337133dcfe31",
       "Name": "\u6B7B\u4EA1\u6CE2\u7EB9 \u6B7B\u4EA1\u843D\u96F7 \u5224\u5B9A",
       "Time": 895.1,
@@ -6066,8 +5789,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "cad82b6a-e974-4bc4-aa81-6194a732ffe0",
       "Name": "\u6269\u5927\u5927\u51B0\u5C01 \u5224\u5B9A",
       "Time": 896.1,
@@ -6088,8 +5810,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "abc5ea1d-3acf-4c67-beb8-70d032719d6e",
       "Name": "\u9B54\u6CD5\u653E\u51FA \u8BFB\u6761",
       "Time": 902.4,
@@ -6110,8 +5831,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8eebe2a5-06a0-4914-8036-9bf575d7e1f0",
       "Name": "\u6B7B\u4EA1\u5C16\u53EB \u5224\u5B9A",
       "Time": 903,
@@ -6132,8 +5852,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0abafd9f-d3ce-48ed-ad1f-ef0089118300",
       "Name": "\u6DF7\u6C8C\u4E4B\u6C34 \u8BFB\u6761",
       "Time": 908.6,
@@ -6154,8 +5873,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "fe318ab3-752e-4ebd-b1c5-61ab241d23de",
       "Name": "\u9B54\u6CD5\u653E\u51FA \u5224\u5B9A",
       "Time": 909.4,
@@ -6176,8 +5894,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "a32ef0a7-5547-45fa-841c-72849585ec41",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u8BFB\u6761",
       "Time": 909.5,
@@ -6198,8 +5915,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7f9643a7-705f-4949-8b59-5d314a802e2d",
       "Name": "\u6DF7\u6C8C\u4E4B\u6C34 \u5224\u5B9A",
       "Time": 913.6,
@@ -6220,8 +5936,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f6152d4b-ff9a-4f31-bcb9-fafe84a8e1e8",
       "Name": "\u5288\u556A\u556A\u66B4\u96F7 \u6269\u5927\u5927\u51B0\u5C01 \u5224\u5B9A",
       "Time": 914.5,
@@ -6242,8 +5957,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bee05cf9-5fcf-4cb4-a608-1ebb99b7af32",
       "Name": "\u6251\u817E\u817E\u7A76\u6781 \u8BFB\u6761",
       "Time": 929.8,
@@ -6264,8 +5978,7 @@
         "WindowBefore": 20,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "11ac3ed0-e8be-41a6-9bcc-8d4993232642",
       "Name": "\u6251\u817E\u817E\u7A76\u6781 \u5224\u5B9A",
       "Time": 934.5,
@@ -6286,8 +5999,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "96af0959-c068-4eac-86c2-57f867de458f",
       "Name": "\u5236\u88C1\u4E4B\u5149 \u72C2\u66B4",
       "Time": 934.8,
@@ -6308,8 +6020,7 @@
         "WindowBefore": 20,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "9eda976a-0839-473e-b928-b1b373af1de0",
       "Name": "-P5- \u6B21\u5143 \u5929\u6C14",
       "Time": 944.8,
@@ -6330,8 +6041,7 @@
         "WindowBefore": 924.4,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "fc6f96cf-2dc0-47c6-ae8a-b7888e646729",
       "Name": "\u51EF\u592B\u5361 \u53EF\u9009\u4E2D",
       "Time": 973.8,
@@ -6342,8 +6052,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "1267e542-778b-439c-95a7-79b52a32c07d",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u8BFB\u6761",
       "Time": 976.9,
@@ -6364,8 +6073,7 @@
         "WindowBefore": 10,
         "WindowAfter": 10
       }
-    },
-    {
+    },{
       "Guid": "095228a0-37c6-4574-9e17-e59360ac5cd5",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 980.9,
@@ -6386,8 +6094,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2252be01-ff68-416e-a5f2-60f8226bdfd7",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 982,
@@ -6408,8 +6115,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5c138677-9123-49bd-b264-f08fd9422b9c",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 982.7,
@@ -6420,8 +6126,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "6126c659-d76c-482b-8950-353b11adbdd7",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 983.3,
@@ -6432,8 +6137,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "07694ead-af86-4d89-aaaa-bb36fe40ec13",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 984.1,
@@ -6444,8 +6148,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "12401374-91c4-4cd9-ba4f-936d7be8d14a",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 986.8,
@@ -6466,8 +6169,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "cb8b1d4f-371d-4646-b96c-2713b2031aaa",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 990,
@@ -6478,8 +6180,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "4aa27946-1f59-4cc1-8c5b-1f5a61c66f64",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 993.1,
@@ -6490,8 +6191,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "7a8c1fbb-737b-448d-82b2-bb9f4dd02aea",
       "Name": "\u6765\u4E2A\u8FD9\u4E2A\uFF01 \u53F0\u8BCD",
       "Time": 993.4,
@@ -6513,8 +6213,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8e4a4793-903c-4acd-b039-006fd57e1b5c",
       "Name": "\u6D2A\u6C34 \u8BFB\u6761",
       "Time": 993.5,
@@ -6535,8 +6234,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5a8f8244-810f-4030-b35e-c80c95165dd0",
       "Name": "\u6D2A\u6C34(\u548F\u5531\u680F) \u5224\u5B9A",
       "Time": 998.4,
@@ -6557,8 +6255,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "07faaf6d-6fcd-4cb3-b9ad-0c75210cbefe",
       "Name": "\u6DF7\u6C8C\u6D2A\u6C34 \u5224\u5B9A",
       "Time": 999.5,
@@ -6579,8 +6276,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7cb242ce-95d8-4fec-aae5-e8daa21f8b54",
       "Name": "\u6DF7\u6C8C\u6D2A\u6C34 \u5224\u5B9A",
       "Time": 1000.5,
@@ -6591,8 +6287,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "83ae6084-e7ab-4347-924e-e441bd2f8477",
       "Name": "\u6DF7\u6C8C\u6D2A\u6C34 \u5224\u5B9A",
       "Time": 1001.6,
@@ -6603,8 +6298,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "8b72a786-cadb-40cc-8736-c13dfc8c764f",
       "Name": "\u6DF7\u6C8C\u6D2A\u6C34 \u5224\u5B9A",
       "Time": 1002.5,
@@ -6615,8 +6309,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "0d7595d8-e4da-40b6-85c0-c68f34bb40a0",
       "Name": "\u6D2A\u6C34 \u5224\u5B9A",
       "Time": 1002.6,
@@ -6627,8 +6320,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "957e6bce-c64d-40c0-9996-a752ab275ebd",
       "Name": "\u766B\u72C2\u4EA4\u54CD\u66F2 \u8BFB\u6761",
       "Time": 1006.6,
@@ -6649,8 +6341,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "2cc59b38-e16e-4597-ab5f-e405d48119df",
       "Name": "\u766B\u72C2\u4EA4\u54CD\u66F2 \u5224\u5B9A",
       "Time": 1011.6,
@@ -6671,8 +6362,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "be3851a6-9bba-4a8e-8eec-5431d45631c8",
       "Name": "\u795E\u5723 \u6838\u7206 \u5224\u5B9A",
       "Time": 1012.5,
@@ -6693,8 +6383,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "31d443e3-1459-41df-8214-66e5c277bc00",
       "Name": "\u766B\u72C2\u4EA4\u54CD\u66F2 \u5224\u5B9A",
       "Time": 1014.8,
@@ -6715,8 +6404,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "32173f05-e70d-4543-ae56-dfc1ee3bbb86",
       "Name": "\u795E\u5723 \u6DF7\u6C8C\u6838\u7206 \u5224\u5B9A",
       "Time": 1015.6,
@@ -6727,8 +6415,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "4114155b-0af7-42b5-8701-62ddc6a3849f",
       "Name": "\u6838\u7206\u6269\u6563 \u6DF7\u6C8C\u795E\u5723 \u5224\u5B9A",
       "Time": 1019.2,
@@ -6749,8 +6436,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "93bafeb8-03fb-43fd-8828-d74366138db2",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 1023.8,
@@ -6771,8 +6457,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "0b20e944-38fe-4343-a02f-c51e5c856b84",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 1026.9,
@@ -6783,8 +6468,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "cb1dddfa-2c17-486c-adbb-9f0a40eb197d",
       "Name": "\u4E09\u661F \u8BFB\u6761",
       "Time": 1028.3,
@@ -6805,8 +6489,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c564ff0b-a840-48eb-b3c0-d6420614b9be",
       "Name": "\u4E09\u661F \u5224\u5B9A",
       "Time": 1033.3,
@@ -6827,8 +6510,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "9a51f18c-7a01-427c-847d-4b5733827071",
       "Name": "\u4E8C\u9009\u4E00\u7684\u707E\u795F \u8BFB\u6761",
       "Time": 1037.5,
@@ -6849,8 +6531,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "97b47829-46f3-4daa-9f15-5c884fd8ed7e",
       "Name": "\u4E8C\u9009\u4E00\u7684\u707E\u795F \u5224\u5B9A",
       "Time": 1041.8,
@@ -6871,8 +6552,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "87d9a92f-ed5a-42ea-bd15-e02e0bb6ad8f",
       "Name": "\u51B0\u5C01 \u66B4\u96F7 \u7206\u708E \u5224\u5B9A",
       "Time": 1042.5,
@@ -6893,8 +6573,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d6c93345-daeb-4fcb-87e4-71dec454d290",
       "Name": "\u9F99\u5377 \u5224\u5B9A",
       "Time": 1042.6,
@@ -6915,8 +6594,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6bc02a28-80f7-4df4-a53e-5dd56b2426c7",
       "Name": "\u66B4\u96F7 \u7206\u708E \u51B0\u5C01 \u5224\u5B9A",
       "Time": 1048.5,
@@ -6937,8 +6615,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f1090da2-4d40-4d56-ab9c-b186dc21cdc4",
       "Name": "\u4E8C\u9009\u4E00\u7684\u707E\u795F \u8BFB\u6761",
       "Time": 1049.7,
@@ -6959,8 +6636,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4b062d09-8e0b-49c8-b885-7e529b7731b9",
       "Name": "\u4E8C\u9009\u4E00\u7684\u707E\u795F \u5224\u5B9A",
       "Time": 1054,
@@ -6981,8 +6657,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8b2bc3cd-ca83-4964-bfa7-58b3cc2a6c89",
       "Name": "\u51B0\u5C01 \u66B4\u96F7 \u7206\u708E \u5224\u5B9A",
       "Time": 1054.5,
@@ -7003,8 +6678,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e9155b03-8d55-492f-af01-110ad6adbedb",
       "Name": "\u5730\u9707 \u5224\u5B9A",
       "Time": 1054.7,
@@ -7025,8 +6699,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "d971b85c-1067-465b-bd98-686fecda4445",
       "Name": "\u5168\u2014\u2014\u90FD\u7834\u574F\u6389\uFF01 \u53F0\u8BCD",
       "Time": 1058.7,
@@ -7048,8 +6721,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e652d2f4-cd47-43cb-9a7f-bf898bb4e236",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u8BFB\u6761",
       "Time": 1058.8,
@@ -7070,8 +6742,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "6805e651-99f6-4966-ae0f-728044fd0831",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 1062.7,
@@ -7092,8 +6763,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "bee627db-cdf4-4dc3-8344-a7ca8af0541e",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 1063.9,
@@ -7114,8 +6784,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "90c9e0b3-f3f7-4854-8717-7ec705823630",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 1064.6,
@@ -7126,8 +6795,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "ed93fb83-8b39-4674-b58d-b03be487dd5a",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 1065.3,
@@ -7138,8 +6806,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "5ceb0782-b5f1-4b05-a9de-a798f4a972be",
       "Name": "\u8FDE\u7EED\u7A76\u6781 \u5224\u5B9A",
       "Time": 1065.9,
@@ -7150,8 +6817,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "07abdbcb-ee4b-48e8-b1dc-df2a0fd4d465",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 1068.7,
@@ -7172,8 +6838,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f7ea18db-8378-4f6c-9475-9c0ae71ddf05",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 1071.9,
@@ -7184,8 +6849,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "62b1bf3c-ae97-4d87-b1fd-057c3e4f6bd1",
       "Name": "\u6DF7\u6C8C\u672B\u4E16 \u8BFB\u6761",
       "Time": 1073.3,
@@ -7206,8 +6870,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1ec122f3-ee30-4a28-85cb-abaa47259c6b",
       "Name": "\u6DF7\u6C8C\u672B\u4E16 \u5224\u5B9A",
       "Time": 1077.3,
@@ -7228,8 +6891,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f11d735a-2c41-4242-90a1-4274e20a5694",
       "Name": "\u766B\u72C2\u4EA4\u54CD\u66F2 \u8BFB\u6761",
       "Time": 1098.6,
@@ -7250,8 +6912,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4d7c5ff1-1805-4563-adae-0a7bf91bd947",
       "Name": "\u766B\u72C2\u4EA4\u54CD\u66F2 \u5224\u5B9A",
       "Time": 1103.7,
@@ -7272,8 +6933,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "92d4109e-5a23-4e87-beb8-2234b1d5d15a",
       "Name": "\u795E\u5723 \u6838\u7206 \u5224\u5B9A",
       "Time": 1104.5,
@@ -7294,8 +6954,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "5f75a8b8-c01e-474d-a296-45c022d63ac6",
       "Name": "\u766B\u72C2\u4EA4\u54CD\u66F2 \u5224\u5B9A",
       "Time": 1106.8,
@@ -7316,8 +6975,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "c5b67740-e93e-4470-ab1b-673544b96439",
       "Name": "\u795E\u5723 \u6DF7\u6C8C\u6838\u7206 \u5224\u5B9A",
       "Time": 1107.8,
@@ -7328,8 +6986,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "0f8f4ce4-8a3e-411d-9ef8-361bb818c2cf",
       "Name": "\u6DF7\u6C8C\u795E\u5723 \u6838\u7206\u6269\u6563 \u5224\u5B9A",
       "Time": 1111.2,
@@ -7350,8 +7007,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "4a1d7416-6bcc-40d8-82f6-5d798d44c17d",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 1115.8,
@@ -7372,8 +7028,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "fae6b220-a88b-4a4d-a83c-c2da85b443fe",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 1119,
@@ -7384,8 +7039,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "562b5ab8-8915-44e3-bd56-428ed5f63140",
       "Name": "\u9B54\u51FB \u5224\u5B9A",
       "Time": 1122.1,
@@ -7396,8 +7050,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    },
-    {
+    },{
       "Guid": "6b52eeca-a38a-4336-9ccd-622e3419469f",
       "Name": "\u9057\u5F03\u672B\u4E16 \u8BFB\u6761",
       "Time": 1123.4,
@@ -7418,8 +7071,7 @@
         "WindowBefore": 10,
         "WindowAfter": 10
       }
-    },
-    {
+    },{
       "Guid": "bff0c53a-4f8d-4cec-976a-0f0a5b68cf8b",
       "Name": "\u9057\u5F03\u672B\u4E161(AOE) \u5224\u5B9A",
       "Time": 1133.4,
@@ -7440,8 +7092,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "cc165a5c-6fed-4d91-bf83-1b7d0e529df2",
       "Name": "\u9057\u5F03\u672B\u72F11(\u5206\u644A) \u5224\u5B9A",
       "Time": 1138.4,
@@ -7462,8 +7113,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "9be9dd08-6e68-487f-9fef-6f1c1f2de97f",
       "Name": "\u9057\u5F03\u672B\u4E162(AOE) \u5224\u5B9A",
       "Time": 1141.6,
@@ -7484,8 +7134,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "1e6e8f63-95af-4a5f-92ce-380448a471ab",
       "Name": "\u9057\u5F03\u672B\u72F12(\u5206\u644A) \u5224\u5B9A",
       "Time": 1146.7,
@@ -7506,8 +7155,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "e5206469-74a6-4e93-aafa-8036bfe01876",
       "Name": "\u9057\u5F03\u672B\u4E163(AOE) \u5224\u5B9A",
       "Time": 1149.8,
@@ -7528,8 +7176,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7261ca16-0ef2-42aa-a0e4-73556477a070",
       "Name": "\u9057\u5F03\u672B\u72F13(\u5206\u644A) \u5224\u5B9A",
       "Time": 1154.8,
@@ -7550,8 +7197,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "7c5c84fb-12e3-4bce-b8c0-3e25cc390e5f",
       "Name": "\u9057\u5F03\u672B\u4E164(AOE) \u5224\u5B9A",
       "Time": 1157.9,
@@ -7572,8 +7218,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "f03f13c8-5a34-49fa-8997-aa0196c23102",
       "Name": "\u9057\u5F03\u672B\u72F14(\u5206\u644A)  \u5224\u5B9A",
       "Time": 1163,
@@ -7594,8 +7239,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "8bb4da4d-c402-4de3-988d-0e974006dedb",
       "Name": "\u9057\u5F03\u672B\u70B9(\u72C2\u66B4) \u8BFB\u6761",
       "Time": 1168,
@@ -7616,8 +7260,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "b2565d8a-66b8-4d1a-b30a-e395cb5db97d",
       "Name": "\u9057\u5F03\u672B\u70B9(\u72C2\u66B4) \u5224\u5B9A",
       "Time": 1194,
@@ -7638,8 +7281,7 @@
         "WindowBefore": 2.5,
         "WindowAfter": 2.5
       }
-    },
-    {
+    },{
       "Guid": "3cf3200a-768c-2947-6d04-cd763743f406",
       "Name": "\u7ED3\u675F",
       "Time": 1199,
@@ -7650,8 +7292,7 @@
       "Enabled": true,
       "Remark": null,
       "Sync": null
-    }
-  ],
+    }],
   "Entries": [{
       "Guid": "1b20fd60-9ffd-4b56-8c14-ac54dc1e7c81",
       "Name": "\u91CD\u7F6Eq\u5E01/\u7206\u53D1\u836F\u8BBE\u7F6E",
@@ -7697,7 +7338,7 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u57FA\\u7840\\u8FDE\u0022:true,\u0022\\u7075\\u9B42\\u5207\\u5272\u0022:true,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u5927\\u4E30\\u6536\u0022:true,\u0022\\u5B8C\\u4EBA\u0022:true,\u0022\\u9644\\u4F53\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u53CC\\u9644\\u4F53\u0022:true,\u0022\\u4E09\\u9644\\u4F53\u0022:false,\u0022\\u7272\\u796D\u0022:true,\u0022\\u66B4\\u98DF\u0022:true,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u81EA\\u52A8\\u771F\\u5317\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true,\u0022\\u7206\\u53D1\\u836F\u0022:true,\u0022\\u63D0\\u9AD8\\u5B8C\\u4EBA\\u4F18\\u5148\\u7EA7\u0022:true,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u8131\\u6218\\u64AD\\u9B42\\u79CD\u0022:true,\u0022\\u957F\\u81C2\\u733F\u0022:true,\u0022\\u56E2\\u5951\u0022:true}"
+                  "qtValues": "{\u0022\\u57FA\\u7840\\u8FDE\u0022:true,\u0022\\u7075\\u9B42\\u5207\\u5272\u0022:true,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u5927\\u4E30\\u6536\u0022:true,\u0022\\u5B8C\\u4EBA\u0022:true,\u0022\\u9644\\u4F53\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u53CC\\u9644\\u4F53\u0022:true,\u0022\\u4E09\\u9644\\u4F53\u0022:false,\u0022\\u7272\\u796D\u0022:true,\u0022\\u66B4\\u98DF\u0022:true,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u81EA\\u52A8\\u771F\\u5317\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true,\u0022\\u7206\\u53D1\\u836F\u0022:true,\u0022\\u63D0\\u9AD8\\u5B8C\\u4EBA\\u4F18\\u5148\\u7EA7\u0022:true,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u8131\\u6218\\u64AD\\u9B42\\u79CD\u0022:true,\u0022\\u957F\\u81C2\\u733F\u0022:true,\u0022\\u56E2\\u5951\u0022:true,\u0022\\u66B4\\u98DF\\u524D\\u7F6E\u0022:false,\u0022\\u6536\\u83B7\\u6708\u0022:false,\u0022\\u52FE\\u5203\u0022:false}"
                 }
               },
               {
@@ -7847,8 +7488,7 @@
         "Conditions": null,
         "Action": null,
         "Actions": null,
-        "Children": [
-          {
+        "Children": [{
             "Id": 2,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
@@ -7860,10 +7500,25 @@
             "Condition": null,
             "Conditions": null,
             "Action": null,
-            "Actions": null,
+            "Actions": [
+              {
+                "Type": "luli_reaper_trigger_qt2",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "qtValues": "{\u0022\\u9690\\u533F\\u6325\\u5272\u0022:false}"
+                }
+              }
+            ],
             "Children": null
-          }
-        ]
+          }]
       }
     },{
       "Guid": "7074317f-3ae4-4f7a-b79d-514155a03d83",
@@ -8039,7 +7694,7 @@
       }
     },{
       "Guid": "fcefdc22-1706-4fdd-96aa-c1ed7a552b60",
-      "Name": "\u63D2\u79E7/\u91CD\u7F6Eqt",
+      "Name": "\u91CD\u7F6Eqt",
       "StartAnchorGuid": "c36f6f3b-b757-4ab9-8729-4a6e33230ebc",
       "Offset": 0,
       "Enabled": true,
@@ -8070,18 +7725,6 @@
             "Conditions": null,
             "Action": null,
             "Actions": [
-              {
-                "Type": "ForceUseSkill",
-                "Qt": null,
-                "Enabled": false,
-                "Message": null,
-                "ActionId": 24387,
-                "SkillType": "Gcd",
-                "Target": "Self",
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
               {
                 "Type": "luli_reaper_trigger_qt2",
                 "Qt": null,
@@ -8497,60 +8140,6 @@
         ]
       }
     },{
-      "Guid": "39680a4b-07ae-4e79-9e70-ce9e7493770b",
-      "Name": "\u5173\u95ED\u6325\u5272",
-      "StartAnchorGuid": "d5823b61-08a2-49bd-9285-69c477c6ae76",
-      "Offset": 5.5,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [
-          {
-            "Id": 2,
-            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "luli_reaper_trigger_qt2",
-                "Qt": null,
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null,
-                "Params": {
-                  "qtValues": "{\u0022\\u9690\\u533F\\u6325\\u5272\u0022:false}"
-                }
-              }
-            ],
-            "Children": null
-          }
-        ]
-      }
-    },{
       "Guid": "a75837fa-3ee7-4642-8b39-74de48f589a8",
       "Name": "\u91CD\u7F6Eqt/\u5173\u95ED\u7279\u6B8A\u56E2\u5951",
       "StartAnchorGuid": "702672a0-c1a0-424e-bf6f-877de67c9dac",
@@ -8570,8 +8159,7 @@
         "Conditions": null,
         "Action": null,
         "Actions": null,
-        "Children": [
-          {
+        "Children": [{
             "Id": 2,
             "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
             "Type": "action",
@@ -8612,13 +8200,12 @@
                 "TargetMode": null,
                 "Mode": null,
                 "Params": {
-                  "qtValues": "{\u0022\\u7206\\u53D1\\u836F\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u57FA\\u7840\\u8FDE\u0022:true}"
+                  "qtValues": "{\u0022\\u7206\\u53D1\\u836F\u0022:true,\u0022\\u5355\\u9644\\u4F53\u0022:false,\u0022\\u503E\\u6CC4\\u9690\\u533F\\u6325\\u5272\u0022:false,\u0022\\u9690\\u533F\\u6325\\u5272\u0022:true,\u0022\\u795E\\u79D8\\u73AF\u0022:true,\u0022\\u9644\\u4F53\u0022:false,\u0022\\u53EA\\u6253\\u5927\\u4E30\\u6536\\u9644\\u4F53\u0022:false,\u0022\\u57FA\\u7840\\u8FDE\u0022:true,\u0022\\u66B4\\u98DF\u0022:true,\u0022\\u6B7B\\u4EA1\\u4E4B\\u5F71\u0022:true,\u0022\\u7075\\u9B42\\u5207\\u5272\u0022:true}"
                 }
               }
             ],
             "Children": null
-          }
-        ]
+          }]
       }
     },{
       "Guid": "ed01daad-617f-46dd-9a74-4574cb02eaa2",
@@ -8939,190 +8526,6 @@
             "Children": null
           }
         ]
-      }
-    },{
-      "Guid": "5181a25a-58cd-4e79-ac6f-822649e2deaa",
-      "Name": "\u53CC\u76EE\u6807\u5904\u7406",
-      "StartAnchorGuid": "8c3b2d3e-dde2-4586-a4d7-d39868d81099",
-      "Offset": 0,
-      "Enabled": true,
-      "Remark": null,
-      "EntryGroup": {
-        "Id": 1,
-        "Name": "\u884C\u4E3A\u7EC4",
-        "Type": "serial",
-        "Enabled": true,
-        "Remark": null,
-        "DelayMs": null,
-        "Mode": null,
-        "UseAndLogic": null,
-        "Condition": null,
-        "Conditions": null,
-        "Action": null,
-        "Actions": null,
-        "Children": [{
-            "Id": 2,
-            "Name": "\u68C0\u6D4B\u53CC\u76EE\u6807/\u81EA\u8EAB\u65E0\u51B3\u6218buff",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "luli_reaper_trigger_enemy_count",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "threshold": "2"
-                }
-              },
-              {
-                "Type": "luli_general_target_condition",
-                "ActionId": null,
-                "Immediate": true,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": null,
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "target": "0",
-                  "enabled": "True",
-                  "changeSelectorMode": "False",
-                  "selectorMode": "0",
-                  "needTargetable": "False",
-                  "secondary": "0",
-                  "filters": "[{\u0022Filter\u0022:8,\u0022Remark\u0022:\u0022\u0022,\u0022StrParam1\u0022:\u0022\u0022,\u0022UintParam1\u0022:4192,\u0022FloatParam1\u0022:0,\u0022LeftTime\u0022:0,\u0022CompareType\u0022:5,\u0022BuffCompareType\u0022:3,\u0022Nearest\u0022:false}]"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },{
-            "Id": 3,
-            "Name": "\u7FA4\u70D9\u5370/\u5F00\u7272\u796D",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "SetTarget",
-                "Qt": null,
-                "Enabled": false,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": "Self",
-                "TargetDataId": 0,
-                "Mode": null
-              },
-              {
-                "Type": "ForceUseSkill",
-                "Qt": null,
-                "Enabled": false,
-                "Message": null,
-                "ActionId": 24379,
-                "SkillType": "Gcd",
-                "Target": "Self",
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null
-              },
-              {
-                "Type": "luli_reaper_trigger_qt2",
-                "Qt": null,
-                "Enabled": true,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": null,
-                "Mode": null,
-                "Params": {
-                  "qtValues": "{\u0022\\u7272\\u796D\u0022:true}"
-                }
-              }
-            ],
-            "Children": null
-          },{
-            "Id": 4,
-            "Name": "\u68C0\u6D4B\u7FA4\u70D9\u5370\u547D\u4E2D",
-            "Type": "condition",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": "wait",
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": [
-              {
-                "Type": "ActionEffect",
-                "ActionId": null,
-                "Immediate": false,
-                "Target": null,
-                "BuffId": null,
-                "Mode": null,
-                "Regex": "24379",
-                "Value": null,
-                "Negate": false,
-                "Params": {
-                  "sourceMode": "Any",
-                  "targetMode": "Any"
-                }
-              }
-            ],
-            "Action": null,
-            "Actions": null,
-            "Children": null
-          },{
-            "Id": 5,
-            "Name": "\u9009\u4E2D\u5361\u5965\u65AF",
-            "Type": "action",
-            "Enabled": true,
-            "Remark": null,
-            "DelayMs": null,
-            "Mode": null,
-            "UseAndLogic": null,
-            "Condition": null,
-            "Conditions": null,
-            "Action": null,
-            "Actions": [
-              {
-                "Type": "SetTarget",
-                "Qt": null,
-                "Enabled": false,
-                "Message": null,
-                "ActionId": null,
-                "SkillType": null,
-                "Target": null,
-                "HighPriority": false,
-                "TargetMode": "DataId",
-                "TargetDataId": 19508,
-                "Mode": null
-              }
-            ],
-            "Children": null
-          }]
       }
     },{
       "Guid": "fd74499a-4a3e-40c1-94a4-6a2d819710db",
@@ -9616,7 +9019,7 @@
       }
     },{
       "Guid": "c9a64b7c-db42-4e00-ac12-0e31a5117d8c",
-      "Name": "\u91CD\u7F6Eqt/\u63D2\u79E7",
+      "Name": "\u91CD\u7F6Eqt",
       "StartAnchorGuid": "9eda976a-0839-473e-b928-b1b373af1de0",
       "Offset": 0,
       "Enabled": true,
@@ -9967,6 +9370,389 @@
                 "HighPriority": false,
                 "TargetMode": null,
                 "Mode": "HighPriority"
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "51f79aa3-830c-44d3-a658-293dbdcc53e6",
+      "Name": "\u5173\u95ED\u6325\u5272",
+      "StartAnchorGuid": "d5823b61-08a2-49bd-9285-69c477c6ae76",
+      "Offset": 0,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "luli_reaper_trigger_qt2",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "qtValues": "{\u0022\\u9690\\u533F\\u6325\\u5272\u0022:false}"
+                }
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "9e39da08-ba3a-41ed-9633-3459f8b18995",
+      "Name": "\u53CC\u76EE\u6807\u5904\u7406",
+      "StartAnchorGuid": "8b6a293b-9313-45fc-b322-cdfe75c12be2",
+      "Offset": 0,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u68C0\u6D4B\u53CC\u76EE\u6807/\u81EA\u8EAB\u65E0\u51B3\u6218buff",
+            "Type": "condition",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": "wait",
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": [
+              {
+                "Type": "luli_reaper_trigger_enemy_count",
+                "ActionId": null,
+                "Immediate": true,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": null,
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "threshold": "2"
+                }
+              },
+              {
+                "Type": "luli_general_target_condition",
+                "ActionId": null,
+                "Immediate": true,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": null,
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "target": "0",
+                  "enabled": "True",
+                  "changeSelectorMode": "False",
+                  "selectorMode": "0",
+                  "needTargetable": "False",
+                  "secondary": "0",
+                  "filters": "[{\u0022Filter\u0022:8,\u0022Remark\u0022:\u0022\u0022,\u0022StrParam1\u0022:\u0022\u0022,\u0022UintParam1\u0022:4192,\u0022FloatParam1\u0022:0,\u0022LeftTime\u0022:0,\u0022CompareType\u0022:5,\u0022BuffCompareType\u0022:3,\u0022Nearest\u0022:false}]"
+                }
+              }
+            ],
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },
+          {
+            "Id": 3,
+            "Name": "\u7FA4\u70D9\u5370/\u5F00\u7272\u796D",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "SetTarget",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": "Self",
+                "TargetDataId": 0,
+                "Mode": null
+              },
+              {
+                "Type": "ForceUseSkill",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": 24379,
+                "SkillType": "Gcd",
+                "Target": "Self",
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
+              },
+              {
+                "Type": "luli_reaper_trigger_qt2",
+                "Qt": null,
+                "Enabled": true,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null,
+                "Params": {
+                  "qtValues": "{\u0022\\u7272\\u796D\u0022:true}"
+                }
+              }
+            ],
+            "Children": null
+          },
+          {
+            "Id": 4,
+            "Name": "\u68C0\u6D4B\u7FA4\u70D9\u5370\u547D\u4E2D",
+            "Type": "condition",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": "wait",
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": [
+              {
+                "Type": "ActionEffect",
+                "ActionId": null,
+                "Immediate": false,
+                "Target": null,
+                "BuffId": null,
+                "Mode": null,
+                "Regex": "24379",
+                "Value": null,
+                "Negate": false,
+                "Params": {
+                  "sourceMode": "Any",
+                  "targetMode": "Any"
+                }
+              }
+            ],
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },
+          {
+            "Id": 5,
+            "Name": "\u9009\u4E2D\u5361\u5965\u65AF",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "SetTarget",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": null,
+                "SkillType": null,
+                "Target": null,
+                "HighPriority": false,
+                "TargetMode": "DataId",
+                "TargetDataId": 19508,
+                "Mode": null
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "d070692b-f420-4d8d-92fe-3c37a8788f1d",
+      "Name": "\u63D2\u79E7",
+      "StartAnchorGuid": "fdbe0200-7b6b-435d-be2c-6fcb3c0925be",
+      "Offset": 0,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "ForceUseSkill",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": 24387,
+                "SkillType": "Gcd",
+                "Target": "Self",
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
+              }
+            ],
+            "Children": null
+          }
+        ]
+      }
+    },{
+      "Guid": "c72da0ba-14a2-46c8-ac04-d51f5a70956f",
+      "Name": "\u70D9\u5370\u76F8\u5173",
+      "StartAnchorGuid": "d0725b30-b42e-4469-b664-6bdb4bc22602",
+      "Offset": 4,
+      "Enabled": true,
+      "Remark": null,
+      "EntryGroup": {
+        "Id": 1,
+        "Name": "\u884C\u4E3A\u7EC4",
+        "Type": "serial",
+        "Enabled": true,
+        "Remark": null,
+        "DelayMs": null,
+        "Mode": null,
+        "UseAndLogic": null,
+        "Condition": null,
+        "Conditions": null,
+        "Action": null,
+        "Actions": null,
+        "Children": [
+          {
+            "Id": 2,
+            "Name": "\u65B0\u6761\u4EF6\u8282\u70B9",
+            "Type": "condition",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": "wait",
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": [
+              {
+                "Type": "SkillCooldown",
+                "ActionId": 24405,
+                "Immediate": false,
+                "Target": null,
+                "BuffId": null,
+                "Mode": "\u003E=",
+                "Regex": null,
+                "Value": 7,
+                "Negate": false
+              },
+              {
+                "Type": "SkillCooldown",
+                "ActionId": 24405,
+                "Immediate": false,
+                "Target": null,
+                "BuffId": null,
+                "Mode": "\u003C=",
+                "Regex": null,
+                "Value": 12,
+                "Negate": false
+              }
+            ],
+            "Action": null,
+            "Actions": null,
+            "Children": null
+          },
+          {
+            "Id": 3,
+            "Name": "\u65B0\u884C\u4E3A\u8282\u70B9",
+            "Type": "action",
+            "Enabled": true,
+            "Remark": null,
+            "DelayMs": null,
+            "Mode": null,
+            "UseAndLogic": null,
+            "Condition": null,
+            "Conditions": null,
+            "Action": null,
+            "Actions": [
+              {
+                "Type": "ForceUseSkill",
+                "Qt": null,
+                "Enabled": false,
+                "Message": null,
+                "ActionId": 24378,
+                "SkillType": "OffGcd",
+                "Target": "Self",
+                "HighPriority": false,
+                "TargetMode": null,
+                "Mode": null
               }
             ],
             "Children": null

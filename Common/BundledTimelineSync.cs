@@ -27,7 +27,7 @@ internal static class BundledTimelineSync
     [
         new("伊甸镰刀-dc622ca2.json", "dc622ca2-4c4c-43a2-a1e9-3e14b399ed65", "伊甸镰刀", TimelineAvailability.Available),
         new("M12S镰刀-bc0a5751.json", "bc0a5751-8c84-469a-88bd-98c2289dd601", "M12S镰刀", TimelineAvailability.Untested),
-        new("妖星镰刀-dadb1b04.json", "dadb1b04-ef4c-4719-a9d9-319c7c649712", "妖星镰刀", TimelineAvailability.Untested),
+        new("妖星镰刀-dadb1b04.json", "dadb1b04-ef4c-4719-a9d9-319c7c649712", "妖星镰刀", TimelineAvailability.Available),
         new("绝欧镰刀.json", "2011beac-efee-44a1-8243-eae2f08ed351", "绝欧镰刀", TimelineAvailability.Untested)
     ];
     private static TimelineRow[] rows = [];
