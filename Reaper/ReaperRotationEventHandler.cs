@@ -124,6 +124,7 @@ internal sealed class ReaperEventHandler : IRotationEventHandler, IDisposable
     }
     public void OnTerritoryChanged(ushort territoryId)
     {
+        BundledTimelineAutoLoad.OnTerritoryChanged();
         HarvestMoonHotkey.Reset();
         SpecialEnshroudRuntime.Reset();
         MewFeintPlanManager.ResetRuntime();

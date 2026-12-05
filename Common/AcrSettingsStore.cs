@@ -13,6 +13,7 @@ internal sealed class AcrSettingsDocument
     public ReaperSettingsData Reaper { get; set; } = new();
     public UsageStatisticsData Usage { get; set; } = new();
     public MewFeintPlanSettings MewFeintPlan { get; set; } = new();
+    public bool AutoLoadTimelines { get; set; } = true;
     public ConcurrentDictionary<string, BundledTimelineSyncState> BundledTimelines { get; set; } = new(StringComparer.OrdinalIgnoreCase);
 }
 

@@ -35,7 +35,7 @@ using Ninja.PR.UI;
 
 namespace Ninja.PR;
 
-[RotationMetadata(30u, "Luli Ninja PR", "Cino", "1.6.7", ContentScope = AcrContentScope.HighEnd)]
+[RotationMetadata(30u, "Luli Ninja PR", "Cino", "1.6.8", ContentScope = AcrContentScope.HighEnd)]
 public sealed class NinjaRotation : IRotation, IRotationLifecycle
 {
     private static readonly HashSet<string> DefaultHiddenQtKeys = new(StringComparer.Ordinal)
@@ -599,7 +599,7 @@ public sealed class NinjaRotation : IRotation, IRotationLifecycle
         NinjaBattleDebug.Reset();
         NinjaSuitonHotkey.Reset();
         MewFeintPlanManager.Attach();
-        BundledTimelineSync.Enter();
+        BundledTimelineSync.Enter(30u);
         UsageStatistics.Start("Ninja");
         NinjaWeavePolicy.Enter();
         events.Attach();
@@ -1231,6 +1231,7 @@ internal sealed class NinjaEventHandler : IRotationEventHandler, IDisposable
 
     public void OnTerritoryChanged(ushort territoryId)
     {
+        BundledTimelineAutoLoad.OnTerritoryChanged();
         MewFeintPlanManager.ResetRuntime();
         NinjaPositionDrawer.ResetLifecycle();
         NinjaNoLossOpenerRuntime.Reset();

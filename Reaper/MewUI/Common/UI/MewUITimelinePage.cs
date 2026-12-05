@@ -13,6 +13,15 @@ internal static class MewUITimelinePage
         var rows = BundledTimelineSync.GetRows();
         var checking = BundledTimelineSync.IsChecking;
         SettingRow.SectionTitle("时间轴");
+        var autoLoad = AcrSettingsStore.Current.AutoLoadTimelines;
+        if (SettingRow.Checkbox("进入对应地图自动加载时间轴", ref autoLoad,
+                "启用本 ACR 后，按当前地图和职业加载本页已安装的时间轴。倒数和战斗中延后加载；已删除的轴不加载。"))
+        {
+            AcrSettingsStore.Current.AutoLoadTimelines = autoLoad;
+            AcrSettingsStore.Save();
+        }
+        ImGui.TextColored(SimplePalette.TextSecondary, BundledTimelineAutoLoad.Status);
+        ImGui.Spacing();
         ImGui.TextColored(SimplePalette.TextSecondary, $"共 {rows.Length} 份 · 登录后首次启用 ACR 时自动检查版本");
         ImGui.Spacing();
         ImGui.BeginDisabled(checking || rows.Length == 0);

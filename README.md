@@ -1,6 +1,6 @@
 # LuliPR-TC ACR
 
-PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.7 release, including the softened pixel-pet animation edges, and built against the Taiwan-client SDK.
+PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.8 release, including timeline auto-loading and AE-compatible Reaper 2814 potion conditions, and built against the Taiwan-client SDK.
 
 ## Build
 
@@ -16,6 +16,13 @@ UI images stay embedded in the DLL: transparent pet/loader frames use PNG, and o
 ./tools/verify-ui-textures.ps1 -AssemblyPath bin/Release/LuliReaperPR.dll
 ```
 
+## Reaper 2814 potion timing
+
+The `2814` mode follows the AE timing conditions: combat time must be strictly
+more than 110 seconds, at least 0.6 seconds must remain on the GCD, and the item
+cooldown must be zero (an inactive elapsed timer is ready). Arcane Circle's
+cooldown must be strictly between 2.5 and 5 seconds normally, or 7.5 and 10 seconds
+with `三附体`. Potion selection and the PR execution queue retain their host behavior.
 ## Reaper manual Harvest Moon
 
 The `播魂种` hotkey submits Harvest Moon and supports the timeline's
@@ -106,6 +113,22 @@ Fixed opener potions continue to use the separate `起手使用爆发药` settin
 ./tools/verify-ninja-delay-burst.ps1
 ```
 
+## Timeline auto-loading
+
+The timeline page's `进入对应地图自动加载时间轴` option defaults to on.
+While this ACR is selected and enabled, entering a matching map (or enabling the
+ACR inside it) loads the installed managed timeline for the current job into PR's
+main timeline slot. Loading waits for combat, countdowns and running timelines to
+finish. Existing primary/auxiliary loads of the same GUID are preserved; manually
+unloading or replacing a timeline remains effective for that map visit. Deleted
+timelines are skipped. A first download or restore can complete a pending match.
+Leaving the map or ACR releases only the main timeline this feature loaded.
+The timeline's normal anchors still determine when it starts executing.
+
+```powershell
+./tools/verify-timeline-auto-load.ps1
+```
+
 ## UI diagnostics
 
 Version `1.6.0` removes the general UI Debug and performance-analysis pages,
@@ -119,4 +142,4 @@ The build output is `bin/Release/LuliReaperPR.dll`. The release workflow package
 
 The [PromeRotation development reference manual](PromeRotation%20%E5%BC%80%E5%8F%91%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C.md) was written for the national client/API 15. TC builds use API 13; the SDK package and compile results are authoritative for TC compatibility.
 
-The current rotation version is `1.6.6`. The Eden Reaper timeline is `1.1.0`; the Starbird Reaper timeline is `1.0.3` and marked untested. Push a matching version tag or run the `Build and Release` workflow manually to publish.
+The current rotation version is `1.6.8`. The Eden Reaper timeline is `1.1.0`; the Starbird Reaper timeline is `1.0.3` and marked untested. Push a matching version tag or run the `Build and Release` workflow manually to publish.
