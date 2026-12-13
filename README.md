@@ -1,6 +1,6 @@
 # LuliPR-TC ACR
 
-PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.10 release, including timeline auto-loading and AE-compatible Reaper 2814 potion conditions, and built against the Taiwan-client SDK.
+PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.7.0 release, including UCOB D1/D2 Feint planning, timeline auto-loading and AE-compatible Reaper 2814 potion conditions, and built against the Taiwan-client SDK.
 
 ## Build
 
@@ -14,6 +14,18 @@ UI images stay embedded in the DLL: transparent pet/loader frames use PNG, and o
 
 ```powershell
 ./tools/verify-ui-textures.ps1 -AssemblyPath bin/Release/LuliReaperPR.dll
+```
+
+## UCOB Feint planning
+
+UCOB is the fourth ultimate encounter in Feint planning, with D1 (8 nodes) and
+D2 (6 nodes) presets imported from AE UCOB-Monk. Weather gates P2–P5; quote,
+cast, damage and targetable events retain the source conditions. P4 targets
+Nael explicitly, and 90-second repeats start from the preceding queue submission.
+P1 has no Feint in the source. Existing FRU, TOP and DMU plans are preserved.
+
+```powershell
+./tools/verify-ucob-feint-plan.ps1
 ```
 
 ## Reaper level 60–77 Soul Slice
@@ -151,4 +163,4 @@ The build output is `bin/Release/LuliReaperPR.dll`. The release workflow package
 
 The [PromeRotation development reference manual](PromeRotation%20%E5%BC%80%E5%8F%91%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C.md) was written for the national client/API 15. TC builds use API 13; the SDK package and compile results are authoritative for TC compatibility.
 
-The current rotation version is `1.6.10`. The Eden Reaper timeline is `1.1.0`; the Starbird Reaper timeline is `1.0.4` and marked available. Push a matching version tag or run the `Build and Release` workflow manually to publish.
+The current rotation version is `1.7.0`. The Eden Reaper timeline is `1.1.0`; the Starbird Reaper timeline is `1.0.4` and marked available. Push a matching version tag or run the `Build and Release` workflow manually to publish.

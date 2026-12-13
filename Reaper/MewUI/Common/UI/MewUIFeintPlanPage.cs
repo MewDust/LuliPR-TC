@@ -67,7 +67,8 @@ internal static class MewUIFeintPlanPage
         {
             FeintZoneConfig.ZoneIds["FRU"],
             FeintZoneConfig.ZoneIds["TOP"],
-            FeintZoneConfig.ZoneIds["DMU"]
+            FeintZoneConfig.ZoneIds["DMU"],
+            FeintZoneConfig.ZoneIds["UCOB"]
         }.Where(zones.Contains).ToArray();
 
         DrawZoneGroup("零式副本", savageZones);

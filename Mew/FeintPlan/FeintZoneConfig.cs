@@ -4,6 +4,7 @@ using System.Runtime.CompilerServices;
 using Mew.FeintPlan.Events;
 using Mew.FeintPlan.Scripts.DMU;
 using Mew.FeintPlan.Scripts.FRU;
+using Mew.FeintPlan.Scripts.UCOB;
 
 namespace Mew.FeintPlan
 {
@@ -17,7 +18,8 @@ namespace Mew.FeintPlan
 			{ "M12S", 1327u },
 			{ "FRU", 1238u },
 			{ "TOP", 1122u },
-			{ "DMU", 1363u }
+			{ "DMU", 1363u },
+			{ "UCOB", 733u }
 		};
 
 		public static readonly Dictionary<uint, Func<IMewFeintEvent?, string?>> PhaseEntryDetectors = new Dictionary<uint, Func<IMewFeintEvent?, string?>> {
@@ -28,6 +30,10 @@ namespace Mew.FeintPlan
 		{
 			ZoneIds["FRU"],
 			FRUData.DetectPhaseEntry
+		},
+		{
+			ZoneIds["UCOB"],
+			UCOBData.DetectPhaseEntry
 		} };
 
 		public static bool HasPhaseEntryDetector(uint zoneId)

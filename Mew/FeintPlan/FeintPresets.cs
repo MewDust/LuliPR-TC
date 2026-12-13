@@ -11,6 +11,38 @@ namespace Mew.FeintPlan
 		{
 			switch (zoneId)
 			{
+			case 733u:
+				return new List<FeintPreset>
+				{
+					new FeintPreset
+					{
+						Name = "D1",
+						PhaseNodes = new List<FeintPresetNode>
+						{
+							new() { Phase = "P2", Name = "第一次台词#1" },
+							new() { Phase = "P3", Name = "风暴之翼后牵制#1" },
+							new() { Phase = "P3", Name = "风暴之翼后牵制#2" },
+							new() { Phase = "P4", Name = "奈尔台词·D1#1" },
+							new() { Phase = "P4", Name = "奈尔台词·D1#2" },
+							new() { Phase = "P5", Name = "金巴·D1#1" },
+							new() { Phase = "P5", Name = "金巴·D1#2" },
+							new() { Phase = "P5", Name = "金巴·D1#3" }
+						}
+					},
+					new FeintPreset
+					{
+						Name = "D2",
+						PhaseNodes = new List<FeintPresetNode>
+						{
+							new() { Phase = "P2", Name = "第二次台词#1" },
+							new() { Phase = "P3", Name = "三重奏后十亿核爆#1" },
+							new() { Phase = "P3", Name = "三重奏后十亿核爆#2" },
+							new() { Phase = "P4", Name = "奈尔台词·D2#1" },
+							new() { Phase = "P5", Name = "金巴·D2#1" },
+							new() { Phase = "P5", Name = "金巴·D2#2" }
+						}
+					}
+				};
 			case 1238u:
 				return new List<FeintPreset>
 				{

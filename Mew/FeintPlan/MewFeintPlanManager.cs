@@ -10,6 +10,7 @@ using LuliPR.Common;
 using Mew.FeintPlan.Events;
 using Mew.FeintPlan.Scripts.FRU;
 using Mew.FeintPlan.Scripts.TOP;
+using Mew.FeintPlan.Scripts.UCOB;
 using PromeRotation.Core;
 using PromeRotation.Data;
 using PromeRotation.Extensions;
@@ -38,6 +39,7 @@ public static class MewFeintPlanManager
     private static readonly Dictionary<string, (int TimeMs, string Signature)> LastTriggerEvents = new();
     private static readonly HashSet<uint> SeenDmuUnits = new();
     private static readonly List<IDisposable> EventSubscriptions = new();
+    private static bool ucobGoldenTargetable;
 
     private static bool attached;
     private static bool wasInCombat;
@@ -53,7 +55,7 @@ public static class MewFeintPlanManager
     public static int ReceivedEffectCount { get; private set; }
     public static uint LastCastActionId { get; private set; }
     public static uint LastEffectActionId { get; private set; }
-    public static bool EventSourceConnected => EventSubscriptions.Count == 4;
+    public static bool EventSourceConnected => EventSubscriptions.Count == 6;
 
     public static uint CurrentZoneId => Svc.ClientState.TerritoryType;
     private static bool IsRuntimeActive => GameData.IsInCombat()
@@ -92,8 +94,10 @@ public static class MewFeintPlanManager
             subscriptions.Add(events.Subscribe<LogSystemActionEffectEvent>(OnActionEffect));
             subscriptions.Add(events.Subscribe<LogSystemObjectCreateEvent>(OnCreateObject));
             subscriptions.Add(events.Subscribe<LogSystemWeatherChangedEvent>(OnWeatherChanged));
+            subscriptions.Add(events.Subscribe<LogSystemNpcYellEvent>(OnNpcYell));
+            subscriptions.Add(events.Subscribe<LogSystemTargetableEvent>(OnTargetable));
             EventSubscriptions.AddRange(subscriptions);
-            MewFeintPlanDebug.Print("已连接 PR LogSystem：读条、技能效果、对象创建和天气事件");
+            MewFeintPlanDebug.Print("已连接 PR LogSystem：读条、技能效果、对象创建、天气、台词和可选中事件");
         }
         catch (Exception ex)
         {
@@ -115,6 +119,8 @@ public static class MewFeintPlanManager
         SeenDmuUnits.Clear();
         FRUData.ResetRuntime();
         TOPData.ResetRuntime();
+        UCOBData.ResetRuntime();
+        ucobGoldenTargetable = false;
         FeintHelper.Clear();
         lastWeatherId = uint.MaxValue;
         wasInCombat = false;
@@ -170,6 +176,15 @@ public static class MewFeintPlanManager
         }
 
         CheckTriggers(null);
+        if (zoneId == UCOBData.TerritoryId)
+        {
+            // Covers a targetable packet arriving before the object table update.
+            var targetable = GetActivePhases(zoneId).Contains("P5") && Svc.Objects.OfType<IBattleChara>()
+                .Any(obj => obj.BaseId == UCOBData.GoldenBahamutBaseId && obj.IsTargetable && !obj.IsDead);
+            if (targetable && !ucobGoldenTargetable)
+                CheckTriggers(new UnitTargetableCondParams(UCOBData.GoldenBahamutBaseId, true));
+            ucobGoldenTargetable = targetable;
+        }
     }
 
     private static void SyncAutomaticZonePreset(uint zoneId)
@@ -315,6 +330,18 @@ public static class MewFeintPlanManager
         if (!IsRuntimeActive || lastWeatherId == action.WeatherId) return;
         lastWeatherId = action.WeatherId;
         CheckTriggers(new WeatherChangedCondParams(action.WeatherId));
+    }
+
+    private static void OnNpcYell(LogSystemNpcYellEvent action)
+    {
+        if (CurrentZoneId == UCOBData.TerritoryId && IsRuntimeActive)
+            CheckTriggers(new NpcYellCondParams(action.NpcYellId));
+    }
+
+    private static void OnTargetable(LogSystemTargetableEvent action)
+    {
+        if (CurrentZoneId == UCOBData.TerritoryId && IsRuntimeActive)
+            CheckTriggers(new UnitTargetableCondParams(action.DataId, action.IsTargetable));
     }
 
     private static int GetRuntimeTimeMs()
@@ -558,11 +585,13 @@ public static class MewFeintPlanManager
     {
         var key = (zoneId, node.Phase, node.NodeId);
         TriggeredNodes.Add(key);
-        // Check the default target before resolving the optional designated
-        // target. If it is absent, the default target is retained.
-        if (CanUseFeint(Core.Target))
+        // UCOB requires the designated boss; retain existing target resolution
+        // for the other encounters.
+        var ucobTarget = zoneId == UCOBData.TerritoryId && node.Info.BaseId != 0
+            ? FindFeintTarget(node.Info.BaseId) : null;
+        if (CanUseFeint(zoneId == UCOBData.TerritoryId && node.Info.BaseId != 0 ? ucobTarget : Core.Target))
         {
-            var target = node.Info.BaseId == 0 ? null : FindFeintTarget(node.Info.BaseId);
+            var target = node.Info.BaseId == 0 ? null : ucobTarget ?? FindFeintTarget(node.Info.BaseId);
             var action = new PAction(FeintActionId, ActionType.OffGcd, ActionTargetType.Target)
             {
                 NetworkTid = target?.EntityId ?? 0u
@@ -571,6 +600,8 @@ public static class MewFeintPlanManager
             {
                 if (zoneId == FeintZoneConfig.ZoneIds["FRU"])
                     FRUData.MarkFeintQueued(node.Info.Name);
+                if (zoneId == UCOBData.TerritoryId)
+                    UCOBData.MarkFeintQueued(node.Phase, node.Info.Name);
                 MewFeintPlanDebug.Print(timeInSec,
                     $"({GetZoneName(zoneId)} - {node.Phase} - {node.Info.Name}) 牵制已加入高优先级队列");
             }
@@ -593,6 +624,9 @@ public static class MewFeintPlanManager
         var target = baseId == 0 ? Core.Target : FindFeintTarget(baseId) ?? Core.Target;
         return CanUseFeint(target);
     }
+
+    internal static bool IsUcobFeintAvailable(uint baseId = 0)
+        => CanUseFeint(baseId == 0 ? Core.Target : FindFeintTarget(baseId));
 
     private static bool CanUseFeint(IBattleChara? target)
         => target != null
@@ -622,8 +656,9 @@ public static class MewFeintPlanManager
                 yield return $"{info.Name}：延迟剩余 {remainingMs / 1000d:F1}s";
             else
             {
-                var target = Core.Target;
-                var reason = target == null ? "无当前目标"
+                var designatedUcobTarget = zoneId == UCOBData.TerritoryId && info.BaseId != 0;
+                var target = designatedUcobTarget ? FindFeintTarget(info.BaseId) : Core.Target;
+                var reason = target == null ? designatedUcobTarget ? $"指定目标 {info.BaseId} 不可选中" : "无当前目标"
                     : !target.CanUseAttackActionOn() ? "当前目标不可攻击"
                     : ActionHelper.GetActionCooldown(FeintActionId) > 0f
                         ? $"牵制 CD 剩余 {ActionHelper.GetActionCooldown(FeintActionId):F1}s"
@@ -655,7 +690,8 @@ public static class MewFeintPlanManager
 
         phases = new HashSet<string>(StringComparer.Ordinal);
         if (PhasesByZone.TryGetValue(zoneId, out var known) && known.Count > 0)
-            phases.Add(known.Contains("P1") ? "P1" : known.FirstOrDefault(phase => !string.IsNullOrWhiteSpace(phase)) ?? known[0]);
+            phases.Add(zoneId == UCOBData.TerritoryId || known.Contains("P1")
+                ? "P1" : known.FirstOrDefault(phase => !string.IsNullOrWhiteSpace(phase)) ?? known[0]);
         ActivePhasesByZone[zoneId] = phases;
         return phases;
     }

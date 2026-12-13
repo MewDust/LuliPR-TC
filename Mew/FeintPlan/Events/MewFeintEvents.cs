@@ -13,3 +13,7 @@ public sealed record SelfActionEffectCondParams(uint ActionId) : IMewFeintEvent;
 public sealed record WeatherChangedCondParams(uint NewWeatherId) : IMewFeintEvent;
 
 public sealed record UnitCreateCondParams(IGameObject? BattleChara) : IMewFeintEvent;
+
+public sealed record NpcYellCondParams(uint YellId) : IMewFeintEvent;
+
+public sealed record UnitTargetableCondParams(uint BaseId, bool IsTargetable) : IMewFeintEvent;
