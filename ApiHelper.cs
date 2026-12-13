@@ -89,7 +89,7 @@ internal static class R
     public static bool Ready(uint id) => ActionHelper.IsReady(id);
     // AE's IsReadyWithCanCast for actions directed at a battle target. A usable
     // charge is sufficient; the entire charge group does not have to be ready.
-    public static unsafe bool IsReadyWithCanCast(uint id, IBattleChara? target)
+    public static unsafe bool IsReadyWithCanCast(uint id, IBattleChara? target, float? cooldownWindowSeconds = null)
     {
         var me = Core.Me;
         var manager = FfxivActionManager.Instance();
@@ -118,6 +118,8 @@ internal static class R
         if (length > 0f && FFXIVClientStructs.FFXIV.Common.Component.BGCollision.BGCollisionModule
             .RaycastMaterialFilter(origin, ray / length, out _, length)) return false;
 
+        if (cooldownWindowSeconds.HasValue)
+            return Cd(id) <= cooldownWindowSeconds.Value;
         if (ChargesWithElapsedFallback(id) >= 1f) return true;
         var queueWindowMs = ActionHelper.ResolveActionType(id) == ActionType.OffGcd
             ? 100f : PromeSettings.Instance.Hacks.GcdQueueWindowMs;

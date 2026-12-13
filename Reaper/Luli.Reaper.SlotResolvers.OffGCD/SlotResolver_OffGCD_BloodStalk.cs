@@ -40,6 +40,13 @@ public sealed class BloodStalkOgcd : Ogcd
         var comboTimeLeft = ActionHelper.GetComboLeftTime() - R.GetGcdRemainingMs() / 1000f;
         if (comboTimeLeft is > 0 and < 2.5f && !R.Has(2972u) && !R.Has(49u)
             && R.NearbyEnemies() < 2 && !R.HasSingleTargetFirewall) return No;
+        // Soul Slice has only one charge before level 78. Spend excess Soul
+        // ahead of its return instead of waiting for the two-charge rules.
+        if (Core.Me is { Level: >= 60 and <= 77 }
+            && R.Qt("灵魂切割")
+            && JobGaugeHelper.RPR.灵魂值 > 50
+            && R.Cd(R.SoulSlice) - Math.Max(0f, ActionHelper.GetGcdRemain()) <= 2.5f)
+            return Ok;
         if (R.Has(2972u) && R.Qt("只打大丰收附体"))
         {
             if (currentCharges >= 1f && JobGaugeHelper.RPR.魂衣值 < 100 && JobGaugeHelper.RPR.灵魂值 >= 50)

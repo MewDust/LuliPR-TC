@@ -46,15 +46,18 @@ public sealed class SoulSliceGcd : Gcd, IAePriorityResolver
             return Reject(-2, "没有有效目标或目标超出攻击范围");
         }
 
-        // -3：复刻 AE 的 IsReadyWithCanCast，检查近期使用、原生施放条件
-        // 和视线。一层充能可用即可，不要求整个充能组冷却归零。
-        if (!R.IsReadyWithCanCast(R.SoulSlice, target))
+        // Single-charge Soul Slice may be selected when it will recover by
+        // the next GCD plus 100 ms. Keep the native non-cooldown checks.
+        var singleChargeLevel = me.Level is >= 60 and <= 77;
+        float? cooldownWindow = singleChargeLevel
+            ? Math.Max(0f, ActionHelper.GetGcdRemain()) + 0.1f : null;
+        if (!R.IsReadyWithCanCast(R.SoulSlice, target, cooldownWindow))
         {
             return Reject(-3, "灵魂切割未就绪或不满足施放条件");
         }
 
-        // -4：必须至少拥有一层充能
-        if (currentCharges < 1f)
+        // 78级起仍要求已有一层；低等级使用上面的预计就绪窗口。
+        if (!singleChargeLevel && currentCharges < 1f)
         {
             return Reject(-4, "灵魂切割没有可用充能");
         }
@@ -82,16 +85,9 @@ public sealed class SoulSliceGcd : Gcd, IAePriorityResolver
         //
         // AE 原始代码的实际等级范围是 60～77，
         // 虽然注释中写的是 70～77，这里按代码条件转换。
-        if (me.Level is >= 60 and <= 77)
+        if (singleChargeLevel)
         {
-            // AE 原逻辑在这里又检查了一次技能是否就绪。
-            // 为保持条件完整，PR 版本也保留这次检查。
-            if (!R.IsReadyWithCanCast(R.SoulSlice, target))
-            {
-                return Reject(-8, "60～77 级时灵魂切割尚未就绪");
-            }
-
-            return Accept(0, "60～77 级基础使用条件满足");
+            return Accept(0, "60～77 级灵魂切割预计在当前 GCD 结束后 100 毫秒内就绪");
         }
 
         // 78 级以上的主要输出循环

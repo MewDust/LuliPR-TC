@@ -1,6 +1,6 @@
 # LuliPR-TC ACR
 
-PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.9 release, including timeline auto-loading and AE-compatible Reaper 2814 potion conditions, and built against the Taiwan-client SDK.
+PromeRotation Taiwan-client ACR for Reaper (RPR) and Ninja (NIN). The source is synchronized with the national-client 1.6.10 release, including timeline auto-loading and AE-compatible Reaper 2814 potion conditions, and built against the Taiwan-client SDK.
 
 ## Build
 
@@ -16,6 +16,15 @@ UI images stay embedded in the DLL: transparent pet/loader frames use PNG, and o
 ./tools/verify-ui-textures.ps1 -AssemblyPath bin/Release/LuliReaperPR.dll
 ```
 
+## Reaper level 60–77 Soul Slice
+
+With the Soul Slice QT enabled, Blood Stalk may spend Soul above 50 when Soul
+Slice's remaining cooldown minus the remaining GCD is at most 2.5 seconds.
+The existing weave, target, status and combo protections still apply.
+At these levels, Soul Slice may enter the decision queue when the same cooldown
+difference is at most 100 ms; it still requires at most 50 Soul and no pending
+Soul Reaver/Executioner. The host controls actual action submission. Level 78+
+continues to use the existing charge checks.
 ## Reaper 2814 potion timing
 
 The `2814` mode follows the AE timing conditions: combat time must be strictly
@@ -142,4 +151,4 @@ The build output is `bin/Release/LuliReaperPR.dll`. The release workflow package
 
 The [PromeRotation development reference manual](PromeRotation%20%E5%BC%80%E5%8F%91%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C.md) was written for the national client/API 15. TC builds use API 13; the SDK package and compile results are authoritative for TC compatibility.
 
-The current rotation version is `1.6.9`. The Eden Reaper timeline is `1.1.0`; the Starbird Reaper timeline is `1.0.4` and marked available. Push a matching version tag or run the `Build and Release` workflow manually to publish.
+The current rotation version is `1.6.10`. The Eden Reaper timeline is `1.1.0`; the Starbird Reaper timeline is `1.0.4` and marked available. Push a matching version tag or run the `Build and Release` workflow manually to publish.
