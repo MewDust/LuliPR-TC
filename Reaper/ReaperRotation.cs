@@ -20,7 +20,7 @@ using PromeRotation.UI.HotKey;
 
 namespace Reaper.PR;
 
-[RotationMetadata(39u, "Luli Reaper PR", "Cino", "1.7.0", ContentScope = AcrContentScope.HighEnd)]
+[RotationMetadata(39u, "Luli Reaper PR", "Cino", "1.7.1", ContentScope = AcrContentScope.HighEnd)]
 public sealed partial class ReaperRotation : IRotation, IRotationLifecycle
 {
     public string AuthorName => "Cino";
@@ -283,6 +283,7 @@ public sealed partial class ReaperRotation : IRotation, IRotationLifecycle
     public IRotationEventHandler GetEventHandler() => events;
     public void OnEnterAcr()
     {
+        ReaperHostSettingsScope.Enter();
         HarvestMoonHotkey.Reset();
         BundledTimelineSync.Enter(39u);
         UsageStatistics.Start("Reaper");
@@ -293,6 +294,7 @@ public sealed partial class ReaperRotation : IRotation, IRotationLifecycle
 
     public void OnExitAcr()
     {
+        ReaperHostSettingsScope.Exit();
         SpecialEnshroudRuntime.Reset();
         BundledTimelineSync.Exit();
         UsageStatistics.Stop("Reaper");

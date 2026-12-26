@@ -10,6 +10,10 @@ internal static class MewUIUpdatesPage
     private static readonly Notice[] Notices =
     [
         new(
+            "1.7.1", "2026-12-21", "隔离 Reaper 的宿主战斗设置",
+            "进入 Reaper ACR 时记录并关闭宿主的长臂猿、技能确认和 GCD 优化类开关，退出 Reaper 或切换到其他 ACR 时恢复原状态。保留宿主数值参数不变。",
+            "#RPR #SETTINGS #COMPATIBILITY"),
+        new(
             "1.7.0", "2026-12-14", "新增 UCOB 牵制规划",
             "牵制规划新增第四个绝境战 UCOB，提供 D1（8 个节点）与 D2（6 个节点）预设，按 AE UCOB-Monk 牵制轴迁移。\n\n" +
             "保留奈尔台词、巴哈技能读条与伤害判定、双目标阶段指定奈尔，以及金巴阶段 90 秒循环牵制；按天气切换阶段并在重开时清理计数和计时。",
